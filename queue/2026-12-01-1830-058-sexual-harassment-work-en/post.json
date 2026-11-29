@@ -1,0 +1,74 @@
+{
+  "id": "058-sexual-harassment-work",
+  "lang": "en",
+  "hook": "Someone at work is **harassing me.**",
+  "hook_q": "How do I complain?",
+  "slides": [
+    {
+      "title": "Complain to the **Internal Committee.**",
+      "body": "Every employer must set up an Internal Committee (IC) by written order. Give your complaint to it in writing.",
+      "ref": "POSH Act 2013 · Sec 4(1), 9(1)"
+    },
+    {
+      "title": "No IC? Go to the **Local Committee.**",
+      "body": "Each district has a Local Committee. It takes complaints from workplaces with fewer than 10 workers, or when the complaint is against the employer.",
+      "note": "a nodal officer can forward it",
+      "ref": "POSH Act 2013 · Sec 6(1), 6(2)"
+    },
+    {
+      "title": "The time limits that **matter.**",
+      "timeline": [
+        {
+          "date": "3 months",
+          "text": "File within 3 months of the last incident"
+        },
+        {
+          "date": "+3 months",
+          "text": "Committee can extend, with written reasons"
+        },
+        {
+          "date": "90 days",
+          "text": "The inquiry must be completed"
+        },
+        {
+          "date": "+10 days",
+          "text": "Committee gives its findings report"
+        }
+      ],
+      "ref": "POSH Act 2013 · Sec 9(1), 11(4), 13(1)"
+    },
+    {
+      "title": "Your rights **during the inquiry.**",
+      "list": [
+        "Can't write it? The committee must help you",
+        "No money settlement in conciliation",
+        "Ask for a transfer or up to 3 months' leave",
+        "Lawyers can't represent either side"
+      ],
+      "ref": "POSH Act 2013 · Sec 9(1), 10, 12 · Rules 2013 · Rule 7(6)"
+    },
+    {
+      "title": "Your identity stays **confidential.**",
+      "body": "Your identity and the inquiry details can't be made public. And simply being unable to prove a complaint **need not lead to action against you.**",
+      "ref": "POSH Act 2013 · Sec 16, 14"
+    },
+    {
+      "title": "File online on **SHe-Box.**",
+      "body": "The Women and Child Development Ministry's SHe-Box portal (shebox.wcd.gov.in) sends your complaint directly to your workplace IC or the district LC. Government and private sector.",
+      "note": "you can track its status",
+      "ref": "Ministry of WCD · PIB, 29 Aug 2024 & 4 Dec 2024"
+    },
+    {
+      "title": "It can also be a **crime.**",
+      "body": "Under the BNS, sexual harassment by a man can mean up to 3 years' rigorous imprisonment. Sexually coloured remarks: up to 1 year.",
+      "ref": "BNS 2023 · Sec 75"
+    }
+  ],
+  "sources": [
+    "Sexual Harassment of Women at Workplace (Prevention, Prohibition and Redressal) Act, 2013 – Sections 4, 6, 9, 10, 11, 12, 13, 14, 16",
+    "Sexual Harassment of Women at Workplace (Prevention, Prohibition and Redressal) Rules, 2013 – Rule 7",
+    "Ministry of Women and Child Development – SHe-Box portal (PIB releases, 29 Aug 2024 and 4 Dec 2024)",
+    "Bharatiya Nyaya Sanhita, 2023 – Section 75"
+  ],
+  "caption": "Facing sexual harassment at work? Here's how to complain. 👇\n\n1️⃣ Complain in writing to your workplace Internal Committee\n2️⃣ Fewer than 10 workers, or the complaint is against the employer? Go to the district Local Committee\n3️⃣ File within 3 months of the last incident. The committee can extend this by 3 more months\n4️⃣ The inquiry must be completed within 90 days\n5️⃣ You can also file online on the SHe-Box portal: shebox.wcd.gov.in\n6️⃣ Sexual harassment is also a crime under BNS Section 75\n\nSource: POSH Act, 2013, Sections 4, 6, 9, 11; BNS, 2023, Section 75\n\nThis post is AI-assisted and for general awareness only. It is not legal advice. For your situation, speak to a lawyer.\n\n👉 Like & follow @adalatiq for daily legal facts and know-your-rights tips\n\nStuck with a legal problem? Ask AdalatIQ free → adalatiq.com\n\n#POSH #WorkplaceHarassment #WomensRights #UPSC #Constitution #Exam #Job #AdalatIQ"
+}

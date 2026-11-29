@@ -1,0 +1,64 @@
+{
+  "id": "057-maternity-benefits",
+  "lang": "en",
+  "hook": "I'm pregnant. **Will I lose my job?**",
+  "hook_q": "What maternity benefits do working women get?",
+  "slides": [
+    {
+      "title": "Is your workplace **covered?**",
+      "body": "Every factory, mine and plantation, and every shop or establishment with **10 or more employees** on any day in the last 12 months.",
+      "ref": "Code on Social Security 2020 · First Schedule (Chapter VI)"
+    },
+    {
+      "title": "**Up to 26 weeks** of paid leave.",
+      "body": "Paid at your average daily wage. Up to 8 weeks can be before your due date. You need **80 days' work** in the 12 months before delivery.",
+      "note": "2+ surviving children: 12 weeks",
+      "ref": "Code on Social Security 2020 · Sec 60(1)-(3)"
+    },
+    {
+      "title": "Adopting or commissioning **mothers.**",
+      "body": "Adopting a child below 3 months, or a commissioning mother: **12 weeks** of maternity benefit from the date the child is handed over to you.",
+      "ref": "Code on Social Security 2020 · Sec 60(4)"
+    },
+    {
+      "title": "Other **paid leave.**",
+      "list": [
+        "Miscarriage or medical termination: 6 weeks",
+        "Tubectomy: 2 weeks",
+        "Pregnancy-related illness: up to 1 extra month",
+        "Medical bonus if no free pre/post-natal care"
+      ],
+      "ref": "Code on Social Security 2020 · Sec 64, 65"
+    },
+    {
+      "title": "Back at **work.**",
+      "list": [
+        "2 nursing breaks a day till baby is 15 months",
+        "Creche where there are 50+ employees",
+        "4 creche visits a day allowed",
+        "Employer may allow work from home"
+      ],
+      "note": "if the work suits it, on agreed terms",
+      "ref": "Code on Social Security 2020 · Sec 60(5), 66, 67"
+    },
+    {
+      "title": "They **can't fire you** for it.",
+      "body": "It is unlawful to dismiss you during or because of maternity absence, or to change your service conditions **to your disadvantage.**",
+      "ref": "Code on Social Security 2020 · Sec 68(1)"
+    },
+    {
+      "title": "Denied? **Complain.**",
+      "list": [
+        "Complain to the Inspector-cum-Facilitator",
+        "Dismissed or denied benefit? Appeal within **60 days**",
+        "ESI-covered? You get it under ESI, not from employer"
+      ],
+      "ref": "SS Code 2020 · Sec 41(7)(b), 68(2), 72"
+    }
+  ],
+  "sources": [
+    "Code on Social Security, 2020 – Sections 41(7)(b), 59–72 (Chapter VI) and First Schedule (in force from 21 Nov 2025, S.O. 5319(E))",
+    "PIB Backgrounder – India's Social Security Coverage, 31 Oct 2026 (pib.gov.in)"
+  ],
+  "caption": "Pregnant and worried about your job? Here's what the law gives you. 👇\n\n1️⃣ Covers factories, mines, plantations and shops or establishments with 10+ employees\n2️⃣ Up to 26 weeks' paid maternity leave if you worked 80 days in the past 12 months\n3️⃣ 12 weeks for adopting mothers (child under 3 months) and commissioning mothers\n4️⃣ Paid leave for miscarriage (6 weeks) and tubectomy (2 weeks)\n5️⃣ Nursing breaks, creche in establishments with 50+ employees, and work from home if your employer agrees\n6️⃣ Dismissal during or because of maternity leave is unlawful\n⚠️ The Code on Social Security, 2020 is in force from 21 Nov 2025 and replaced the Maternity Benefit Act, 1961\n\nSource: Code on Social Security, 2020 (Sec 60, 65, 66, 67, 68, First Schedule)\n\nThis post is AI-assisted and for general awareness only. It is not legal advice. For your situation, speak to a lawyer.\n\n👉 Like & follow @adalatiq for daily legal facts and know-your-rights tips\n\nStuck with a legal problem? Ask AdalatIQ free → adalatiq.com\n\n#MaternityBenefit #WomenAtWork #SocialSecurityCode #UPSC #Constitution #Exam #Job #AdalatIQ"
+}

@@ -1,0 +1,68 @@
+{
+  "id": "055-pf-withdrawal",
+  "lang": "en",
+  "hook": "PF was cut from my salary but **never deposited.**",
+  "hook_q": "How do I withdraw PF, and what if it wasn't deposited?",
+  "slides": [
+    {
+      "title": "PF runs under **a new law.**",
+      "body": "The EPF Act, 1952 is repealed. PF now comes under the Code on Social Security, 2020, and a new **EPF Scheme, 2026** notified in June 2026.",
+      "note": "covers workplaces with 20+ employees",
+      "ref": "SS Code 2020 · Sec 15, 164, First Schedule; PIB 29.07.2026"
+    },
+    {
+      "title": "Partial withdrawal: **12 months' service.**",
+      "list": [
+        "Essential needs: illness, education, marriage",
+        "Housing needs",
+        "Special circumstances",
+        "Education up to 10 times, marriage up to 5"
+      ],
+      "note": "a minimum balance must stay",
+      "ref": "EPFO CBT 13.10.2025; Labour Ministry Annual Report 2025-26"
+    },
+    {
+      "title": "Final withdrawal: **a shorter wait.**",
+      "body": "On 19 Nov 2026, EPFO's Board **approved** cutting the wait for final PF withdrawal from 12 months to 2 months. It applies only once notified after Ministry approval; check epfindia.gov.in.",
+      "ref": "EPFO 240th CBT meeting (Board approval) · PIB 19.11.2026"
+    },
+    {
+      "title": "How to **apply.**",
+      "list": [
+        "Activate your UAN: unifiedportal-mem.epfindia.gov.in",
+        "File claims online on the Member portal",
+        "Check your PF passbook anytime",
+        "It's free. Don't pay agents"
+      ],
+      "ref": "EPFO Member portal; PIB 16.06.2025"
+    },
+    {
+      "title": "Employer **didn't deposit?**",
+      "body": "Check your passbook first. EPFO can assess the dues the employer owes and recover **damages** on top. PF dues are a charge on the company's assets.",
+      "ref": "SS Code 2020 · Sec 19, 125, 128"
+    },
+    {
+      "title": "It's a **crime.**",
+      "body": "An employer who deducts your PF share from wages and doesn't pay it in faces up to **3 years' jail** (normally at least 1 year) and a ₹1 lakh fine.",
+      "ref": "Code on Social Security 2020 · Sec 133"
+    },
+    {
+      "title": "Where to **complain.**",
+      "list": [
+        "EPFiGMS: epfigms.gov.in (UAN + OTP)",
+        "CPGRAMS, the government grievance portal",
+        "PRO at your EPFO regional office"
+      ],
+      "ref": "EPFiGMS (epfigms.gov.in); PIB 16.06.2025"
+    }
+  ],
+  "sources": [
+    "Code on Social Security, 2020 – Sections 15, 16, 19, 125, 128, 133, 164 and First Schedule (in force from 21 Nov 2025, S.O. 5319(E) as corrected by S.O. 5936(E); certain parts from 3 May 2023, S.O. 2060(E))",
+    "Employees' Provident Funds Scheme, 2026 – G.S.R. 525(E), 29 June 2026 (as reported by PIB, 29.07.2026)",
+    "EPFO – 238th CBT meeting press brief, 13.10.2025 (epfindia.gov.in)",
+    "Ministry of Labour & Employment – Annual Report 2025-26, para 23.5(p) (labour.gov.in)",
+    "PIB – 240th CBT meeting, EPF, 19.11.2026; EPFO advisory on official portals, 16.06.2025",
+    "EPFiGMS (epfigms.gov.in); EPFO Member portal (unifiedportal-mem.epfindia.gov.in)"
+  ],
+  "caption": "PF cut from your salary but missing from your account? Here's what to do. 👇\n\n1️⃣ PF now runs under the Code on Social Security, 2020 and the new EPF Scheme, 2026\n2️⃣ Partial withdrawal for illness, education, marriage, housing and special circumstances needs 12 months' service\n3️⃣ EPFO's Board approved cutting the wait for final PF withdrawal from 12 months to 2 months on 19 Nov 2026. It applies only once notified after Ministry approval; check epfindia.gov.in\n4️⃣ Apply free on the EPFO Member portal with your UAN\n5️⃣ Employer deducted PF but didn't deposit it? That's punishable with up to 3 years' jail (normally at least 1 year) and a ₹1 lakh fine\n6️⃣ Complain on EPFiGMS (epfigms.gov.in) or CPGRAMS\n\nSource: Code on Social Security, 2020 (Sec 125, 128, 133, 164); EPF Scheme, 2026; EPFO\n\nThis post is AI-assisted and for general awareness only. It is not legal advice. For your situation, speak to a lawyer.\n\n👉 Like & follow @adalatiq for daily legal facts and know-your-rights tips\n\nStuck with a legal problem? Ask AdalatIQ free → adalatiq.com\n\n#EPF #ProvidentFund #EmployeeRights #UPSC #Constitution #Exam #Job #AdalatIQ"
+}

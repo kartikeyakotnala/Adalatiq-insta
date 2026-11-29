@@ -1,0 +1,59 @@
+{
+  "id": "060-aadhaar-pan-misuse",
+  "lang": "en",
+  "hook": "Someone **misused my Aadhaar** or PAN.",
+  "hook_q": "What can I do?",
+  "slides": [
+    {
+      "title": "Check your **authentication history.**",
+      "body": "UIDAI's Authentication History shows how your Aadhaar was used for authentication in the last six months. You see up to 50 records at a time.",
+      "note": "pick a date range for more",
+      "ref": "UIDAI FAQ · Aadhaar Authentication History"
+    },
+    {
+      "title": "**Lock** your biometrics.",
+      "body": "If your mobile number is registered with Aadhaar, you can lock your biometrics. While locked, your fingerprints, iris or face can't be used for authentication.",
+      "note": "unlock on UIDAI website or app",
+      "ref": "UIDAI FAQ · Biometric Lock/Unlock"
+    },
+    {
+      "title": "Or lock your **whole Aadhaar.**",
+      "body": "Aadhaar (UID) Lock stops every kind of authentication with your Aadhaar number. To unlock it, you need your latest Virtual ID (VID).",
+      "ref": "UIDAI FAQ · Aadhaar Lock/Unlock"
+    },
+    {
+      "title": "Report it to **UIDAI.**",
+      "list": [
+        "Call toll-free 1947",
+        "Email help@uidai.gov.in",
+        "Grievance section on uidai.gov.in",
+        "Walk in to your State's UIDAI regional office"
+      ],
+      "note": "1947 self-service runs 24x7",
+      "ref": "UIDAI · Grievance Redressal Channels"
+    },
+    {
+      "title": "PAN misused? **Check your AIS.**",
+      "body": "On the income tax e-filing portal, open your Annual Information Statement. If an entry isn't yours, use Give Feedback and choose \"not related\".",
+      "note": "AIS is now Form 168",
+      "ref": "Income Tax Dept · Form 168 FAQ 10"
+    },
+    {
+      "title": "E-filing account misused? **Police first.**",
+      "body": "The Income Tax Department says: report it to the police or cyber cell first. Then email the department your complaint with the FIR copy, from your registered email.",
+      "ref": "incometax.gov.in · e-Filing Account Misuse"
+    },
+    {
+      "title": "Lost money? **Call 1930.**",
+      "body": "Report cyber fraud immediately on the National Cyber Crime Helpline 1930, or on cybercrime.gov.in.",
+      "ref": "MHA (I4C) · PIB, 7 Aug 2026"
+    }
+  ],
+  "sources": [
+    "Unique Identification Authority of India (uidai.gov.in) – FAQs on Aadhaar Authentication History, Biometric Lock/Unlock, Aadhaar (UID) Lock/Unlock; Grievance Redressal Channels; CRM Division",
+    "Income Tax Department (incometax.gov.in) – e-Filing Account Misuse page",
+    "Income Tax Department (incometaxindia.gov.in) – FAQs on Form No. 168 (earlier Form 26AS)",
+    "Ministry of Home Affairs, I4C – PIB release, 7 Aug 2026 (1930 and cybercrime.gov.in)"
+  ],
+  "caption": "Someone misused your Aadhaar or PAN? Here's what you can do. 👇\n\n1️⃣ Check your Aadhaar Authentication History for the last six months\n2️⃣ Lock your biometrics, or lock your whole Aadhaar, on the UIDAI website or app\n3️⃣ Report it to UIDAI: call toll-free 1947 or email help@uidai.gov.in\n4️⃣ PAN misused? Check your AIS on the e-filing portal and mark entries that aren't yours as \"not related\"\n5️⃣ E-filing account misused? Report it to the police or cyber cell first\n6️⃣ Lost money? Call 1930 or report on cybercrime.gov.in right away\n\nSource: UIDAI FAQs; Income Tax Department; MHA (I4C)\n\nThis post is AI-assisted and for general awareness only. It is not legal advice. For your situation, speak to a lawyer.\n\n👉 Like & follow @adalatiq for daily legal facts and know-your-rights tips\n\nStuck with a legal problem? Ask AdalatIQ free → adalatiq.com\n\n#Aadhaar #PAN #CyberFraud #UPSC #Constitution #Exam #Job #AdalatIQ"
+}

@@ -1,0 +1,66 @@
+{
+  "id": "056-minimum-wage",
+  "lang": "en",
+  "hook": "Is my boss paying me **less than minimum wage?**",
+  "hook_q": "What is the minimum wage and who sets it?",
+  "slides": [
+    {
+      "title": "Minimum wage is **your right.**",
+      "body": "No employer can pay any employee less than the notified minimum rate. Under the Code on Wages, this covers **all employees**, organised and unorganised.",
+      "ref": "Code on Wages 2019 · Sec 5; PIB 23.11.2025"
+    },
+    {
+      "title": "Who **sets it?**",
+      "list": [
+        "Centre: railways, mines, major ports, banks, insurance and other listed units",
+        "Your State Government: all other workplaces"
+      ],
+      "note": "no single national rate",
+      "ref": "Code on Wages 2019 · Sec 2(d), 6(1)"
+    },
+    {
+      "title": "The **floor wage.**",
+      "body": "The Centre fixes a floor wage based on a worker's minimum living standards. **State rates can't be lower**, and rates already above it can't be cut.",
+      "ref": "Code on Wages 2019 · Sec 9"
+    },
+    {
+      "title": "Why your rate **differs.**",
+      "list": [
+        "Skill: unskilled to highly skilled",
+        "Geographical area",
+        "Hard conditions, like heat or humidity",
+        "Fixed per hour, day or month"
+      ],
+      "note": "check your State's notification",
+      "ref": "Code on Wages 2019 · Sec 6(4), 6(6)"
+    },
+    {
+      "title": "Reviewed **ordinarily every 5 years.**",
+      "body": "Governments must ordinarily review or revise minimum wages at intervals of **up to five years.** A revised rate usually applies three months after it is issued.",
+      "ref": "Code on Wages 2019 · Sec 8"
+    },
+    {
+      "title": "Also **guaranteed.**",
+      "list": [
+        "No wage discrimination based on gender",
+        "Overtime at least **twice** the normal rate"
+      ],
+      "ref": "Code on Wages 2019 · Sec 3, 14"
+    },
+    {
+      "title": "Paid less? **Claim it.**",
+      "list": [
+        "File a claim within **3 years**",
+        "Before the authority under the Code",
+        "Your union or an Inspector-cum-Facilitator can file too",
+        "Compensation up to **10 times** the claim"
+      ],
+      "ref": "Code on Wages 2019 · Sec 45"
+    }
+  ],
+  "sources": [
+    "Code on Wages, 2019 – Sections 2(d), 3, 5, 6, 8, 9, 14, 45, 69 (in force from 21 Nov 2025, S.O. 5322(E))",
+    "PIB Factsheet – Code on Wages, 2019, 23 Nov 2025 (pib.gov.in)"
+  ],
+  "caption": "Not sure if you're getting the minimum wage? Here's who sets it. 👇\n\n1️⃣ No employer can pay any employee less than the notified minimum wage\n2️⃣ The Centre sets it for railways, mines, ports, banks and similar units. Your State sets it for everyone else\n3️⃣ No State rate can be below the floor wage fixed by the Centre\n4️⃣ Rates differ by skill, area and working conditions, so check your State's notification\n5️⃣ Rates must ordinarily be reviewed or revised at least every 5 years\n6️⃣ Paid less? File a claim within 3 years. Compensation can be up to 10 times the claim\n⚠️ The Code on Wages, 2019 replaced the Minimum Wages Act, 1948 from 21 Nov 2025\n\nSource: Code on Wages, 2019 (Sec 5, 6, 8, 9, 45)\n\nThis post is AI-assisted and for general awareness only. It is not legal advice. For your situation, speak to a lawyer.\n\n👉 Like & follow @adalatiq for daily legal facts and know-your-rights tips\n\nStuck with a legal problem? Ask AdalatIQ free → adalatiq.com\n\n#MinimumWage #CodeOnWages #WorkersRights #UPSC #Constitution #Exam #Job #AdalatIQ"
+}

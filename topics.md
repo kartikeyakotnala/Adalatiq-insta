@@ -23,6 +23,9 @@ language codes, e.g. `- [x] Question — 003 (en, ta)`.
 - [x] Someone shared my private photos online. What can I do? — 018 (en)
 - [x] What happens if I witness a road accident and help the victim? — 019 (en)
 - [x] Is it a crime to not return borrowed money? — 020 (en)
+- [ ] What is the difference between a cognizable and non-cognizable offence?
+- [ ] What is a chargesheet, and how long do police have to file it?
+- [ ] What is default bail?
 
 ## Free legal help and courts
 - [x] I can't afford a lawyer. Can I get one for free? — 002 (en, hi)
@@ -33,6 +36,7 @@ language codes, e.g. `- [x] Question — 003 (en, ta)`.
 - [x] How long do I have to file a case? (limitation periods) — 026 (en)
 - [x] What is an affidavit and when do I need one? — 027 (en)
 - [x] What is victim compensation and how do I apply? — 028 (en)
+- [ ] What is a Public Interest Litigation and who can file one?
 
 ## Consumer rights
 - [x] A shop refused to refund a defective product. What can I do? — 029 (en)
@@ -43,6 +47,9 @@ language codes, e.g. `- [x] Question — 003 (en, ta)`.
 - [x] My insurance claim was rejected. What can I do? — 032 (en)
 - [x] Can a restaurant force me to pay a service charge? — 033 (en)
 - [x] My bank charged me for something I didn't agree to. Where do I complain? — 034 (en)
+- [ ] Can a shop refuse to accept coins or a valid currency note?
+- [ ] Can an online seller cancel my order after I've paid?
+- [ ] How do I stop spam calls and SMS, and complain about them?
 
 ## Renting and property
 - [ ] Can my landlord keep my security deposit? — skipped 2026-11-15: deposit caps and refund rules are State rent-law specific
@@ -55,6 +62,8 @@ language codes, e.g. `- [x] Question — 003 (en, ta)`.
 - [x] How do I make a valid will? — 037 (en)
 - [x] What is a succession certificate and when do I need one? — 040 (en)
 - [x] Someone has illegally occupied my land. What can I do? — 041 (en)
+- [ ] What is a power of attorney and when should I use one?
+- [ ] Does a nominee become the owner of a bank account or property?
 
 ## Family and marriage
 - [x] How do I register my marriage? — 042 (en)
@@ -67,35 +76,41 @@ language codes, e.g. `- [x] Question — 003 (en, ta)`.
 - [x] Can I adopt a child as a single parent? — 049 (en)
 - [x] Is a live-in relationship legal in India? — 050 (en)
 - [ ] How do I change my name legally? — drafted as 051 on 2026-11-22 but held: deptpub.gov.in uploaded a revised adult name-change guideline (30 Oct 2026) that couldn't be opened to check
+- [ ] Can a husband claim maintenance from his wife?
+- [ ] How does a contested divorce work?
 
 ## Work and money
 - [x] My employer hasn't paid my salary. What can I do? — 052 (en)
 - [x] Can my employer fire me without notice? — 053 (en)
 - [x] Am I entitled to gratuity, and how is it calculated? — 054 (en)
-- [ ] How do I withdraw my PF and what if my employer didn't deposit it?
-- [ ] What is the minimum wage and who sets it?
-- [ ] What maternity benefits do working women get?
-- [ ] How do I complain about sexual harassment at work?
+- [x] How do I withdraw my PF and what if my employer didn't deposit it? — 055 (en)
+- [x] What is the minimum wage and who sets it? — 056 (en)
+- [x] What maternity benefits do working women get? — 057 (en)
+- [x] How do I complain about sexual harassment at work? — 058 (en)
 - [x] A cheque given to me bounced. What can I do? — 006 (en)
-- [ ] Recovery agents are harassing me. Is that legal?
-- [ ] Someone used my Aadhaar or PAN fraudulently. What can I do?
+- [ ] Recovery agents are harassing me. Is that legal? — drafted as 059 on 2026-11-29 but held: RBI replaces the recovery-agent paras of its conduct directions from 1 Jan 2027; redo against the new text
+- [x] Someone used my Aadhaar or PAN fraudulently. What can I do? — 060 (en)
+- [ ] What is ESIC and what benefits does it give workers?
+- [ ] How many working hours and how much paid leave am I entitled to?
 
 ## Government and documents
 - [x] How do I file an RTI application? — 004 (en)
-- [ ] My RTI was not answered in 30 days. What next?
-- [ ] How do I get a birth or death certificate if it was never registered?
-- [ ] How do I complain about a government official asking for a bribe?
-- [ ] How do I get a lost document (marksheet, property paper) replaced?
-- [ ] What is a caste certificate and how do I apply for one?
+- [x] My RTI was not answered in 30 days. What next? — 061 (en)
+- [x] How do I get a birth or death certificate if it was never registered? — 062 (en)
+- [x] How do I complain about a government official asking for a bribe? — 063 (en)
+- [ ] How do I get a lost document (marksheet, property paper) replaced? — skipped 2026-11-29: procedure depends on the board/State and the document
+- [ ] What is a caste certificate and how do I apply for one? — skipped 2026-11-29: issued under State rules; procedure varies by State
+- [ ] How do I file a grievance on CPGRAMS?
 
 ## Women, children and senior citizens
-- [ ] What are a woman's rights at a police station?
-- [ ] What is POCSO and how do I report child sexual abuse?
-- [ ] Is child marriage void, and how do I stop one?
-- [ ] Can children be made to work? What does the law say?
-- [ ] My children have taken my property and abandoned me. What can I do?
-- [ ] What is the legal age of marriage in India?
-- [ ] Is stalking a crime?
+- [x] What are a woman's rights at a police station? — 064 (en)
+- [x] What is POCSO and how do I report child sexual abuse? — 065 (en)
+- [x] Is child marriage void, and how do I stop one? — 066 (en)
+- [x] Can children be made to work? What does the law say? — 067 (en)
+- [x] My children have taken my property and abandoned me. What can I do? — 068 (en)
+- [ ] What is the legal age of marriage in India? — drafted as 069 on 2026-11-29, not used: repeats most of 066 (child marriage); trim to the age rules before using
+- [x] Is stalking a crime? — 070 (en)
+- [ ] How do I get a free seat in a private school under the RTE Act?
 
 ## Roads, vehicles and daily life
 - [ ] What documents must I carry while driving?
@@ -107,3 +122,8 @@ language codes, e.g. `- [x] Question — 003 (en, ta)`.
 - [ ] Can a hospital hold a patient or body until the bill is paid?
 - [ ] Can a school refuse admission or hold my child's TC over unpaid fees?
 - [ ] Is ragging a crime and how do I report it?
+- [ ] What are my rights if my flight is delayed or cancelled?
+- [ ] What are my rights if my train is cancelled or late?
+- [ ] Is it legal to fly a drone in India?
+- [ ] Who pays compensation in a hit-and-run accident?
+- [ ] Can I get a copy of my medical records from a hospital?

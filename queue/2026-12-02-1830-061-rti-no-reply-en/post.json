@@ -1,0 +1,64 @@
+{
+  "id": "061-rti-no-reply",
+  "lang": "en",
+  "hook": "I filed an RTI and got **no reply** in 30 days.",
+  "hook_q": "What can I do now?",
+  "slides": [
+    {
+      "title": "Silence counts as **refusal.**",
+      "body": "The Public Information Officer must decide within 30 days of receiving your request. If they don't, the law treats your request as refused, and you can appeal.",
+      "ref": "RTI Act 2005 · Sec 7(1), 7(2)"
+    },
+    {
+      "title": "Late information must be **free.**",
+      "body": "If the public authority misses the time limit, the information has to be given to you free of charge.",
+      "ref": "RTI Act 2005 · Sec 7(6)"
+    },
+    {
+      "title": "Your **appeal clock.**",
+      "note": "90 days from first appeal's due date",
+      "ref": "RTI Act 2005 · Sec 19(1), 19(3)",
+      "list": [
+        "Day 30: no decision means deemed refusal",
+        "First appeal: within 30 days, to the PIO's senior officer",
+        "Second appeal: within 90 days, to the Information Commission"
+      ]
+    },
+    {
+      "title": "The first appeal **has a deadline too.**",
+      "body": "The senior officer must decide your first appeal within 30 days. It can stretch to 45 days in total, but only with reasons in writing.",
+      "note": "late appeals allowed for sufficient cause",
+      "ref": "RTI Act 2005 · Sec 19(1), 19(6)"
+    },
+    {
+      "title": "Or file a **complaint.**",
+      "body": "You can also complain directly to the Central or State Information Commission if you got no response within the time limit.",
+      "ref": "RTI Act 2005 · Sec 18(1)(c)"
+    },
+    {
+      "title": "The officer can be **fined.**",
+      "list": [
+        "Rs 250 for each day of delay",
+        "Total penalty capped at Rs 25,000",
+        "Only if delay had no reasonable cause",
+        "Officer is heard before any penalty"
+      ],
+      "ref": "RTI Act 2005 · Sec 20(1)"
+    },
+    {
+      "title": "Where to **file.**",
+      "list": [
+        "Central bodies: rtionline.gov.in (request, first appeal)",
+        "Second appeal or complaint to CIC: dss.cic.gov.in",
+        "State bodies: not on rtionline; use your State's process"
+      ],
+      "ref": "DoPT RTI Online · Central Information Commission"
+    }
+  ],
+  "sources": [
+    "The Right to Information Act, 2005 (as amended, incl. by s.44(3) of the Digital Personal Data Protection Act, 2023 w.e.f. 13 Nov 2025) – Sections 7(1), 7(2), 7(6), 18(1)(c), 19(1), 19(3), 19(6), 20(1)",
+    "RTI Online portal guidelines, Department of Personnel & Training (rtionline.gov.in)",
+    "Central Information Commission – Second Appeal Guidelines (cic.gov.in)"
+  ],
+  "caption": "No reply to your RTI in 30 days? Here's what you can do. 👇\n\n1️⃣ No decision in 30 days is treated as a refusal\n2️⃣ Information given after the deadline must be free\n3️⃣ File a first appeal to the senior officer within 30 days\n4️⃣ Second appeal to the Information Commission within 90 days\n5️⃣ You can also complain directly to the Information Commission\n6️⃣ The officer can be fined Rs 250 a day, up to Rs 25,000\n\nSource: Right to Information Act, 2005 – Sections 7, 18, 19, 20\n\nThis post is AI-assisted and for general awareness only. It is not legal advice. For your situation, speak to a lawyer.\n\n👉 Like & follow @adalatiq for daily legal facts and know-your-rights tips\n\nStuck with a legal problem? Ask AdalatIQ free → adalatiq.com\n\n#RTI #RightToInformation #KnowYourRights #UPSC #Constitution #Exam #Job #AdalatIQ"
+}

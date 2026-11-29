@@ -1,0 +1,73 @@
+{
+  "id": "062-late-birth-registration",
+  "lang": "en",
+  "hook": "My birth was **never registered.**",
+  "hook_q": "Can I still get a certificate?",
+  "slides": [
+    {
+      "title": "Yes, **late registration** is allowed.",
+      "body": "A birth or death that wasn't reported on time can still be registered later under the delayed registration rules. The same rules cover death certificates.",
+      "ref": "RBD Act 1969 · Sec 13; ORGI CRS FAQ"
+    },
+    {
+      "title": "The normal window: **21 days.**",
+      "body": "Births and deaths should be reported within 21 days of the event. Reported within this period, no fee is charged.",
+      "ref": "ORGI CRS FAQ · Q1, Q2"
+    },
+    {
+      "title": "The first year: **fee or permission.**",
+      "timeline": [
+        {
+          "date": "Within 21 days",
+          "text": "Normal registration, free"
+        },
+        {
+          "date": "Up to 30 days",
+          "text": "Registered on paying a late fee"
+        },
+        {
+          "date": "30 days to 1 year",
+          "text": "District Registrar's written permission, plus fee"
+        }
+      ],
+      "ref": "RBD Act 1969 · Sec 13(1), 13(2)"
+    },
+    {
+      "title": "After a year: **you need an order.**",
+      "timeline": [
+        {
+          "date": "1 to 2 years",
+          "text": "Order of DM, SDM or Executive Magistrate"
+        },
+        {
+          "date": "Over 2 years",
+          "text": "Order of Judicial Magistrate, First Class"
+        }
+      ],
+      "note": "new 2-year rule from 1 Oct 2026",
+      "ref": "RBD Act 1969 · Sec 13 (as amended 2026); PIB, Aug 2026"
+    },
+    {
+      "title": "Facts are **checked first.**",
+      "body": "The magistrate passes the order only after verifying that the birth or death details are correct.",
+      "ref": "RBD Act 1969 · Sec 13(3); AIR, 17 Sep 2026"
+    },
+    {
+      "title": "Fees **depend on your State.**",
+      "body": "The Act only says fees are 'as may be prescribed'. Each State Government makes the rules on delayed registration fees and who grants permission.",
+      "ref": "RBD Act 1969 · Sec 13, 30(2)(f), (g)"
+    },
+    {
+      "title": "Where to **apply.**",
+      "body": "Go to the Registrar of the local area where the birth or death happened. Once registered, one copy of the certificate is free.",
+      "ref": "RBD Act 1969 · Sec 7, 12; ORGI CRS FAQ"
+    }
+  ],
+  "sources": [
+    "The Registration of Births and Deaths Act, 1969 (as amended by Act 20 of 2023) – Sections 7, 12, 13, 30",
+    "The Registration of Births and Deaths (Amendment) Act, 2026 – amends Section 13 (delayed registration after one and two years), in force from 1 October 2026",
+    "Office of the Registrar General, India – Civil Registration System FAQ (crsorgi.gov.in)",
+    "All India Radio News (newsonair.gov.in), 17 Sep 2026 and 1 Oct 2026"
+  ],
+  "caption": "Your birth or a death in the family was never registered? It can still be done. 👇\n\n1️⃣ Births and deaths should be reported within 21 days, free\n2️⃣ Up to 30 days: registered on paying a late fee\n3️⃣ 30 days to 1 year: District Registrar's written permission needed\n4️⃣ 1 to 2 years: order of a DM, SDM or Executive Magistrate\n5️⃣ Over 2 years: order of a Judicial Magistrate First Class (from 1 Oct 2026)\n6️⃣ Fees are set by your State's rules\n\nSource: Registration of Births and Deaths Act, 1969 – Section 13 (as amended in 2023 and 2026)\n\nThis post is AI-assisted and for general awareness only. It is not legal advice. For your situation, speak to a lawyer.\n\n👉 Like & follow @adalatiq for daily legal facts and know-your-rights tips\n\nStuck with a legal problem? Ask AdalatIQ free → adalatiq.com\n\n#BirthCertificate #DeathCertificate #CivilRegistration #UPSC #Constitution #Exam #Job #AdalatIQ"
+}

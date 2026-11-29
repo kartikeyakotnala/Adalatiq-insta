@@ -1,0 +1,57 @@
+{
+  "id": "064-woman-police-station",
+  "lang": "en",
+  "hook": "The police want me at the station. **Do I have to go?**",
+  "hook_q": "What are a woman's rights at a police station?",
+  "slides": [
+    {
+      "title": "Witness? Police **come to you.**",
+      "body": "Police can order witnesses to attend, but a woman cannot be required to attend anywhere other than the place where she lives. She may still go to the station if she wishes.",
+      "ref": "BNSS 2023 · Sec 179(1) & provisos"
+    },
+    {
+      "title": "Complaint taken by a **woman officer.**",
+      "body": "If a woman reports that she faced rape, sexual harassment, stalking, voyeurism, acid attack, or an assault or insult to her modesty, a **woman police officer** or woman officer must record it.",
+      "note": "FIR copy is free",
+      "ref": "BNSS 2023 · Sec 173(1) proviso, 173(2)"
+    },
+    {
+      "title": "Her **statement**, with dignity.",
+      "list": [
+        "Victim of a listed sexual offence: statement by a woman officer",
+        "Rape survivor: at her home or chosen place",
+        "Sexual-offence victim before a Magistrate: a woman Magistrate, if practicable"
+      ],
+      "ref": "BNSS 2023 · Sec 180(3), 176(1), 183(6)(a) provisos"
+    },
+    {
+      "title": "Search and medical exam: **women only.**",
+      "list": [
+        "A woman is searched only by another woman",
+        "With strict regard to decency",
+        "Arrested woman's medical exam: by or under a female doctor"
+      ],
+      "ref": "BNSS 2023 · Sec 49(2), 51(2), 53 proviso"
+    },
+    {
+      "title": "Arrest at **night?** Only rarely.",
+      "body": "No woman may be arrested after sunset and before sunrise, except in exceptional circumstances with a Magistrate's prior permission.",
+      "ref": "BNSS 2023 · Sec 43(5)"
+    },
+    {
+      "title": "Need help? **Call.**",
+      "list": [
+        "112: single emergency number",
+        "181: Women Helpline, 24-hour, toll-free",
+        "FIR at any police station, wherever it happened"
+      ],
+      "ref": "MWCD via PIB (7 Aug 2026); BNSS 2023 · Sec 173(1)"
+    }
+  ],
+  "sources": [
+    "Bharatiya Nagarik Suraksha Sanhita, 2023 – Sections 43(5), 49(2), 51(2), 53, 173(1)-(2), 176(1), 179(1), 180(3), 183(6)(a) (indiacode.nic.in)",
+    "Bharatiya Nyaya Sanhita, 2023 – Sections 64-71, 74-79, 124 (headings; Govt. of West Bengal, Home Dept copy)",
+    "Ministry of Women and Child Development – PIB release, 7 Aug 2026 (Women Helpline 181, ERSS-112)"
+  ],
+  "caption": "Asked to come to the police station? Here are your rights as a woman. 👇\n\n1️⃣ As a witness, a woman can't be required to attend anywhere other than where she lives\n2️⃣ Complaints of rape, sexual harassment, stalking or acid attack must be recorded by a woman officer\n3️⃣ A rape survivor's statement is recorded at her home or a place of her choice\n4️⃣ A woman can be searched only by another woman; an arrested woman's medical exam is by or under a female doctor\n5️⃣ No arrest after sunset and before sunrise, except in exceptional cases with a Magistrate's permission\n6️⃣ Emergency: dial 112. Women Helpline: 181\n\nSource: Bharatiya Nagarik Suraksha Sanhita, 2023 (Sec 43, 49, 53, 173, 176, 179, 180, 183)\n\nThis post is AI-assisted and for general awareness only. It is not legal advice. For your situation, speak to a lawyer.\n\n👉 Like & follow @adalatiq for daily legal facts and know-your-rights tips\n\nStuck with a legal problem? Ask AdalatIQ free → adalatiq.com\n\n#WomensRights #BNSS #PoliceStation #UPSC #Constitution #Exam #Job #AdalatIQ"
+}

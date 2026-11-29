@@ -1,0 +1,67 @@
+{
+  "id": "063-bribe-complaint",
+  "lang": "en",
+  "hook": "A government officer is asking me for a **bribe.**",
+  "hook_q": "Where do I complain?",
+  "slides": [
+    {
+      "title": "Asking is **itself a crime.**",
+      "body": "A public servant who obtains, accepts or even attempts to obtain an undue advantage to do their duty improperly faces 3 to 7 years in jail, plus a fine.",
+      "ref": "PC Act 1988 · Sec 7"
+    },
+    {
+      "title": "Paying is **also a crime.**",
+      "body": "Anyone who gives or promises an undue advantage to get a public servant to act improperly can get up to 7 years in jail, a fine, or both.",
+      "ref": "PC Act 1988 · Sec 8(1)"
+    },
+    {
+      "title": "Forced to pay? **Report within 7 days.**",
+      "body": "Section 8 does not apply if you were compelled to pay. But you must report it to a law enforcement authority or investigating agency within 7 days of paying.",
+      "note": "better still, report before paying",
+      "ref": "PC Act 1988 · Sec 8(1), provisos"
+    },
+    {
+      "title": "Helping a **trap** is protected.",
+      "body": "If you first inform the agency, and then hand over money to help it investigate, Section 8 does not apply to you.",
+      "ref": "PC Act 1988 · Sec 8(2)"
+    },
+    {
+      "title": "Who handles **your complaint?**",
+      "list": [
+        "Central Govt employees: CBI",
+        "Senior Central officers: Central Vigilance Commission",
+        "State Govt employees: your State's police or anti-corruption agency"
+      ],
+      "note": "State agencies differ by State",
+      "ref": "CBI (cbi.gov.in) · CVC (cvc.gov.in)"
+    },
+    {
+      "title": "Complaining to **the CVC.**",
+      "list": [
+        "Online: portal.cvc.gov.in",
+        "Or in writing, by post",
+        "Only for officers in CVC's listed categories",
+        "Not for State Government matters"
+      ],
+      "ref": "CVC · Lok Sabha answer, 3 July 2019"
+    },
+    {
+      "title": "The **Lokpal** route.",
+      "list": [
+        "Covers Central Govt officials, Group A to D",
+        "Use the prescribed form with an affidavit",
+        "No fee to file",
+        "Act must be within the last 7 years"
+      ],
+      "ref": "Lokpal of India FAQ · Lokpal Act 2013 Sec 14, 53"
+    }
+  ],
+  "sources": [
+    "The Prevention of Corruption Act, 1988 (as amended by Act 16 of 2018) – Sections 7, 8",
+    "Central Bureau of Investigation – CBI & its Roles (cbi.gov.in)",
+    "Central Vigilance Commission – complaint jurisdiction (cvc.gov.in)",
+    "Lok Sabha Unstarred Question No. 1938, 3 July 2019 (eparlib.nic.in)",
+    "Lokpal of India – Frequently Asked Questions (lokpal.gov.in)"
+  ],
+  "caption": "A government officer is asking you for a bribe? Here's where to complain. 👇\n\n1️⃣ Asking for or taking a bribe can mean 3 to 7 years in jail\n2️⃣ Giving a bribe is also a crime, up to 7 years\n3️⃣ Forced to pay? Report to the police or an anti-corruption agency within 7 days\n4️⃣ Central Govt employees: CBI. Senior Central officers: CVC at portal.cvc.gov.in\n5️⃣ State Govt employees: your State's police or anti-corruption agency\n6️⃣ Lokpal also takes complaints about Central officials, with no fee\n\nSource: Prevention of Corruption Act, 1988 – Sections 7, 8\n\nThis post is AI-assisted and for general awareness only. It is not legal advice. For your situation, speak to a lawyer.\n\n👉 Like & follow @adalatiq for daily legal facts and know-your-rights tips\n\nStuck with a legal problem? Ask AdalatIQ free → adalatiq.com\n\n#AntiCorruption #Bribery #KnowYourRights #UPSC #Constitution #Exam #Job #AdalatIQ"
+}

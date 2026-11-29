@@ -1,0 +1,75 @@
+{
+  "id": "065-pocso-report",
+  "lang": "en",
+  "hook": "I think a child is being **abused.** What do I do?",
+  "hook_q": "What is POCSO and how do I report abuse?",
+  "slides": [
+    {
+      "title": "POCSO protects **every child.**",
+      "body": "The POCSO Act deals with sexual offences against children. A child means **any person below 18**, whether a girl or a boy.",
+      "ref": "POCSO Act 2012 · Sec 2(1)(d)"
+    },
+    {
+      "title": "Suspect it? **Report it.**",
+      "body": "Anyone, including the child, who fears an offence may happen or knows one has happened must tell the **Special Juvenile Police Unit** or the local police.",
+      "note": "Good-faith reporting: no liability",
+      "ref": "POCSO Act 2012 · Sec 19(1), 19(7)"
+    },
+    {
+      "title": "Staying silent is **an offence.**",
+      "list": [
+        "Not reporting: up to 6 months' jail, or fine, or both",
+        "Institution head not reporting a subordinate's offence: up to 1 year + fine",
+        "The child is never punished for not reporting"
+      ],
+      "ref": "POCSO Act 2012 · Sec 21(1), (2), (3)"
+    },
+    {
+      "title": "The child's **statement.**",
+      "list": [
+        "At the child's home or a place they choose",
+        "By a woman officer (SI or above), where practicable",
+        "Officer not in uniform; accused kept away",
+        "No child kept at a police station at night"
+      ],
+      "ref": "POCSO Act 2012 · Sec 24(1)-(4)"
+    },
+    {
+      "title": "Identity stays **secret.**",
+      "body": "Media cannot reveal the child's name, address, photo, family, school or neighbourhood, unless the Special Court permits it in the child's interest. The case is heard **in camera.**",
+      "ref": "POCSO Act 2012 · Sec 23(2), 33(7), 37"
+    },
+    {
+      "title": "Deadlines that **matter.**",
+      "timeline": [
+        {
+          "date": "24 hours",
+          "text": "Police tell the Child Welfare Committee and Special Court"
+        },
+        {
+          "date": "30 days",
+          "text": "Child's evidence recorded after court takes cognizance"
+        },
+        {
+          "date": "1 year",
+          "text": "Trial to finish, as far as possible"
+        }
+      ],
+      "ref": "POCSO Act 2012 · Sec 19(6), 35(1), 35(2)"
+    },
+    {
+      "title": "Where to **report.**",
+      "list": [
+        "Local police or Special Juvenile Police Unit",
+        "Child Helpline 1098 (24x7)",
+        "Emergency: 112"
+      ],
+      "ref": "POCSO Act 2012 · Sec 19(1); MWCD via PIB (7 Aug 2026)"
+    }
+  ],
+  "sources": [
+    "Protection of Children from Sexual Offences Act, 2012 (as amended by Act 25 of 2019) – Sections 2(1)(d), 19, 21, 23, 24, 33(7), 35, 37 (official consolidated copy, Jharkhand High Court; India Code)",
+    "Ministry of Women and Child Development – PIB release, 7 Aug 2026 (Child Helpline 1098, ERSS-112)"
+  ],
+  "caption": "Worried a child is being sexually abused? Here's what the law says you must do. 👇\n\n1️⃣ POCSO protects every child: anyone below 18, girl or boy\n2️⃣ If you suspect or know of abuse, you must tell the police or the Special Juvenile Police Unit\n3️⃣ Not reporting can mean up to 6 months' jail or a fine; reporting in good faith carries no liability\n4️⃣ The child's statement is taken at home, by a woman officer where practicable, not in uniform\n5️⃣ The media must not reveal the child's name, photo, school or address unless the Special Court allows it in the child's interest\n6️⃣ Call Child Helpline 1098 or emergency 112\n\nSource: Protection of Children from Sexual Offences Act, 2012 (Sec 2, 19, 21, 23, 24, 33, 35, 37)\n\nThis post is AI-assisted and for general awareness only. It is not legal advice. For your situation, speak to a lawyer.\n\n👉 Like & follow @adalatiq for daily legal facts and know-your-rights tips\n\nStuck with a legal problem? Ask AdalatIQ free → adalatiq.com\n\n#POCSO #ChildSafety #ChildRights #UPSC #Constitution #Exam #Job #AdalatIQ"
+}

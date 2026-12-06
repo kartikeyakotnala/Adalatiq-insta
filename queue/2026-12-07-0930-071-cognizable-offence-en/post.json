@@ -1,0 +1,52 @@
+{
+  "id": "071-cognizable-offence",
+  "lang": "en",
+  "hook": "Police said they **can't investigate** without a Magistrate's order.",
+  "hook_q": "What's the difference between a cognizable and non-cognizable offence?",
+  "slides": [
+    {
+      "title": "Cognizable: arrest **without a warrant.**",
+      "body": "A cognizable offence is one where a police officer may arrest **without a warrant**, as per the BNSS First Schedule or any other law in force.",
+      "ref": "Bharatiya Nagarik Suraksha Sanhita 2023 · Sec 2(1)(g)"
+    },
+    {
+      "title": "Non-cognizable: **no arrest** without a warrant.",
+      "body": "In a non-cognizable offence, a police officer has no authority to arrest without a warrant.",
+      "ref": "BNSS 2023 · Sec 2(1)(o)"
+    },
+    {
+      "title": "Cognizable? Police can **act straight away.**",
+      "body": "Information can be given orally or electronically to any police station, whatever the area of the crime. The officer in charge may investigate cases within the station's area **without a Magistrate's order.**",
+      "ref": "BNSS 2023 · Sec 173(1), 175(1)"
+    },
+    {
+      "title": "Non-cognizable? What **police must do.**",
+      "list": [
+        "Enter the substance of your information in a book",
+        "Refer you to the Magistrate",
+        "Send daily diary reports to the Magistrate fortnightly"
+      ],
+      "ref": "BNSS 2023 · Sec 174(1)"
+    },
+    {
+      "title": "No probe without a **Magistrate's order.**",
+      "body": "Police can't investigate a non-cognizable case without an order from a Magistrate with power to try it or commit it for trial. Even then, **no arrest** without a warrant.",
+      "ref": "BNSS 2023 · Sec 174(2), 174(3)"
+    },
+    {
+      "title": "Your next step: **the Magistrate.**",
+      "body": "You can make a complaint to a Magistrate, orally or in writing, saying that someone, known or unknown, has committed an offence.",
+      "ref": "BNSS 2023 · Sec 2(1)(h), 174(1)"
+    },
+    {
+      "title": "Mixed case? It's **cognizable.**",
+      "body": "If a case involves two or more offences and at least one is cognizable, the whole case is treated as cognizable, even if the others are non-cognizable.",
+      "ref": "BNSS 2023 · Sec 174(4)"
+    }
+  ],
+  "sources": [
+    "Bharatiya Nagarik Suraksha Sanhita, 2023 – Sections 2(1)(g), 2(1)(h), 2(1)(o), 173(1), 174, 175(1) (indiacode.nic.in)",
+    "West Bengal Judicial Academy – Primer on New Criminal Laws, 2024 (calcuttahighcourt.gov.in), on Sec 174"
+  ],
+  "caption": "Police said they can't investigate without a Magistrate's order? It may be a non-cognizable offence. 👇\n\n1️⃣ Cognizable: police may arrest without a warrant\n2️⃣ Non-cognizable: police have no authority to arrest without a warrant\n3️⃣ In a cognizable case, the officer in charge may investigate cases in the station's area without a Magistrate's order\n4️⃣ In a non-cognizable case, police record the information and refer you to the Magistrate\n5️⃣ They can't investigate it without a Magistrate's order\n6️⃣ You can make a complaint to the Magistrate, orally or in writing\n\nSource: Bharatiya Nagarik Suraksha Sanhita, 2023 – Sections 2, 173, 174, 175\n\nThis post is AI-assisted and for general awareness only. It is not legal advice. For your situation, speak to a lawyer.\n\n👉 Like & follow @adalatiq for daily legal facts and know-your-rights tips\n\nStuck with a legal problem? Ask AdalatIQ free → adalatiq.com\n\n#KnowYourRights #BNSS #Police #UPSC #Constitution #Exam #Job #AdalatIQ"
+}

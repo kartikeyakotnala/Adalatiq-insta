@@ -1,0 +1,51 @@
+{
+  "id": "076-online-order-cancelled",
+  "lang": "en",
+  "hook": "I paid, then the seller **cancelled my order.**",
+  "hook_q": "Can an online seller cancel my order after I've paid?",
+  "slides": [
+    {
+      "title": "Cancellation charges **cut both ways.**",
+      "body": "A platform can't charge you for cancelling after you confirm a purchase, unless it also bears **similar charges** when it cancels your order unilaterally, for any reason.",
+      "ref": "E-Commerce Rules 2020 · Rule 4(8)"
+    },
+    {
+      "title": "Your refund **must be paid.**",
+      "body": "Platforms must pay accepted refund requests within a reasonable time, as prescribed by the RBI or any other competent authority, or as applicable law requires.",
+      "ref": "E-Commerce Rules 2020 · Rule 4(10)"
+    },
+    {
+      "title": "A fake 'deal' can be **unfair.**",
+      "body": "Advertising goods at a **bargain price** when they aren't meant to be sold at that price, or for a reasonable period and quantity, is an unfair trade practice.",
+      "ref": "Consumer Protection Act 2019 · Sec 2(47)(ii)"
+    },
+    {
+      "title": "Sellers can't use **unfair practices.**",
+      "body": "No seller on a marketplace may adopt any unfair trade practice, whether on the platform or otherwise.",
+      "ref": "E-Commerce Rules 2020 · Rule 6(1)"
+    },
+    {
+      "title": "First, the **grievance officer.**",
+      "body": "Every platform must display its grievance officer's contact details. The officer must acknowledge your complaint within 48 hours and **redress it within one month.**",
+      "ref": "E-Commerce Rules 2020 · Rule 4(4), 4(5)"
+    },
+    {
+      "title": "Still stuck? **Escalate.**",
+      "list": [
+        "National Consumer Helpline: 1915 (8 am–8 pm)",
+        "WhatsApp: 8800001915",
+        "NCH app or consumerhelpline.gov.in",
+        "Consumer Commission: e-jagriti.gov.in"
+      ],
+      "note": "Complaint: unfair practice or deficient service",
+      "ref": "NCH (consumerhelpline.gov.in) · PIB 27.12.2025, 16.11.2025 · CPA 2019 · Sec 2(6)"
+    }
+  ],
+  "sources": [
+    "E-Commerce Rules, 2020 – Rules 4(4), 4(5), 4(8), 4(10), 6(1) (consumeraffairs.gov.in)",
+    "E-Commerce (Amendment) Rules, 2026 – from 1 Jan 2027; these points unchanged (PIB 10.09.2026)",
+    "Consumer Protection Act, 2019 – Sec 2(6), 2(47)(ii)",
+    "National Consumer Helpline; PIB 27.12.2025, 16.11.2025"
+  ],
+  "caption": "Paid online, and the seller cancelled your order? Here's what the rules say. 👇\n\n1️⃣ A platform can't charge you cancellation fees unless it bears similar charges when it cancels unilaterally\n2️⃣ Accepted refunds must be paid within a reasonable time\n3️⃣ Advertising a bargain price for goods not meant to be sold at that price is an unfair trade practice\n4️⃣ Complain to the platform's grievance officer: acknowledgement in 48 hours, redressal in 1 month\n5️⃣ Still stuck? Call the National Consumer Helpline on 1915 or WhatsApp 8800001915\n6️⃣ Last step: a consumer complaint on e-jagriti.gov.in\n\nSource: Consumer Protection (E-Commerce) Rules, 2020 (Rules 4, 6); Consumer Protection Act, 2019 (Sec 2(6), 2(47))\n\nThis post is AI-assisted and for general awareness only. It is not legal advice. For your situation, speak to a lawyer.\n\n👉 Like & follow @adalatiq for daily legal facts and know-your-rights tips\n\nStuck with a legal problem? Ask AdalatIQ free → adalatiq.com\n\n#OnlineShopping #ConsumerRights #ECommerce #UPSC #Constitution #Exam #Job #AdalatIQ"
+}

@@ -1,0 +1,57 @@
+{
+  "id": "072-chargesheet",
+  "lang": "en",
+  "hook": "The FIR is filed. Now when do police **finish the case?**",
+  "hook_q": "What is a chargesheet, and how long do police have to file it?",
+  "slides": [
+    {
+      "title": "A chargesheet is the **police report.**",
+      "body": "When the investigation is complete, the officer in charge of the police station sends a report to the Magistrate. Courts call it the **chargesheet** or final report.",
+      "ref": "BNSS 2023 · Sec 193(3) · Delhi HC, Irfan v. State, 29.07.2025"
+    },
+    {
+      "title": "What the report **states.**",
+      "list": [
+        "Names of the parties and nature of the information",
+        "People who appear to know the facts",
+        "Whether an offence appears committed, and by whom",
+        "Whether the accused was arrested, or released on bond or bail bond"
+      ],
+      "ref": "BNSS 2023 · Sec 193(3)(i)"
+    },
+    {
+      "title": "The rule: **no unnecessary delay.**",
+      "body": "Every investigation must be completed **without unnecessary delay.**",
+      "note": "Accused in custody? 60/90-day custody limits apply",
+      "ref": "BNSS 2023 · Sec 193(1), 187(3)"
+    },
+    {
+      "title": "Rape and child sexual abuse: **two months.**",
+      "body": "Investigation of rape-related offences (BNS 64–68, 70, 71) and POCSO offences under Sec 4, 6, 8 or 10 must be completed **within two months** of the information being recorded.",
+      "ref": "BNSS 2023 · Sec 193(2)"
+    },
+    {
+      "title": "Victim kept **in the loop.**",
+      "body": "Within 90 days, police must inform the informant or the victim of the progress of the investigation, by any means, including electronic communication.",
+      "ref": "BNSS 2023 · Sec 193(3)(ii)"
+    },
+    {
+      "title": "Free copies **within 14 days.**",
+      "body": "The Magistrate must give the accused free copies of the police report, FIR and witness statements within 14 days of appearance. A victim with an advocate gets them too. Bulky ones may be shared electronically or for inspection.",
+      "ref": "BNSS 2023 · Sec 230"
+    },
+    {
+      "title": "New evidence? A **further report.**",
+      "body": "Police can investigate further after the report and send further reports. During the trial, this needs the court's permission and must finish within 90 days, extendable by the court.",
+      "ref": "BNSS 2023 · Sec 193(9) and proviso"
+    }
+  ],
+  "sources": [
+    "Bharatiya Nagarik Suraksha Sanhita, 2023 – Sections 187(3), 193, 230 (indiacode.nic.in)",
+    "Bharatiya Nyaya Sanhita, 2023 – Sections 64–71 (official handbook copy, Home Department, Govt of West Bengal)",
+    "Protection of Children from Sexual Offences Act, 2012 – Sections 4, 6, 8, 10 (indiacode.nic.in)",
+    "Delhi High Court, Irfan v. State (NCT of Delhi), CRL.M.C. 5062/2025, 29 July 2025 (delhihighcourt.nic.in)",
+    "West Bengal Judicial Academy – Primer on New Criminal Laws, 2024 (calcuttahighcourt.gov.in), on Sec 193, 230"
+  ],
+  "caption": "FIR filed, but no news from the police? Here's what a chargesheet is and the time limits. 👇\n\n1️⃣ A chargesheet is the police report sent to the Magistrate when the investigation is complete\n2️⃣ It states the parties, witnesses, whether an offence appears committed and by whom\n3️⃣ General rule: investigation must be completed without unnecessary delay\n4️⃣ Rape-related and certain POCSO offences: within two months of the information being recorded\n5️⃣ Police must update the informant or victim on progress within 90 days\n6️⃣ The accused gets free copies of the report, FIR and witness statements within 14 days of appearance\n\nSource: Bharatiya Nagarik Suraksha Sanhita, 2023 – Sections 193, 230\n\nThis post is AI-assisted and for general awareness only. It is not legal advice. For your situation, speak to a lawyer.\n\n👉 Like & follow @adalatiq for daily legal facts and know-your-rights tips\n\nStuck with a legal problem? Ask AdalatIQ free → adalatiq.com\n\n#Chargesheet #BNSS #KnowYourRights #UPSC #Constitution #Exam #Job #AdalatIQ"
+}

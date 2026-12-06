@@ -1,0 +1,62 @@
+{
+  "id": "081-contested-divorce",
+  "lang": "en",
+  "hook": "I want a divorce, but **my spouse won't agree.**",
+  "hook_q": "How does a contested divorce work?",
+  "slides": [
+    {
+      "title": "Either spouse **can file.**",
+      "body": "Under the Hindu Marriage Act, either the husband or the wife can file a divorce petition, but it must rest on one of the **grounds** the Act lists.",
+      "note": "Both agree? See our mutual-consent post",
+      "ref": "Hindu Marriage Act 1955 · Sec 13(1)"
+    },
+    {
+      "title": "The main **grounds.**",
+      "list": [
+        "Adultery after the marriage",
+        "Cruelty",
+        "Desertion for 2+ years in a row, just before filing",
+        "Conversion to another religion",
+        "Incurable unsound mind or certain mental disorders"
+      ],
+      "note": "Also: venereal disease, renunciation, missing 7 years",
+      "ref": "Hindu Marriage Act 1955 · Sec 13(1)(i)-(vii)"
+    },
+    {
+      "title": "Extra grounds **for a wife.**",
+      "list": [
+        "Husband guilty of rape, sodomy or bestiality since marriage",
+        "Maintenance order against him, then no cohabitation for 1+ year",
+        "Married before 15, repudiated it between 15 and 18"
+      ],
+      "ref": "Hindu Marriage Act 1955 · Sec 13(2)(ii)-(iv)"
+    },
+    {
+      "title": "Not in the **first year.**",
+      "body": "The court won't take a divorce petition until **one year** has passed since the marriage. It may allow one earlier for exceptional hardship to the petitioner or exceptional depravity of the respondent.",
+      "ref": "Hindu Marriage Act 1955 · Sec 14(1) and proviso"
+    },
+    {
+      "title": "The court tries to **reconcile** you.",
+      "body": "Where possible, the court must first make every effort at **reconciliation**, except in cases on grounds like conversion or mental disorder. It may adjourn up to 15 days for this.",
+      "ref": "Hindu Marriage Act 1955 · Sec 23(2), 23(3)"
+    },
+    {
+      "title": "Often heard in a **Family Court.**",
+      "body": "Every city or town with over one million people must have a **Family Court**. Where one exists, it hears divorce cases instead of the district court, and first tries to help you settle.",
+      "ref": "Family Courts Act 1984 · Sec 3(1)(a), 7(1), 8, 9(1)"
+    },
+    {
+      "title": "Not Hindu law? **Check yours.**",
+      "body": "The Hindu Marriage Act covers Hindus, Buddhists, Jains and Sikhs. The **Special Marriage Act** has its own divorce grounds, and Uttarakhand has its own Uniform Civil Code.",
+      "ref": "HMA 1955 · Sec 2(1); Special Marriage Act 1954 · Sec 27; UCC Rules, Uttarakhand, 2025 · Rule 1(3)"
+    }
+  ],
+  "sources": [
+    "Hindu Marriage Act, 1955 – Sections 2, 13, 14, 23 (official copy, High Court of Punjab and Haryana, highcourtchd.gov.in)",
+    "Family Courts Act, 1984 – Sections 3, 7, 8, 9 (official copy, Bombay High Court, bombayhighcourt.gov.in)",
+    "Special Marriage Act, 1954 – Section 27 (official copy, Government of Puducherry, regn.py.gov.in)",
+    "Uniform Civil Code Rules, Uttarakhand, 2025 – Rules 1(3), 2 (ucc.uk.gov.in)"
+  ],
+  "caption": "Your spouse won't agree to a divorce? You can still go to court, but you need a legal ground. 👇\n\n1️⃣ Either spouse can file for divorce on a ground listed in the Hindu Marriage Act\n2️⃣ Grounds include adultery, cruelty, desertion for 2+ years, conversion and certain mental disorders\n3️⃣ A wife has extra grounds, e.g. rape by the husband since marriage\n4️⃣ Normally no petition within the first year of marriage, unless the court allows it\n5️⃣ Where possible, the court must first try to reconcile you\n6️⃣ Cities of over one million must have a Family Court, which hears such cases\n\nSource: Hindu Marriage Act, 1955 (Sec 13, 14, 23); Family Courts Act, 1984 (Sec 3, 7, 9)\n\nThis post is AI-assisted and for general awareness only. It is not legal advice. For your situation, speak to a lawyer.\n\n👉 Like & follow @adalatiq for daily legal facts and know-your-rights tips\n\nStuck with a legal problem? Ask AdalatIQ free → adalatiq.com\n\n#Divorce #FamilyLaw #FamilyCourt #UPSC #Constitution #Exam #Job #AdalatIQ"
+}

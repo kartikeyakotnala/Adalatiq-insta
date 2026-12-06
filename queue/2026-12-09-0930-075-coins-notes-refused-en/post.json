@@ -1,0 +1,62 @@
+{
+  "id": "075-coins-notes-refused",
+  "lang": "en",
+  "hook": "The shopkeeper said **my ₹10 coin** won't work.",
+  "hook_q": "Can a shop refuse coins or a valid note?",
+  "slides": [
+    {
+      "title": "Notes are **legal tender.**",
+      "body": "Every RBI banknote, unless withdrawn from circulation, is legal tender at any place in India for the amount printed on it.",
+      "note": "Except old ₹500/₹1000 notes (2016)",
+      "ref": "RBI Act 1934 · Sec 26 (RBI FAQs, 15.04.2025)"
+    },
+    {
+      "title": "Coins too, **within limits.**",
+      "list": [
+        "₹1 coin and above: for any sum up to ₹1,000",
+        "50 paise coin: for any sum up to ₹10",
+        "Only if not defaced or underweight"
+      ],
+      "ref": "Coinage Act 2011 · Sec 6(1) and proviso"
+    },
+    {
+      "title": "Above the limit? **Your choice.**",
+      "body": "No one can be forced to accept coins beyond these limits in a single transaction. But **voluntarily** accepting more is not prohibited.",
+      "ref": "RBI FAQs on Indian Currency (15.04.2025)"
+    },
+    {
+      "title": "Every ₹10 coin is **valid.**",
+      "body": "All ₹10 coins minted by the Government, with or without the rupee symbol, are legal tender. RBI asks the public to accept coins **without any hesitation.**",
+      "ref": "RBI FAQs (15.04.2025) · RBI press release (17.01.2018)"
+    },
+    {
+      "title": "Scribbled notes are **still valid.**",
+      "body": "Notes with writing or colour/oil stains stay legal tender if decipherable. You can deposit or exchange them at any bank branch.",
+      "note": "Soiled notes: exchanged for full value",
+      "ref": "RBI FAQs on Indian Currency (15.04.2025)"
+    },
+    {
+      "title": "Banks **can't refuse** coins.",
+      "body": "No bank branch shall refuse coins or small denomination notes at its counter. Banks must offer exchange to non-customers too.",
+      "ref": "RBI Master Direction on Exchange of Notes and Coins (2026) · Para 1.3, 1.5"
+    },
+    {
+      "title": "Bank refused? **Complain.**",
+      "ref": "RB-Integrated Ombudsman Scheme 2026 (RBI FAQs Q9–Q11, Q17)",
+      "list": [
+        "First, complain to your bank",
+        "No reply in 30 days, or unhappy? Go to the RBI Ombudsman",
+        "File within 90 days of the bank's reply or the 30-day deadline",
+        "Online: cms.rbi.org.in"
+      ]
+    }
+  ],
+  "sources": [
+    "Coinage Act, 2011 – Sec 6 (indiacode.nic.in)",
+    "RBI FAQs on Indian Currency, 15 Apr 2025 (rbi.org.in)",
+    "RBI press release, 17 Jan 2018 – ₹10 coins (rbi.org.in)",
+    "RBI Master Direction – Exchange of Notes and Coins, 1 Apr 2026, Paras 1.3, 1.5",
+    "RBI FAQs – Integrated Ombudsman Scheme, 2026 (rbi.org.in)"
+  ],
+  "caption": "Shopkeeper won't take your coin, or says your ₹10 coin is fake? Know what the law says. 👇\n\n1️⃣ Every RBI banknote not withdrawn from circulation is legal tender anywhere in India\n2️⃣ Coins of ₹1 and above are legal tender for sums up to ₹1,000; 50 paise coins up to ₹10\n3️⃣ No one can be forced to take coins beyond these limits, but accepting more is allowed\n4️⃣ All ₹10 coins, with or without the rupee symbol, are legal tender\n5️⃣ Bank branches must not refuse coins or small notes, even from non-customers\n6️⃣ Bank refused? Complain to the bank, then to the RBI Ombudsman at cms.rbi.org.in\n\nSource: Coinage Act, 2011 (Sec 6); RBI Act, 1934 (Sec 26); RBI FAQs on Indian Currency; RBI Master Direction on Exchange of Notes and Coins\n\nThis post is AI-assisted and for general awareness only. It is not legal advice. For your situation, speak to a lawyer.\n\n👉 Like & follow @adalatiq for daily legal facts and know-your-rights tips\n\nStuck with a legal problem? Ask AdalatIQ free → adalatiq.com\n\n#LegalTender #RBI #KnowYourRights #UPSC #Constitution #Exam #Job #AdalatIQ"
+}

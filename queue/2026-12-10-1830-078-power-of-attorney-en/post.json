@@ -1,0 +1,63 @@
+{
+  "id": "078-power-of-attorney",
+  "lang": "en",
+  "hook": "I can't be there to sign. Can someone **sign for me**?",
+  "hook_q": "What is a power of attorney?",
+  "slides": [
+    {
+      "title": "It lets someone **act for you.**",
+      "body": "A power of attorney is a document that lets a **specified person** act for you and in your name. You are the principal; the holder is your agent.",
+      "ref": "Powers-of-Attorney Act 1882 · Sec 1A; Supreme Court, 27.02.2025"
+    },
+    {
+      "title": "Their acts **bind you.**",
+      "body": "Your agent can sign in their own name, by your authority. What they sign is as effective in law as if it were done in your name and with your signature.",
+      "ref": "Powers-of-Attorney Act 1882 · Sec 2"
+    },
+    {
+      "title": "To register **documents for you.**",
+      "list": [
+        "Living in India: made before and authenticated by your Registrar or Sub-Registrar",
+        "Living abroad: before a Notary Public, court, Judge, Magistrate or Indian Consul"
+      ],
+      "note": "Then your agent can present documents",
+      "ref": "Registration Act 1908 · Sec 32(c), 33(1)"
+    },
+    {
+      "title": "A GPA is **not a sale.**",
+      "body": "Immovable property can be transferred only by a **registered deed** of conveyance. So-called \"GPA sales\" do not convey title and do not amount to transfer.",
+      "note": "Writing \"irrevocable\" isn't enough",
+      "ref": "Supreme Court, 2025 INSC 273 (quoting Suraj Lamp, 2011)"
+    },
+    {
+      "title": "When it **ends.**",
+      "list": [
+        "You revoke (cancel) it",
+        "Your agent gives it up",
+        "The work is completed",
+        "Either of you dies or becomes of unsound mind",
+        "You are declared insolvent"
+      ],
+      "note": "Different if the agent has an interest",
+      "ref": "Indian Contract Act 1872 · Sec 201, 202"
+    },
+    {
+      "title": "Cancelled? **Tell people.**",
+      "body": "Give your agent reasonable notice. For **third persons**, the cancellation takes effect only once it becomes known to them.",
+      "ref": "Indian Contract Act 1872 · Sec 206, 208"
+    },
+    {
+      "title": "Stamp duty **depends on your State.**",
+      "body": "The rate of stamp duty on a power of attorney is set by your State. Check with your State's stamp and registration department.",
+      "ref": "Constitution · 7th Schedule, List II Entry 63"
+    }
+  ],
+  "sources": [
+    "Powers-of-Attorney Act, 1882 – Sections 1A and 2 (official copy, Mumbai Port Authority)",
+    "Registration Act, 1908 – Sections 32 and 33 (India Code)",
+    "Indian Contract Act, 1872 – Sections 201, 202, 206 and 208 (India Code)",
+    "Supreme Court of India, M.S. Anantha Murthy v. J. Manjula, 27 Feb 2025 (2025 INSC 273), paras 30, 46 and 56 (sci.gov.in)",
+    "Constitution of India – Seventh Schedule, List I Entry 91 and List II Entry 63 (Legislative Department)"
+  ],
+  "caption": "Need someone to sign or deal with things for you? That's what a power of attorney does. 👇\n\n1️⃣ A power of attorney lets a specified person act for you and in your name\n2️⃣ What your agent signs by your authority is as effective as if you had signed it\n3️⃣ A GPA is not a sale: property passes only by a registered deed of conveyance\n4️⃣ Generally, it ends if you revoke it, the work is done, or either of you dies\n5️⃣ Cancelled it? For others, it takes effect only once they come to know\n6️⃣ Stamp duty on it depends on your State\n\nSource: Powers-of-Attorney Act, 1882 (Sec 1A, 2); Registration Act, 1908 (Sec 32, 33); Indian Contract Act, 1872 (Sec 201, 202, 206, 208); Supreme Court, 2025 INSC 273\n\nThis post is AI-assisted and for general awareness only. It is not legal advice. For your situation, speak to a lawyer.\n\n👉 Like & follow @adalatiq for daily legal facts and know-your-rights tips\n\nStuck with a legal problem? Ask AdalatIQ free → adalatiq.com\n\n#PowerOfAttorney #PropertyLaw #UPSC #Constitution #Exam #Job #AdalatIQ"
+}

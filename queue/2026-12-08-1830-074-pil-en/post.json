@@ -1,0 +1,58 @@
+{
+  "id": "074-pil",
+  "lang": "en",
+  "hook": "This affects **everyone**, not just me.",
+  "hook_q": "What is a PIL, and who can file one?",
+  "slides": [
+    {
+      "title": "A case for the **public good.**",
+      "body": "A writ petition can be moved not only by an aggrieved person but also by a **public-spirited** individual or group, where the interest of the public at large is involved.",
+      "ref": "Supreme Court of India · Jurisdiction (sci.gov.in)"
+    },
+    {
+      "title": "Supreme Court or **High Court.**",
+      "body": "Article 32 guarantees the right to move the Supreme Court to enforce Fundamental Rights. High Courts can issue writs for Fundamental Rights **and for any other purpose.**",
+      "ref": "Constitution of India · Art 32(1), 32(2), 226(1)"
+    },
+    {
+      "title": "Even a **letter** can work.",
+      "body": "You can file a writ petition, or simply write a letter to the Chief Justice of India. The Court has treated **letters, telegrams and postcards** as writ petitions.",
+      "ref": "Supreme Court of India · Jurisdiction (sci.gov.in)"
+    },
+    {
+      "title": "What the SC **ordinarily** takes up.",
+      "list": [
+        "Bonded labour and neglected children",
+        "Unpaid minimum wages, exploited casual workers",
+        "Police refusing to register a case",
+        "Atrocities on women",
+        "Environmental pollution, other public-importance matters"
+      ],
+      "note": "Also jail, riot-victim, family pension pleas",
+      "ref": "Supreme Court · PIL Guidelines (1988, modified 1993, 2003)"
+    },
+    {
+      "title": "What the SC **won't** usually take.",
+      "list": [
+        "Landlord-tenant disputes",
+        "Service, pension and gratuity matters",
+        "Medical or other educational admissions",
+        "Early hearing of cases pending in High Courts or lower courts"
+      ],
+      "note": "Also: most complaints against govt departments",
+      "ref": "Supreme Court · PIL Guidelines (1988, modified 1993, 2003)"
+    },
+    {
+      "title": "Courts check your **motive.**",
+      "body": "Courts should first check the petitioner's credentials and make sure there's **no personal gain** or oblique motive. Busybodies can face exemplary costs.",
+      "ref": "SC · State of Uttaranchal v Balwant Singh Chaufal (2010), per Law Ministry (Lok Sabha, 22.07.2022)"
+    }
+  ],
+  "sources": [
+    "Constitution of India (as on 1 May 2024) – Articles 32 and 226 (Legislative Department, legislative.gov.in)",
+    "Supreme Court of India – Jurisdiction page (sci.gov.in)",
+    "Supreme Court of India – Compilation of Guidelines for Entertaining Letters/Petitions as Public Interest Litigation (1 Dec 1988, modified 19 Aug 1993 and 29 Aug 2003)",
+    "Ministry of Law and Justice – Lok Sabha Starred Question 93, 22 July 2022, citing State of Uttaranchal v. Balwant Singh Chaufal (2010) (legalaffairs.gov.in)"
+  ],
+  "caption": "Seen a wrong that hurts many people, not just you? That's where a PIL comes in. 👇\n\n1️⃣ A public-spirited person or group can move court where the public interest is involved\n2️⃣ You can go to the Supreme Court (Art 32) or a High Court (Art 226)\n3️⃣ A letter to the Chief Justice of India can be treated as a writ petition\n4️⃣ Ordinarily taken up by the SC: bonded labour, neglected children, police refusing to register a case, atrocities on women, pollution and more\n5️⃣ Usually not entertained by the SC as PIL: landlord-tenant, service and pension matters, admissions\n6️⃣ Courts check credentials and motive; frivolous PILs can attract costs\n\nSource: Constitution of India (Art 32, 226); Supreme Court of India PIL Guidelines\n\nThis post is AI-assisted and for general awareness only. It is not legal advice. For your situation, speak to a lawyer.\n\n👉 Like & follow @adalatiq for daily legal facts and know-your-rights tips\n\nStuck with a legal problem? Ask AdalatIQ free → adalatiq.com\n\n#PIL #SupremeCourt #FundamentalRights #UPSC #Constitution #Exam #Job #AdalatIQ"
+}

@@ -1,0 +1,58 @@
+{
+  "id": "077-spam-calls",
+  "lang": "en",
+  "hook": "Loan offers, credit cards, 'lucky draws'… **all day long.**",
+  "hook_q": "How do I stop spam calls and SMS, and complain?",
+  "slides": [
+    {
+      "title": "Block promos with **DND.**",
+      "body": "Use the TRAI DND app, your telecom operator's app or website, or call/SMS **1909** to block promotional calls and SMS from any or all sectors.",
+      "ref": "TRAI (PIB, 13.11.2026) · TCCCPR 2018"
+    },
+    {
+      "title": "Know the **number series.**",
+      "list": [
+        "140…: promotional calls",
+        "1600…: service and transactional calls from banking, financial services and insurance"
+      ],
+      "ref": "TRAI (PIB, 13.11.2026)"
+    },
+    {
+      "title": "Still spammed? **Complain in 7 days.**",
+      "body": "Report spam within 7 days of receiving it: on the TRAI DND app, your operator's app or web portal, or by calling or sending an SMS to 1909.",
+      "ref": "TCCCPR 2018 (as amended) · Reg 25 · PIB 12.02.2025, 07.08.2025"
+    },
+    {
+      "title": "No DND? You can **still complain.**",
+      "body": "For spam from unregistered senders, you can complain without first registering any preference to block or receive commercial communications.",
+      "ref": "TRAI TCCCPR Amendment 2025 (PIB, 12.02.2025)"
+    },
+    {
+      "title": "What happens to **spammers.**",
+      "list": [
+        "First violation: outgoing services barred for 15 days",
+        "Repeat violation: disconnected for one year",
+        "Senders can be blacklisted"
+      ],
+      "note": "Jul–Sep 2026: 124 thousand+ resources actioned",
+      "ref": "TRAI (PIB, 12.02.2025 and 13.11.2026)"
+    },
+    {
+      "title": "Fraud call? **Report on Chakshu.**",
+      "body": "Report suspicious calls, SMS or WhatsApp messages, like KYC, impersonation or investment scams, on **Chakshu** at sancharsaathi.gov.in or the Sanchar Saathi app.",
+      "ref": "DoT (PIB, 05.02.2026 and 05.10.2026)"
+    },
+    {
+      "title": "Lost money? **Call 1930.**",
+      "body": "If you've already lost money, report it immediately to the cyber-crime helpline 1930 or at cybercrime.gov.in.",
+      "ref": "DoT (PIB, 05.10.2026)"
+    }
+  ],
+  "sources": [
+    "TRAI TCCCPR 2018, as amended 2025 and 2026 – Reg 25",
+    "PIB (TRAI), 12 Feb 2025 and 13 Nov 2026",
+    "PIB (Communications), 7 Aug 2025 – 1909 complaints",
+    "PIB (Communications), 5 Feb and 5 Oct 2026 – Chakshu, 1930"
+  ],
+  "caption": "Tired of spam calls and SMS? Here's how to block them and complain. 👇\n\n1️⃣ Use the TRAI DND app, your operator's app or website, or call/SMS 1909 to block promotional calls and SMS\n2️⃣ 140 numbers are for promotional calls; 1600 numbers for service and transactional calls from banking, finance and insurance\n3️⃣ Complain about spam within 7 days of receiving it\n4️⃣ Spammers face 15-day barring, and one-year disconnection for repeat violations\n5️⃣ Suspected fraud call or message? Report it on Chakshu at sancharsaathi.gov.in\n6️⃣ Lost money? Call 1930 or report at cybercrime.gov.in\n\nSource: TRAI Telecom Commercial Communications Customer Preference Regulations, 2018 (as amended); TRAI and DoT (PIB)\n\nThis post is AI-assisted and for general awareness only. It is not legal advice. For your situation, speak to a lawyer.\n\n👉 Like & follow @adalatiq for daily legal facts and know-your-rights tips\n\nStuck with a legal problem? Ask AdalatIQ free → adalatiq.com\n\n#SpamCalls #TRAI #CyberSafety #UPSC #Constitution #Exam #Job #AdalatIQ"
+}

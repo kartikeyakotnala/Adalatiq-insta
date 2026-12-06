@@ -1,0 +1,66 @@
+{
+  "id": "082-esic-benefits",
+  "lang": "en",
+  "hook": "ESI is cut from my salary. **What do I get?**",
+  "hook_q": "What is ESIC and what benefits does it give workers?",
+  "slides": [
+    {
+      "title": "What is **ESIC?**",
+      "body": "The Employees' State Insurance Corporation gives insured employees medical care and cash benefits. Since **21 Nov 2025** it runs under the Code on Social Security, 2020, which repealed the ESI Act, 1948.",
+      "ref": "SS Code 2020 · Chapter IV, Sec 32, 164; PIB 21.11.2025"
+    },
+    {
+      "title": "Are you **covered?**",
+      "body": "ESI applies to establishments where **10 or more** persons are employed (not seasonal factories). The wage ceiling for coverage is ₹21,000 a month.",
+      "note": "Notified hazardous work: even 1 employee",
+      "ref": "SS Code 2020 · First Schedule (Chapter IV); Labour Ministry FAQs 97, 114 (25.10.2026)"
+    },
+    {
+      "title": "Who **pays** for it.",
+      "list": [
+        "Employer: 3.25% of your wages",
+        "You: 0.75% of your wages"
+      ],
+      "ref": "Social Security (Central) Rules 2026 · Rule 19(1)"
+    },
+    {
+      "title": "Medical care **from day one.**",
+      "body": "Full medical care for you and your family starts from the day you enter insurable employment, with **no ceiling** on expenditure.",
+      "ref": "SS Code 2020 · Sec 32(1)(e), 32(2); ESIC (esic.gov.in, Benefits)"
+    },
+    {
+      "title": "Cash when you **can't work.**",
+      "list": [
+        "Sickness: 70% of standard rate, up to 91 days",
+        "Long-term illness (extended sickness): 80%",
+        "Maternity: full standard rate for 26 weeks",
+        "Work injury (disablement): 90%"
+      ],
+      "note": "Standard rate = your average daily wage",
+      "ref": "Social Security (Central) Rules 2026 · Rule 2(1)(zf), 22"
+    },
+    {
+      "title": "If an insured worker **dies.**",
+      "list": [
+        "Death from work injury: dependants get 90% of standard rate",
+        "Funeral expenses: ₹20,000",
+        "Claim funeral expenses within 3 months of death"
+      ],
+      "ref": "SS Code 2020 · Sec 32(1)(d), (f); SS (Central) Rules 2026 · Rule 21, 22(7)"
+    },
+    {
+      "title": "Lost your **job?**",
+      "body": "ESIC's unemployment allowance scheme, **ABVKY**, runs till 30 June 2027. It gives relief at 50% of wages for up to 90 days, once in a lifetime.",
+      "ref": "PIB 30.06.2026 (ESIC 198th meeting); ESIC (esic.gov.in, Benefits)"
+    }
+  ],
+  "sources": [
+    "Code on Social Security, 2020 – Sec 32, 164, First Schedule (India Code)",
+    "Social Security (Central) Rules, 2026 – G.S.R. 344(E) – Rules 2(1)(zf), 19, 21, 22 (labour.gov.in)",
+    "Labour Ministry FAQs on Labour Codes (25.10.2026) – FAQs 97, 114",
+    "PIB, 21 Nov 2025 – Labour Codes effective",
+    "PIB, 30 Jun 2026 – ABVKY extended to 30.06.2027",
+    "ESIC – Benefits (esic.gov.in)"
+  ],
+  "caption": "ESI is deducted from your salary every month. Here's what it gets you. 👇\n\n1️⃣ ESI covers establishments with 10 or more persons employed; wage ceiling ₹21,000 a month\n2️⃣ You pay 0.75% of wages; your employer pays 3.25%\n3️⃣ Full medical care for you and your family from day one\n4️⃣ Cash benefits for sickness, maternity and work injuries\n5️⃣ Dependants' benefit if a worker dies from a work injury, plus ₹20,000 for funeral expenses\n6️⃣ Lost your job? ESIC's ABVKY unemployment allowance runs till 30 June 2027\n\nSource: Code on Social Security, 2020 (Sec 32, First Schedule); Social Security (Central) Rules, 2026 (Rules 19, 21, 22)\n\nThis post is AI-assisted and for general awareness only. It is not legal advice. For your situation, speak to a lawyer.\n\n👉 Like & follow @adalatiq for daily legal facts and know-your-rights tips\n\nStuck with a legal problem? Ask AdalatIQ free → adalatiq.com\n\n#ESIC #SocialSecurity #WorkersRights #UPSC #Constitution #Exam #Job #AdalatIQ"
+}

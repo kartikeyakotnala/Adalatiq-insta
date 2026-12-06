@@ -1,0 +1,53 @@
+{
+  "id": "079-nominee-owner",
+  "lang": "en",
+  "hook": "Papa made me the **nominee**. So the money is all mine?",
+  "hook_q": "Does a nominee become the owner?",
+  "slides": [
+    {
+      "title": "A nominee is **not the owner.**",
+      "body": "When a depositor dies, the nominee gets the right to receive the money. But the Supreme Court says the nominee does **not become the owner** of the deposit.",
+      "ref": "Supreme Court, 14.12.2023 (2023 INSC 1076), para 40"
+    },
+    {
+      "title": "Succession law **decides who gets it.**",
+      "body": "The deposit is part of the deceased depositor's estate. It is subject to the **laws of succession** that govern the depositor.",
+      "note": "Others can still claim from the nominee",
+      "ref": "Supreme Court, 2023 INSC 1076, para 40; Banking Regulation Act 1949 · Sec 45ZA(4)"
+    },
+    {
+      "title": "Why the bank **pays the nominee.**",
+      "body": "Paying the nominee is a **full discharge** of the bank's liability for the deposit. RBI: banks must settle claims within 15 calendar days of getting all required documents, or pay compensation for delay.",
+      "ref": "Banking Regulation Act 1949 · Sec 45ZA(4); RBI Directions 2025 · Para 319, 321"
+    },
+    {
+      "title": "Now up to **four nominees.**",
+      "list": [
+        "Deposits: up to 4, together or one after another",
+        "Lockers and safe custody: up to 4, one after another only",
+        "In force from 1 November 2025"
+      ],
+      "note": "Together? Shares must total 100%",
+      "ref": "Banking Regulation Act 1949 · Sec 45ZA(1), 45ZC(1), 45ZE(1); PIB, 23.10.2025"
+    },
+    {
+      "title": "Life insurance is **different.**",
+      "body": "If you nominate your parents, spouse or children (or any of them) on a policy on your own life, they are **beneficially entitled** to the money, unless shown you couldn't give such title.",
+      "note": "Creditors' rights are not affected",
+      "ref": "Insurance Act 1938 · Sec 39(7), 39(9)"
+    },
+    {
+      "title": "Shares and demat? **Same idea.**",
+      "body": "Under the Companies Act and Depositories Act, a nominee does not get **absolute title**. Nomination does not override succession laws.",
+      "ref": "Supreme Court, 2023 INSC 1076, paras 43, 46"
+    }
+  ],
+  "sources": [
+    "Banking Regulation Act, 1949 – Sections 45ZA, 45ZC, 45ZE, 45ZG, as amended by the Banking Laws (Amendment) Act, 2025 (India Code)",
+    "PIB (Ministry of Finance), 23 Oct 2025 – Nomination provisions of the Banking Laws (Amendment) Act, 2025 in force from 1 Nov 2025",
+    "Supreme Court of India, Shakti Yezdani v. Jayanand Jayant Salgaonkar, 14 Dec 2023 (2023 INSC 1076), paras 40, 43, 46 (sci.gov.in)",
+    "Insurance Act, 1938 – Section 39(7) and 39(9) (India Code)",
+    "RBI (Commercial Banks – Responsible Business Conduct) Directions, 2025 – paras 319, 321 (consolidating the Deceased Customers Directions of 26 Sep 2025) (rbi.org.in)"
+  ],
+  "caption": "Being the nominee doesn't automatically make you the owner. 👇\n\n1️⃣ On a depositor's death, the nominee gets the right to receive the money\n2️⃣ Supreme Court: the nominee does not become the owner of the deposit\n3️⃣ The money is part of the deceased's estate and goes by succession law\n4️⃣ You can now name up to 4 nominees for a bank deposit (from 1 Nov 2025)\n5️⃣ Life insurance on your own life is different: parents, spouse or children you nominate are generally beneficially entitled\n\nSource: Banking Regulation Act, 1949 (Sec 45ZA, 45ZC, 45ZE); Insurance Act, 1938 (Sec 39); Supreme Court, 2023 INSC 1076\n\nThis post is AI-assisted and for general awareness only. It is not legal advice. For your situation, speak to a lawyer.\n\n👉 Like & follow @adalatiq for daily legal facts and know-your-rights tips\n\nStuck with a legal problem? Ask AdalatIQ free → adalatiq.com\n\n#Nominee #BankAccount #UPSC #Constitution #Exam #Job #AdalatIQ"
+}

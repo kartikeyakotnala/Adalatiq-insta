@@ -23,9 +23,12 @@ language codes, e.g. `- [x] Question — 003 (en, ta)`.
 - [x] Someone shared my private photos online. What can I do? — 018 (en)
 - [x] What happens if I witness a road accident and help the victim? — 019 (en)
 - [x] Is it a crime to not return borrowed money? — 020 (en)
-- [ ] What is the difference between a cognizable and non-cognizable offence?
-- [ ] What is a chargesheet, and how long do police have to file it?
-- [ ] What is default bail?
+- [x] What is the difference between a cognizable and non-cognizable offence? — 071 (en)
+- [x] What is a chargesheet, and how long do police have to file it? — 072 (en)
+- [x] What is default bail? — 073 (en)
+- [ ] Can police take my fingerprints, photos or DNA?
+- [ ] Someone posted something false and damaging about me. Is that defamation?
+- [ ] What happens if a child commits a crime?
 
 ## Free legal help and courts
 - [x] I can't afford a lawyer. Can I get one for free? — 002 (en, hi)
@@ -36,7 +39,9 @@ language codes, e.g. `- [x] Question — 003 (en, ta)`.
 - [x] How long do I have to file a case? (limitation periods) — 026 (en)
 - [x] What is an affidavit and when do I need one? — 027 (en)
 - [x] What is victim compensation and how do I apply? — 028 (en)
-- [ ] What is a Public Interest Litigation and who can file one?
+- [x] What is a Public Interest Litigation and who can file one? — 074 (en)
+- [ ] What is a caveat and when should I file one?
+- [ ] What happens if I stand surety for someone's bail?
 
 ## Consumer rights
 - [x] A shop refused to refund a defective product. What can I do? — 029 (en)
@@ -47,9 +52,12 @@ language codes, e.g. `- [x] Question — 003 (en, ta)`.
 - [x] My insurance claim was rejected. What can I do? — 032 (en)
 - [x] Can a restaurant force me to pay a service charge? — 033 (en)
 - [x] My bank charged me for something I didn't agree to. Where do I complain? — 034 (en)
-- [ ] Can a shop refuse to accept coins or a valid currency note?
-- [ ] Can an online seller cancel my order after I've paid?
-- [ ] How do I stop spam calls and SMS, and complain about them?
+- [x] Can a shop refuse to accept coins or a valid currency note? — 075 (en)
+- [x] Can an online seller cancel my order after I've paid? — 076 (en)
+- [x] How do I stop spam calls and SMS, and complain about them? — 077 (en)
+- [ ] How do I complain about medical negligence by a doctor or hospital?
+- [ ] How do I complain about a misleading advertisement?
+- [ ] Can my electricity connection be cut without notice?
 
 ## Renting and property
 - [ ] Can my landlord keep my security deposit? — skipped 2026-11-15: deposit caps and refund rules are State rent-law specific
@@ -62,8 +70,12 @@ language codes, e.g. `- [x] Question — 003 (en, ta)`.
 - [x] How do I make a valid will? — 037 (en)
 - [x] What is a succession certificate and when do I need one? — 040 (en)
 - [x] Someone has illegally occupied my land. What can I do? — 041 (en)
-- [ ] What is a power of attorney and when should I use one?
-- [ ] Does a nominee become the owner of a bank account or property?
+- [x] What is a power of attorney and when should I use one? — 078 (en)
+- [x] Does a nominee become the owner of a bank account or property? — 079 (en)
+- [ ] What is a gift deed and does it need to be registered?
+- [ ] Can a co-owner sell jointly owned property without my consent?
+- [ ] Can a bank take my house if I miss loan EMIs? What are my rights under SARFAESI?
+- [ ] What is a Hindu Undivided Family (HUF) and who is the karta?
 
 ## Family and marriage
 - [x] How do I register my marriage? — 042 (en)
@@ -76,8 +88,8 @@ language codes, e.g. `- [x] Question — 003 (en, ta)`.
 - [x] Can I adopt a child as a single parent? — 049 (en)
 - [x] Is a live-in relationship legal in India? — 050 (en)
 - [ ] How do I change my name legally? — drafted as 051 on 2026-11-22 but held: deptpub.gov.in uploaded a revised adult name-change guideline (30 Oct 2026) that couldn't be opened to check
-- [ ] Can a husband claim maintenance from his wife?
-- [ ] How does a contested divorce work?
+- [x] Can a husband claim maintenance from his wife? — 080 (en)
+- [x] How does a contested divorce work? — 081 (en)
 
 ## Work and money
 - [x] My employer hasn't paid my salary. What can I do? — 052 (en)
@@ -90,8 +102,10 @@ language codes, e.g. `- [x] Question — 003 (en, ta)`.
 - [x] A cheque given to me bounced. What can I do? — 006 (en)
 - [ ] Recovery agents are harassing me. Is that legal? — drafted as 059 on 2026-11-29 but held: RBI replaces the recovery-agent paras of its conduct directions from 1 Jan 2027; redo against the new text
 - [x] Someone used my Aadhaar or PAN fraudulently. What can I do? — 060 (en)
-- [ ] What is ESIC and what benefits does it give workers?
-- [ ] How many working hours and how much paid leave am I entitled to?
+- [x] What is ESIC and what benefits does it give workers? — 082 (en)
+- [x] How many working hours and how much paid leave am I entitled to? — 083 (en)
+- [ ] Can my employer stop me from joining a competitor after I leave?
+- [ ] A company misused my personal data. What are my rights?
 
 ## Government and documents
 - [x] How do I file an RTI application? — 004 (en)
@@ -100,7 +114,9 @@ language codes, e.g. `- [x] Question — 003 (en, ta)`.
 - [x] How do I complain about a government official asking for a bribe? — 063 (en)
 - [ ] How do I get a lost document (marksheet, property paper) replaced? — skipped 2026-11-29: procedure depends on the board/State and the document
 - [ ] What is a caste certificate and how do I apply for one? — skipped 2026-11-29: issued under State rules; procedure varies by State
-- [ ] How do I file a grievance on CPGRAMS?
+- [x] How do I file a grievance on CPGRAMS? — 084 (en)
+- [ ] How do I file a complaint with the Lokpal?
+- [ ] Can I get a passport if a criminal case is pending against me?
 
 ## Women, children and senior citizens
 - [x] What are a woman's rights at a police station? — 064 (en)
@@ -108,9 +124,11 @@ language codes, e.g. `- [x] Question — 003 (en, ta)`.
 - [x] Is child marriage void, and how do I stop one? — 066 (en)
 - [x] Can children be made to work? What does the law say? — 067 (en)
 - [x] My children have taken my property and abandoned me. What can I do? — 068 (en)
-- [ ] What is the legal age of marriage in India? — drafted as 069 on 2026-11-29, not used: repeats most of 066 (child marriage); trim to the age rules before using
+- [ ] What is the legal age of marriage in India? — drafted as 069 on 2026-11-29, not used: repeats most of 066 (child marriage); redrafted as 085 on 2026-12-06 (reserve, not used)
 - [x] Is stalking a crime? — 070 (en)
 - [ ] How do I get a free seat in a private school under the RTE Act?
+- [ ] What rights does the law give transgender persons?
+- [ ] What job reservations and rights do persons with disabilities have?
 
 ## Roads, vehicles and daily life
 - [ ] What documents must I carry while driving?
@@ -127,3 +145,5 @@ language codes, e.g. `- [x] Question — 003 (en, ta)`.
 - [ ] Is it legal to fly a drone in India?
 - [ ] Who pays compensation in a hit-and-run accident?
 - [ ] Can I get a copy of my medical records from a hospital?
+- [ ] How do I transfer vehicle ownership after buying or selling a used vehicle?
+- [ ] What is the punishment for drunk driving?

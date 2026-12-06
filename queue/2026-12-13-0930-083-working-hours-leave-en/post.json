@@ -1,0 +1,60 @@
+{
+  "id": "083-working-hours-leave",
+  "lang": "en",
+  "hook": "My boss wants **12-hour days** and no leave.",
+  "hook_q": "How many working hours and how much paid leave do I get?",
+  "slides": [
+    {
+      "title": "Who these rules **cover.**",
+      "body": "Workers in an establishment with **10 or more** workers. Managers and administrators are not \"workers\", nor are supervisors earning over ₹18,000 a month.",
+      "ref": "OSH Code 2020 · Sec 2(1)(v), 2(1)(zzl)"
+    },
+    {
+      "title": "**8 hours** a day, 48 a week.",
+      "body": "No worker can be required or allowed to work more than 8 hours a day. Breaks, spread-over and detailed hours **depend on your State's** rules.",
+      "note": "Longer days only with consent + overtime",
+      "ref": "OSH Code 2020 · Sec 25(1); Labour Ministry FAQs 196, 222 (25.10.2026)"
+    },
+    {
+      "title": "At least **one day off** a week.",
+      "body": "No worker can be allowed to work more than **6 days** in a week. If an exemption takes away your weekly holidays, you get the same number of compensatory holidays.",
+      "ref": "OSH Code 2020 · Sec 26(1), 26(3)"
+    },
+    {
+      "title": "Overtime pays **double.**",
+      "list": [
+        "Twice your normal rate of wages",
+        "Only with your consent",
+        "Counted daily or weekly, whichever helps you more",
+        "Overtime limit is set by the government"
+      ],
+      "ref": "OSH Code 2020 · Sec 27 and provisos"
+    },
+    {
+      "title": "Earn **paid leave.**",
+      "body": "Worked **180 days** or more in a calendar year? You get one day's paid leave for every 20 days of work (adolescents: every 15 days).",
+      "ref": "OSH Code 2020 · Sec 32(1)(i), (ii)"
+    },
+    {
+      "title": "Unused leave **isn't lost.**",
+      "list": [
+        "Carry forward up to 30 days",
+        "Leave you applied for but were refused: no limit",
+        "Encash leave on demand at year end",
+        "Leaving the job? You're paid for leave due"
+      ],
+      "ref": "OSH Code 2020 · Sec 32(1)(vi)-(ix)"
+    },
+    {
+      "title": "Shops and offices: **check your State.**",
+      "body": "The Code did not repeal State Shops & Establishments laws. If an award, agreement or contract gives you **better terms**, you keep them.",
+      "ref": "OSH Code 2020 · Sec 120, 143(1)"
+    }
+  ],
+  "sources": [
+    "Occupational Safety, Health and Working Conditions Code, 2020 – Sections 2(1)(v), 2(1)(zzl), 25, 26, 27, 32, 120, 143 (India Code; in force from 21 Nov 2025)",
+    "Ministry of Labour & Employment – Compilation of FAQs on Four Labour Codes & Central Rules (as on 25.10.2026), FAQs 196, 222",
+    "PIB, 21 Nov 2025 – Four Labour Codes made effective"
+  ],
+  "caption": "Long hours, no weekly off, no paid leave? Here's what the law says. 👇\n\n1️⃣ Applies to workers in establishments with 10 or more workers\n2️⃣ No worker can be made to work more than 8 hours a day; the Labour Ministry says 48 hours a week\n3️⃣ Not more than 6 working days in a week\n4️⃣ Overtime only with your consent, at twice your normal wage rate\n5️⃣ Worked 180+ days in a year? One day's paid leave for every 20 days worked\n6️⃣ Carry forward up to 30 days, encash leave, and get paid for leave due when you leave\n⚠️ Detailed hours and overtime limits depend on your State's rules; shops may also be covered by State Shops & Establishments laws\n\nSource: Occupational Safety, Health and Working Conditions Code, 2020 (Sec 25, 26, 27, 32)\n\nThis post is AI-assisted and for general awareness only. It is not legal advice. For your situation, speak to a lawyer.\n\n👉 Like & follow @adalatiq for daily legal facts and know-your-rights tips\n\nStuck with a legal problem? Ask AdalatIQ free → adalatiq.com\n\n#WorkingHours #PaidLeave #LabourCodes #UPSC #Constitution #Exam #Job #AdalatIQ"
+}

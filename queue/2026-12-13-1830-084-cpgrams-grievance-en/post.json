@@ -1,0 +1,54 @@
+{
+  "id": "084-cpgrams-grievance",
+  "lang": "en",
+  "hook": "No government office is **listening to me.**",
+  "hook_q": "How do I file a grievance on CPGRAMS?",
+  "slides": [
+    {
+      "title": "What is **CPGRAMS?**",
+      "body": "The government's public grievance portal. It is a **single portal** connected to all Central Ministries, Departments, State Governments and Union Territories.",
+      "ref": "DARPG · PIB 09.08.2026"
+    },
+    {
+      "title": "Four ways to **file.**",
+      "list": [
+        "Online: pgportal.gov.in (one-time registration)",
+        "CPGRAMS mobile app (also on UMANG)",
+        "Any Common Service Centre (CSC)",
+        "By post: it is digitised and uploaded"
+      ],
+      "note": "22 scheduled languages + English",
+      "ref": "DARPG · PIB 09.08.2026"
+    },
+    {
+      "title": "Keep your **registration ID.**",
+      "body": "You get a **unique registration ID** when you file. Use it to track the status of your grievance.",
+      "ref": "DARPG · PIB 09.08.2026"
+    },
+    {
+      "title": "The **21-day** timeline.",
+      "body": "Since the August 2024 guidelines, the timeline for redressal is **21 days** (earlier 30). If it will take longer, you get an interim reply.",
+      "ref": "DARPG Guidelines for Handling Public Grievances · PIB 26.08.2024"
+    },
+    {
+      "title": "Not satisfied? **Appeal.**",
+      "body": "After resolution, a Feedback Call Centre contacts you. If you're unhappy, appeal to the **Nodal Appellate Authority**, who must decide within 30 days.",
+      "ref": "DARPG · PIB 09.08.2026"
+    },
+    {
+      "title": "What CPGRAMS **won't take up.**",
+      "list": [
+        "RTI matters",
+        "Court-related or sub judice matters",
+        "Religious matters",
+        "Government employees' service matters, incl. disciplinary proceedings"
+      ],
+      "ref": "DARPG · PIB 09.08.2026"
+    }
+  ],
+  "sources": [
+    "Press Information Bureau, 9 Aug 2026 – Centralised Public Grievance Redress and Monitoring System (CPGRAMS) (pib.gov.in)",
+    "Press Information Bureau, 26 Aug 2024 – Union Government issues Comprehensive Guidelines for Handling Public Grievances (DARPG)"
+  ],
+  "caption": "Complained to a government office and heard nothing? Use CPGRAMS. 👇\n\n1️⃣ CPGRAMS is one portal connected to Central Ministries, State Governments and UTs\n2️⃣ File at pgportal.gov.in, on the CPGRAMS app (also on UMANG), at a Common Service Centre, or by post\n3️⃣ Keep your unique registration ID to track your grievance\n4️⃣ The redressal timeline is 21 days; if it takes longer, you get an interim reply\n5️⃣ Unhappy with the outcome? Appeal to the Nodal Appellate Authority, who must decide within 30 days\n6️⃣ RTI, court/sub judice and religious matters aren't taken up\n\nSource: DARPG, Comprehensive Guidelines for Handling Public Grievances (PIB, 26 Aug 2024); PIB, 9 Aug 2026\n\nThis post is AI-assisted and for general awareness only. It is not legal advice. For your situation, speak to a lawyer.\n\n👉 Like & follow @adalatiq for daily legal facts and know-your-rights tips\n\nStuck with a legal problem? Ask AdalatIQ free → adalatiq.com\n\n#CPGRAMS #PublicGrievance #DigitalIndia #UPSC #Constitution #Exam #Job #AdalatIQ"
+}

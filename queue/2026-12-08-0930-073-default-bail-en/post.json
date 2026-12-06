@@ -1,0 +1,53 @@
+{
+  "id": "073-default-bail",
+  "lang": "en",
+  "hook": "He's in custody, and police still **haven't filed** the chargesheet.",
+  "hook_q": "What is default bail?",
+  "slides": [
+    {
+      "title": "Bail when time **runs out.**",
+      "body": "If custody reaches the legal limit and no chargesheet is filed, the accused shall be released on bail, if ready to furnish bail and does so. Courts call this **default bail.**",
+      "ref": "BNSS 2023 · Sec 187(3) · Delhi HC, Irfan v. State, 29.07.2025"
+    },
+    {
+      "title": "The **two limits.**",
+      "timeline": [
+        {"date": "90 days", "text": "If the offence is punishable with death, life imprisonment or 10 years or more."},
+        {"date": "60 days", "text": "For any other offence."}
+      ],
+      "ref": "BNSS 2023 · Sec 187(3)"
+    },
+    {
+      "title": "It's an **indefeasible right.**",
+      "body": "The Supreme Court calls default bail a fundamental right under Article 21 once its conditions are met. The accused **doesn't have to show** any other grounds for bail.",
+      "note": "Ruled under CrPC 167(2), now BNSS 187",
+      "ref": "Supreme Court, Bikramjit Singh v. State of Punjab, 12.10.2020"
+    },
+    {
+      "title": "Apply **before** the chargesheet.",
+      "body": "Apply once the period expires, before a chargesheet is filed. The application need not even be in writing. Once a chargesheet is filed, the right ends if not already claimed.",
+      "ref": "Supreme Court, Bikramjit Singh, 12.10.2020 · Delhi HC, Irfan, 29.07.2025"
+    },
+    {
+      "title": "Applied in time? **Still counts.**",
+      "body": "If you applied before the chargesheet, it doesn't matter that the court didn't decide your application before the chargesheet came, or **decided it wrongly.**",
+      "ref": "Supreme Court, Bikramjit Singh v. State of Punjab, 12.10.2020"
+    },
+    {
+      "title": "You must still **furnish bail.**",
+      "body": "Even after the limit expires, the accused stays in custody as long as bail isn't furnished. Release is treated as bail under Chapter XXXV of the BNSS.",
+      "ref": "BNSS 2023 · Sec 187(3) and Explanation I"
+    },
+    {
+      "title": "Special laws **can differ.**",
+      "body": "Some special laws change the limits. Under the UAPA, for example, the period can be extended up to **180 days.**",
+      "ref": "Supreme Court, Bikramjit Singh, 12.10.2020 (UAPA Sec 43-D(2))"
+    }
+  ],
+  "sources": [
+    "Bharatiya Nagarik Suraksha Sanhita, 2023 – Section 187(3) and Explanation I (indiacode.nic.in)",
+    "Supreme Court of India, Bikramjit Singh v. State of Punjab, Criminal Appeal No. 667 of 2020, 12 Oct 2020 (api.sci.gov.in)",
+    "Delhi High Court, Irfan v. State (NCT of Delhi), CRL.M.C. 5062/2025, 29 July 2025 (delhihighcourt.nic.in)"
+  ],
+  "caption": "In custody, and still no chargesheet? Know about default bail. 👇\n\n1️⃣ If the custody limit ends with no chargesheet, the accused shall be released on bail on furnishing it\n2️⃣ The limit: 90 days for offences punishable with death, life or 10+ years; 60 days for others\n3️⃣ The Supreme Court calls it an indefeasible right; no other grounds needed\n4️⃣ Apply before the chargesheet is filed; it can even be oral\n5️⃣ Once a chargesheet is filed, the right ends if not already claimed\n6️⃣ Special laws like the UAPA can allow longer\n\nSource: Bharatiya Nagarik Suraksha Sanhita, 2023 – Section 187(3); Supreme Court, Bikramjit Singh v. State of Punjab (2020)\n\nThis post is AI-assisted and for general awareness only. It is not legal advice. For your situation, speak to a lawyer.\n\n👉 Like & follow @adalatiq for daily legal facts and know-your-rights tips\n\nStuck with a legal problem? Ask AdalatIQ free → adalatiq.com\n\n#DefaultBail #BNSS #KnowYourRights #UPSC #Constitution #Exam #Job #AdalatIQ"
+}

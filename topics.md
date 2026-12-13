@@ -26,9 +26,12 @@ language codes, e.g. `- [x] Question — 003 (en, ta)`.
 - [x] What is the difference between a cognizable and non-cognizable offence? — 071 (en)
 - [x] What is a chargesheet, and how long do police have to file it? — 072 (en)
 - [x] What is default bail? — 073 (en)
-- [ ] Can police take my fingerprints, photos or DNA?
-- [ ] Someone posted something false and damaging about me. Is that defamation?
-- [ ] What happens if a child commits a crime?
+- [x] Can police take my fingerprints, photos or DNA? — 088 (en)
+- [x] Someone posted something false and damaging about me. Is that defamation? — 089 (en)
+- [x] What happens if a child commits a crime? — 090 (en)
+- [ ] What is the difference between an FIR and a complaint to a Magistrate?
+- [ ] Can police seize my property or bank account during an investigation?
+- [ ] What is a plea bargain and who can use it?
 
 ## Free legal help and courts
 - [x] I can't afford a lawyer. Can I get one for free? — 002 (en, hi)
@@ -40,8 +43,11 @@ language codes, e.g. `- [x] Question — 003 (en, ta)`.
 - [x] What is an affidavit and when do I need one? — 027 (en)
 - [x] What is victim compensation and how do I apply? — 028 (en)
 - [x] What is a Public Interest Litigation and who can file one? — 074 (en)
-- [ ] What is a caveat and when should I file one?
-- [ ] What happens if I stand surety for someone's bail?
+- [x] What is a caveat and when should I file one? — 091 (en)
+- [x] What happens if I stand surety for someone's bail? — 092 (en)
+- [ ] How do I get a certified copy of a court order or judgment?
+- [ ] What is a summons, and what happens if I ignore one?
+- [ ] What is mediation and can it settle my dispute without a trial?
 
 ## Consumer rights
 - [x] A shop refused to refund a defective product. What can I do? — 029 (en)
@@ -55,9 +61,12 @@ language codes, e.g. `- [x] Question — 003 (en, ta)`.
 - [x] Can a shop refuse to accept coins or a valid currency note? — 075 (en)
 - [x] Can an online seller cancel my order after I've paid? — 076 (en)
 - [x] How do I stop spam calls and SMS, and complain about them? — 077 (en)
-- [ ] How do I complain about medical negligence by a doctor or hospital?
-- [ ] How do I complain about a misleading advertisement?
-- [ ] Can my electricity connection be cut without notice?
+- [x] How do I complain about medical negligence by a doctor or hospital? — 093 (en)
+- [x] How do I complain about a misleading advertisement? — 094 (en)
+- [x] Can my electricity connection be cut without notice? — 095 (en)
+- [ ] Can a gym or coaching centre refuse to refund my fees?
+- [ ] What can I do about a wrong or inflated electricity or water bill?
+- [ ] Is a warranty different from a guarantee, and what can I claim?
 
 ## Renting and property
 - [ ] Can my landlord keep my security deposit? — skipped 2026-11-15: deposit caps and refund rules are State rent-law specific
@@ -72,10 +81,12 @@ language codes, e.g. `- [x] Question — 003 (en, ta)`.
 - [x] Someone has illegally occupied my land. What can I do? — 041 (en)
 - [x] What is a power of attorney and when should I use one? — 078 (en)
 - [x] Does a nominee become the owner of a bank account or property? — 079 (en)
-- [ ] What is a gift deed and does it need to be registered?
-- [ ] Can a co-owner sell jointly owned property without my consent?
-- [ ] Can a bank take my house if I miss loan EMIs? What are my rights under SARFAESI?
-- [ ] What is a Hindu Undivided Family (HUF) and who is the karta?
+- [x] What is a gift deed and does it need to be registered? — 096 (en)
+- [x] Can a co-owner sell jointly owned property without my consent? — 097 (en)
+- [x] Can a bank take my house if I miss loan EMIs? What are my rights under SARFAESI? — 098 (en)
+- [x] What is a Hindu Undivided Family (HUF) and who is the karta? — 099 (en)
+- [ ] What is an encroachment on public land and how do I report it?
+- [ ] Is cruelty to animals a crime, and how do I report it?
 
 ## Family and marriage
 - [x] How do I register my marriage? — 042 (en)
@@ -90,6 +101,8 @@ language codes, e.g. `- [x] Question — 003 (en, ta)`.
 - [ ] How do I change my name legally? — drafted as 051 on 2026-11-22 but held: deptpub.gov.in uploaded a revised adult name-change guideline (30 Oct 2026) that couldn't be opened to check
 - [x] Can a husband claim maintenance from his wife? — 080 (en)
 - [x] How does a contested divorce work? — 081 (en)
+- [ ] Can a divorced wife claim a share in her husband's property?
+- [ ] Is a second marriage legal while the first spouse is alive?
 
 ## Work and money
 - [x] My employer hasn't paid my salary. What can I do? — 052 (en)
@@ -104,8 +117,11 @@ language codes, e.g. `- [x] Question — 003 (en, ta)`.
 - [x] Someone used my Aadhaar or PAN fraudulently. What can I do? — 060 (en)
 - [x] What is ESIC and what benefits does it give workers? — 082 (en)
 - [x] How many working hours and how much paid leave am I entitled to? — 083 (en)
-- [ ] Can my employer stop me from joining a competitor after I leave?
-- [ ] A company misused my personal data. What are my rights?
+- [x] Can my employer stop me from joining a competitor after I leave? — 100 (en)
+- [ ] A company misused my personal data. What are my rights? — held 2026-12-13 (draft 101): DPDP Act rights, grievance route, Board complaints and penalties come into force only on 13 May 2027 (G.S.R. 843(E)); redo after that
+- [ ] What is the Payment of Bonus law and who gets a bonus?
+- [ ] Can my employer deduct money from my salary?
+- [ ] Can I be forced to resign or serve a full notice period?
 
 ## Government and documents
 - [x] How do I file an RTI application? — 004 (en)
@@ -115,8 +131,10 @@ language codes, e.g. `- [x] Question — 003 (en, ta)`.
 - [ ] How do I get a lost document (marksheet, property paper) replaced? — skipped 2026-11-29: procedure depends on the board/State and the document
 - [ ] What is a caste certificate and how do I apply for one? — skipped 2026-11-29: issued under State rules; procedure varies by State
 - [x] How do I file a grievance on CPGRAMS? — 084 (en)
-- [ ] How do I file a complaint with the Lokpal?
+- [x] How do I file a complaint with the Lokpal? — 102 (en)
 - [ ] Can I get a passport if a criminal case is pending against me?
+- [ ] How do I correct a mistake in my Aadhaar details?
+- [ ] How do I get my name added to, or corrected in, the voter list?
 
 ## Women, children and senior citizens
 - [x] What are a woman's rights at a police station? — 064 (en)
@@ -129,6 +147,8 @@ language codes, e.g. `- [x] Question — 003 (en, ta)`.
 - [ ] How do I get a free seat in a private school under the RTE Act?
 - [ ] What rights does the law give transgender persons?
 - [ ] What job reservations and rights do persons with disabilities have?
+- [ ] What free legal and medical help is there for acid attack survivors?
+- [ ] What benefits do senior citizens get under central schemes?
 
 ## Roads, vehicles and daily life
 - [ ] What documents must I carry while driving?

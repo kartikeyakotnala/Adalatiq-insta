@@ -1,0 +1,52 @@
+{
+  "id": "090-child-commits-crime",
+  "lang": "en",
+  "hook": "My son is 15 and **police picked him up.** What now?",
+  "hook_q": "What happens if a child commits a crime?",
+  "slides": [
+    {
+      "title": "Very young children **can't commit offences.**",
+      "body": "Nothing done by a child **under 7** is an offence. Between 7 and 12, it isn't an offence if the child wasn't mature enough to understand the nature and consequences of the act.",
+      "ref": "BNS 2023 · Sec 20, 21"
+    },
+    {
+      "title": "A **Juvenile Justice Board** decides.",
+      "body": "Anyone accused of an offence committed **while under 18** goes before a Juvenile Justice Board. Every district has one: a Magistrate and two social workers, at least one a **woman.**",
+      "ref": "JJ Act 2015 · Sec 2(12), 2(13), 4"
+    },
+    {
+      "title": "**Never** in a lockup or jail.",
+      "body": "Police must place the child with the special juvenile police unit or a child welfare police officer, who must produce them before the Board within **24 hours** (plus travel time). A child must never be put in a police lockup or jail.",
+      "ref": "JJ Act 2015 · Sec 10(1)"
+    },
+    {
+      "title": "**Bail** is the rule.",
+      "body": "Bailable or non-bailable offence, the child shall be released on bail, with or without surety, unless release would expose them to criminals or danger, or **defeat the ends of justice.**",
+      "note": "If not, an observation home, not jail",
+      "ref": "JJ Act 2015 · Sec 12(1), 12(2)"
+    },
+    {
+      "title": "What the Board **can order.**",
+      "body": "The inquiry should end within 4 months (extendable by 2). If the child is found to have committed an offence, orders can include **community service** or a special home for up to 3 years.",
+      "note": "No death or life without release",
+      "ref": "JJ Act 2015 · Sec 14(2), 18(1), 21"
+    },
+    {
+      "title": "Aged 16-18 and a **heinous offence?**",
+      "body": "For offences with a 7-year minimum sentence, the Board assesses the child's capacity and understanding within 3 months, and may send the case to a **Children's Court**, which can try them as an adult.",
+      "ref": "JJ Act 2015 · Sec 2(33), 14(3), 15, 18(3), 19(1)"
+    },
+    {
+      "title": "Privacy and a **fresh start.**",
+      "body": "Media can't reveal the child's name, address, school or photo. Most children dealt with under the Act suffer **no disqualification** from the conviction, and its records are destroyed after the appeal period.",
+      "note": "Exceptions if tried as an adult",
+      "ref": "JJ Act 2015 · Sec 24, 74"
+    }
+  ],
+  "sources": [
+    "Juvenile Justice (Care and Protection of Children) Act, 2015",
+    "JJ Act – Sec 2-24, 74 (ncpcr.gov.in)",
+    "BNS, 2023 – Sec 20, 21 (mha.gov.in)"
+  ],
+  "caption": "A child in trouble with the law isn't treated like an adult. Here's what happens. 👇\n\n1️⃣ Nothing done by a child under 7 is an offence; for 7-12, it depends on maturity\n2️⃣ Anyone accused of an offence committed while under 18 goes before a Juvenile Justice Board, not a regular court\n3️⃣ A child is never put in a police lockup or jail, and must be produced before the Board within 24 hours (plus travel time)\n4️⃣ Bail is the rule, even for non-bailable offences\n5️⃣ Board orders can include community service or up to 3 years in a special home; no death sentence or life without release\n6️⃣ For 16-18-year-olds accused of heinous offences, the Board does a preliminary assessment and may send the case to a Children's Court\n\nSource: Juvenile Justice (Care and Protection of Children) Act, 2015 (Sec 4, 10, 12, 15, 18, 21, 24, 74); BNS, 2023 (Sec 20, 21)\n\nThis post is AI-assisted and for general awareness only. It is not legal advice. For your situation, speak to a lawyer.\n\n👉 Like & follow @adalatiq for daily legal facts and know-your-rights tips\n\nStuck with a legal problem? Ask AdalatIQ free → adalatiq.com\n\n#JuvenileJustice #ChildRights #KnowYourRights #UPSC #Constitution #Exam #Job #AdalatIQ"
+}

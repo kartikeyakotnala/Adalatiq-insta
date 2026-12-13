@@ -1,0 +1,55 @@
+{
+  "id": "088-police-fingerprints-dna",
+  "lang": "en",
+  "hook": "Police want my **fingerprints and photo.** Must I agree?",
+  "hook_q": "Can police take my fingerprints, photos or DNA?",
+  "slides": [
+    {
+      "title": "Yes, if you're **arrested or convicted.**",
+      "body": "If required, you must let a police or prison officer take your measurements if you are convicted, arrested, ordered to give security for good behaviour or peace, or held in **preventive detention.**",
+      "ref": "Criminal Procedure (Identification) Act 2022 · Sec 3"
+    },
+    {
+      "title": "What **\"measurements\"** means.",
+      "list": [
+        "Finger, palm and foot-print impressions",
+        "Photographs",
+        "Iris and retina scans",
+        "Physical and biological samples",
+        "Signatures and handwriting"
+      ],
+      "ref": "Criminal Procedure (Identification) Act 2022 · Sec 2(1)(b)"
+    },
+    {
+      "title": "**Biological samples:** you can refuse, mostly.",
+      "body": "An arrested person need not allow biological samples to be taken, **except** for an offence against a woman or a child, or one punishable with at least 7 years' jail.",
+      "ref": "Criminal Procedure (Identification) Act 2022 · Sec 3 proviso"
+    },
+    {
+      "title": "Refusing can be **an offence.**",
+      "body": "A Magistrate can order any person to give measurements for an investigation or case. If someone required to give them **resists or refuses**, police may take them, and the refusal is treated as an offence.",
+      "ref": "Criminal Procedure (Identification) Act 2022 · Sec 5, 6"
+    },
+    {
+      "title": "Kept for **75 years**, with one exception.",
+      "body": "NCRB stores the records for 75 years. If you had no earlier conviction and are released without trial, discharged or **acquitted** after all legal remedies, they are destroyed unless the court directs otherwise.",
+      "ref": "Criminal Procedure (Identification) Act 2022 · Sec 4"
+    },
+    {
+      "title": "**DNA tests** through a doctor.",
+      "body": "With reasonable grounds, a doctor may examine an arrested person at police request, including blood, semen, hair and **DNA profiling**, using reasonably necessary force. Women are examined by or under a female doctor.",
+      "ref": "BNSS 2023 · Sec 51"
+    },
+    {
+      "title": "Handwriting or **voice samples.**",
+      "body": "A Magistrate of the first class may order any person, including an accused, to give specimen signatures, fingerprints, handwriting or a **voice sample**, even without arrest, for written reasons.",
+      "ref": "BNSS 2023 · Sec 349"
+    }
+  ],
+  "sources": [
+    "Criminal Procedure (Identification) Act, 2022 – Sec 2-6",
+    "BNSS, 2023 – Sec 51, 349 (indiacode.nic.in)",
+    "MHA notification S.O. 3653(E), 3 Aug 2022 (egazette)"
+  ],
+  "caption": "Arrested and asked for fingerprints, photos or a DNA sample? Here's what the law says. 👇\n\n1️⃣ If you're convicted, arrested, bound over or in preventive detention, you must allow measurements if required\n2️⃣ Measurements include finger, palm and foot prints, photos, iris and retina scans, biological samples, signatures and handwriting\n3️⃣ An arrested person can refuse biological samples, except for offences against women or children or those punishable with 7+ years\n4️⃣ Refusing measurements you're required to give is treated as an offence\n5️⃣ Records are kept by NCRB for 75 years, but destroyed if you had no earlier conviction and are acquitted or discharged after all remedies, unless the court says otherwise\n6️⃣ A Magistrate can order specimen handwriting or a voice sample\n\nSource: Criminal Procedure (Identification) Act, 2022 (Sec 2-6); BNSS, 2023 (Sec 51, 349)\n\nThis post is AI-assisted and for general awareness only. It is not legal advice. For your situation, speak to a lawyer.\n\n👉 Like & follow @adalatiq for daily legal facts and know-your-rights tips\n\nStuck with a legal problem? Ask AdalatIQ free → adalatiq.com\n\n#KnowYourRights #Police #BNSS #UPSC #Constitution #Exam #Job #AdalatIQ"
+}

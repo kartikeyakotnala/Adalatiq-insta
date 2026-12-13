@@ -1,0 +1,61 @@
+{
+  "id": "102-lokpal-complaint",
+  "lang": "en",
+  "hook": "A Central officer is **demanding a bribe.** Where do I go?",
+  "hook_q": "How do I file a complaint with the Lokpal?",
+  "slides": [
+    {
+      "title": "Who the Lokpal **covers.**",
+      "list": [
+        "Current or former Prime Minister, with limits",
+        "Current or former Union Ministers and MPs",
+        "Group A, B, C and D officials serving the Union",
+        "Staff of bodies financed or controlled by the Centre"
+      ],
+      "ref": "Lokpal and Lokayuktas Act 2013 · Sec 14(1)"
+    },
+    {
+      "title": "Limits for the **Prime Minister.**",
+      "body": "No inquiry on international relations, external and internal security, public order, atomic energy and space. A full bench must approve, with **two-thirds** of Members, and it is held in camera.",
+      "ref": "Lokpal and Lokayuktas Act 2013 · Sec 14(1)(a)"
+    },
+    {
+      "title": "State officials? **Union work only.**",
+      "body": "You can complain about a State Government official only for acts done in connection with the **affairs of the Union**, not for work done only for the State.",
+      "ref": "Lokpal of India · FAQs (lokpal.gov.in)"
+    },
+    {
+      "title": "Use the **prescribed form.**",
+      "list": [
+        "Complaint form annexed to the 2020 Rules",
+        "Copy of your identity and residence proof",
+        "Signed, detailed statement of the allegation",
+        "Notarised affidavit in Part D of the form"
+      ],
+      "note": "English, or any Eighth Schedule language",
+      "ref": "Lokpal (Complaint) Rules 2020 · Rule 3(1), 3(4), 3(5)"
+    },
+    {
+      "title": "Online, by post or **in person.**",
+      "body": "File online on the Lokpal website, then send a signed hard copy **within 15 days.** Or post it, or hand it in at the Lokpal office in Vasant Kunj, New Delhi.",
+      "note": "No fee to file",
+      "ref": "Complaint Rules 2020 · Rule 3(2); Lokpal FAQs"
+    },
+    {
+      "title": "Complain within **seven years.**",
+      "body": "The Lokpal won't inquire into a complaint made more than seven years after the date the alleged offence was committed.",
+      "ref": "Lokpal and Lokayuktas Act 2013 · Sec 53"
+    },
+    {
+      "title": "False complaints are **punishable.**",
+      "body": "A false and frivolous or vexatious complaint can lead to jail of up to **one year** and a fine of up to ₹1 lakh.",
+      "ref": "Lokpal and Lokayuktas Act 2013 · Sec 46(1)"
+    }
+  ],
+  "sources": [
+    "Lokpal and Lokayuktas Act, 2013 – Sec 14, 46, 53",
+    "Lokpal (Complaint) Rules, 2020 – Rule 3 (DoPT)",
+    "Lokpal of India – FAQs (lokpal.gov.in)"
+  ],
+  "caption": "Corruption by a Central public servant? You can complain to the Lokpal. Here's how. 👇\n\n1️⃣ The Lokpal covers the PM (with limits), Union Ministers, MPs and Central officials of all groups\n2️⃣ State Government officials only for acts connected with the affairs of the Union\n3️⃣ Use the prescribed form with ID and residence proof, a signed statement and an affidavit\n4️⃣ File online (plus a signed hard copy within 15 days), by post or in person. No fee\n5️⃣ Complain within seven years of the alleged offence\n6️⃣ False and frivolous or vexatious complaints can mean up to one year in jail and a fine of up to ₹1 lakh\n\nSource: Lokpal and Lokayuktas Act, 2013 (Sec 14, 46, 53); Lokpal (Complaint) Rules, 2020 (Rule 3)\n\nThis post is AI-assisted and for general awareness only. It is not legal advice. For your situation, speak to a lawyer.\n\n👉 Like & follow @adalatiq for daily legal facts and know-your-rights tips\n\nStuck with a legal problem? Ask AdalatIQ free → adalatiq.com\n\n#Lokpal #AntiCorruption #RightsAwareness #UPSC #Constitution #Exam #Job #AdalatIQ"
+}

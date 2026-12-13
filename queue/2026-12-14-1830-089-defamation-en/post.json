@@ -1,0 +1,56 @@
+{
+  "id": "089-defamation",
+  "lang": "en",
+  "hook": "Someone posted **lies about me.** Now people look at me differently.",
+  "hook_q": "Someone posted something false and damaging about me. Is that defamation?",
+  "slides": [
+    {
+      "title": "What the law calls **defamation.**",
+      "body": "Making or publishing, in any manner, an imputation about a person by spoken words, words meant to be read, signs or pictures, intending to harm, or **knowing or having reason to believe** it will harm, their reputation.",
+      "note": "A company can be defamed too",
+      "ref": "BNS 2023 · Sec 356(1), Expl. 2"
+    },
+    {
+      "title": "When reputation is **harmed.**",
+      "list": [
+        "It lowers your moral or intellectual character",
+        "It lowers you in your caste or calling",
+        "It lowers your credit",
+        "It suggests your body is in a loathsome or disgraceful state"
+      ],
+      "note": "In the estimation of others",
+      "ref": "BNS 2023 · Sec 356(1), Expl. 4"
+    },
+    {
+      "title": "Truth helps, but only **for public good.**",
+      "body": "Saying something true about a person is not defamation if it is for the **public good** that it be said or published. Whether it is for the public good is a question of fact.",
+      "ref": "BNS 2023 · Sec 356(1), Exception 1"
+    },
+    {
+      "title": "Other things that **aren't defamation.**",
+      "list": [
+        "Good-faith opinion on a public servant's public conduct",
+        "A substantially true report of court proceedings",
+        "A good-faith complaint to someone with lawful authority",
+        "A caution given in good faith"
+      ],
+      "ref": "BNS 2023 · Sec 356(1), Exceptions 2, 4, 8, 10"
+    },
+    {
+      "title": "Punishment: up to **2 years.**",
+      "body": "Defaming someone: **simple imprisonment** up to 2 years, or fine, or both, or community service. Knowingly printing, engraving or selling defamatory matter: up to 2 years' simple imprisonment, or fine, or both.",
+      "ref": "BNS 2023 · Sec 356(2), (3), (4)"
+    },
+    {
+      "title": "Only **an aggrieved person** can complain.",
+      "body": "A court can take up defamation only on a complaint by **a person aggrieved** by it. The person defamed can also compound (settle) the case.",
+      "note": "Special rule for President, Governors, etc.",
+      "ref": "BNSS 2023 · Sec 222(1), (2), 359"
+    }
+  ],
+  "sources": [
+    "Bharatiya Nyaya Sanhita, 2023 – Sec 356 (mha.gov.in)",
+    "BNSS, 2023 – Sec 222, 359 (indiacode.nic.in)"
+  ],
+  "caption": "Someone spread something false and damaging about you? Here's when the law calls it defamation. 👇\n\n1️⃣ Defamation: making or publishing an imputation, by words, signs or pictures, intending to harm, or knowing or having reason to believe it will harm, a person's reputation\n2️⃣ Harm means lowering your character, standing in your caste or calling, or credit in others' eyes, or suggesting your body is in a loathsome or disgraceful state\n3️⃣ A true statement is not defamation if it is for the public good\n4️⃣ Good-faith opinion on a public servant's public conduct, true court reports and good-faith complaints are also exceptions\n5️⃣ Punishment: simple imprisonment up to 2 years, fine, both, or community service\n6️⃣ A court acts only on a complaint by a person aggrieved by the offence\n\nSource: Bharatiya Nyaya Sanhita, 2023 (Sec 356); Bharatiya Nagarik Suraksha Sanhita, 2023 (Sec 222, 359)\n\nThis post is AI-assisted and for general awareness only. It is not legal advice. For your situation, speak to a lawyer.\n\n👉 Like & follow @adalatiq for daily legal facts and know-your-rights tips\n\nStuck with a legal problem? Ask AdalatIQ free → adalatiq.com\n\n#Defamation #BNS #KnowYourRights #UPSC #Constitution #Exam #Job #AdalatIQ"
+}

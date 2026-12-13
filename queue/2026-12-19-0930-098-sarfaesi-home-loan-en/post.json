@@ -1,0 +1,54 @@
+{
+  "id": "098-sarfaesi-home-loan",
+  "lang": "en",
+  "hook": "I missed a few EMIs. Will the bank **take my house?**",
+  "hook_q": "Can a bank take my house if I miss EMIs? What are my rights?",
+  "slides": [
+    {
+      "title": "Yes, but **only after notice.**",
+      "body": "If you default and the bank classifies your loan as a **non-performing asset (NPA)**, it can enforce its security without going to court. But first it must send you a written notice.",
+      "ref": "SARFAESI Act 2002 · Sec 13(1), 13(2)"
+    },
+    {
+      "title": "You get **60 days** to pay.",
+      "body": "The notice asks you to clear your full dues within **60 days** from the date of the notice. It must give details of the amount payable and the property the bank intends to enforce against.",
+      "ref": "SARFAESI Act 2002 · Sec 13(2), 13(3)"
+    },
+    {
+      "title": "Object, and get **reasons in 15 days.**",
+      "body": "You can send the bank a representation or objection. The bank must consider it. If it rejects it, the bank must tell you the reasons **within 15 days** of receiving it.",
+      "ref": "SARFAESI Act 2002 · Sec 13(3A)"
+    },
+    {
+      "title": "Not paid? **Possession** can follow.",
+      "body": "If you don't pay within 60 days, the bank can take **possession** of the secured property, including the right to lease, assign or sell it to recover its dues.",
+      "note": "No selling it without bank's written consent",
+      "ref": "SARFAESI Act 2002 · Sec 13(4)(a), 13(13)"
+    },
+    {
+      "title": "Pay in time, **stop the sale.**",
+      "body": "If you pay all dues plus costs, charges and expenses **before the auction notice** (or tender or private-sale notice) is published, the bank cannot sell the property.",
+      "ref": "SARFAESI Act 2002 · Sec 13(8) (as amended 2016)"
+    },
+    {
+      "title": "Challenge it at **DRT in 45 days.**",
+      "body": "Anyone aggrieved, including the borrower, can apply to the **Debts Recovery Tribunal** within 45 days of the bank's action. If it was not lawful, the Tribunal can restore possession to you.",
+      "ref": "SARFAESI Act 2002 · Sec 17(1), 17(3)"
+    },
+    {
+      "title": "When SARFAESI **doesn't apply.**",
+      "list": [
+        "Loans of ₹1 lakh or less",
+        "Security on agricultural land",
+        "Amount due is less than 20% of principal and interest"
+      ],
+      "ref": "SARFAESI Act 2002 · Sec 31(h), (i), (j)"
+    }
+  ],
+  "sources": [
+    "SARFAESI Act, 2002 – Sec 13, 17, 31",
+    "Official copies: Bombay HC library; S3WaaS (gov.in)",
+    "Supreme Court, 2025 INSC 1144 – Sec 13(8)"
+  ],
+  "caption": "Missed home loan EMIs? The bank must follow the SARFAESI Act before it can take your house. 👇\n\n1️⃣ Only after your loan is classified as an NPA, and only after a written notice\n2️⃣ The notice gives you 60 days to pay your full dues\n3️⃣ You can object; if the bank rejects it, it must give reasons within 15 days\n4️⃣ Pay all dues and costs before the auction notice is published, and the bank cannot sell\n5️⃣ You can apply to the Debts Recovery Tribunal within 45 days of the bank's action\n6️⃣ SARFAESI does not apply to loans of ₹1 lakh or less, agricultural land, or where the amount due is less than 20% of the principal and interest\n\nSource: Securitisation and Reconstruction of Financial Assets and Enforcement of Security Interest Act, 2002 (Sec 13, 17, 31)\n\nThis post is AI-assisted and for general awareness only. It is not legal advice. For your situation, speak to a lawyer.\n\n👉 Like & follow @adalatiq for daily legal facts and know-your-rights tips\n\nStuck with a legal problem? Ask AdalatIQ free → adalatiq.com\n\n#SARFAESI #HomeLoan #BorrowerRights #UPSC #Constitution #Exam #Job #AdalatIQ"
+}

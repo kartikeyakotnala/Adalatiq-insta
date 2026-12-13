@@ -1,0 +1,45 @@
+{
+  "id": "097-co-owner-sale",
+  "lang": "en",
+  "hook": "My brother sold our **joint property** without asking me.",
+  "hook_q": "Can a co-owner sell jointly owned property without my consent?",
+  "slides": [
+    {
+      "title": "He can sell **his own share.**",
+      "body": "When one co-owner transfers his share, the buyer gets that share and the seller's right to joint possession and to seek **partition**, subject to the conditions and liabilities on it at the date of transfer.",
+      "ref": "Transfer of Property Act 1882 · Sec 44"
+    },
+    {
+      "title": "But **not your share.**",
+      "body": "The law lets a person transfer property he is entitled to, or is authorised to dispose of. In a 2025 case, the Supreme Court held the buyer got **only the seller's 1/5th share**.",
+      "ref": "Transfer of Property Act 1882 · Sec 7; Supreme Court, 2025 INSC 355"
+    },
+    {
+      "title": "Family home? **No moving in.**",
+      "body": "If an outsider buys a share of a **dwelling-house belonging to an undivided family**, Section 44 does not entitle him to joint possession or common enjoyment of the house.",
+      "ref": "Transfer of Property Act 1882 · Sec 44 (2nd para)"
+    },
+    {
+      "title": "The family can **buy him out.**",
+      "body": "If that outsider sues for partition and a family member who is a shareholder undertakes to buy his share, the court values the share and directs its **sale to that shareholder.**",
+      "ref": "Partition Act 1893 · Sec 4(1)"
+    },
+    {
+      "title": "Bought together? **Who owns what.**",
+      "list": [
+        "Separate money: shares in proportion to what each paid",
+        "Common fund: same shares as in that fund",
+        "Unclear? Presumed equal shares",
+        "A contract can say otherwise"
+      ],
+      "ref": "Transfer of Property Act 1882 · Sec 45"
+    }
+  ],
+  "sources": [
+    "Transfer of Property Act, 1882 – Sec 7, 44, 45",
+    "Partition Act, 1893 – Sec 4 (via Orissa HC, 2023)",
+    "Supreme Court, Gangubai v. Gangaram, 2025 INSC 355",
+    "Official copies: thc.nic.in, aphc.gov.in"
+  ],
+  "caption": "A co-owner sold the property without asking you? Here's what the law says. 👇\n\n1️⃣ A co-owner can transfer his own share; the buyer steps into his shoes for that share\n2️⃣ He can't pass on more than he owns: in a 2025 case, the Supreme Court held the buyer got only the seller's 1/5th share\n3️⃣ An outsider who buys a share of an undivided family's dwelling-house gets no right to joint possession of the house under Section 44\n4️⃣ If that outsider sues for partition, a family shareholder can offer to buy his share at a court valuation\n5️⃣ Bought jointly? Shares follow what each paid, unless agreed otherwise; if unclear, equal\n\nSource: Transfer of Property Act, 1882 (Sec 7, 44, 45); Partition Act, 1893 (Sec 4); Supreme Court, 2025 INSC 355\n\nThis post is AI-assisted and for general awareness only. It is not legal advice. For your situation, speak to a lawyer.\n\n👉 Like & follow @adalatiq for daily legal facts and know-your-rights tips\n\nStuck with a legal problem? Ask AdalatIQ free → adalatiq.com\n\n#PropertyRights #JointProperty #PropertyLaw #UPSC #Constitution #Exam #Job #AdalatIQ"
+}

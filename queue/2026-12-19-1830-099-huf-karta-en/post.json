@@ -1,0 +1,53 @@
+{
+  "id": "099-huf-karta",
+  "lang": "en",
+  "hook": "Everyone talks about an **HUF.** What is it, really?",
+  "hook_q": "What is a Hindu Undivided Family (HUF) and who is the karta?",
+  "slides": [
+    {
+      "title": "A family, **not a contract.**",
+      "body": "Under Hindu law, an HUF is a family of all persons **lineally descended from a common ancestor, including their wives and unmarried daughters.** It can't be created by contract; it arises automatically in a Hindu family.",
+      "note": "Jain and Sikh families count, for tax",
+      "ref": "Income Tax Department (incometaxindia.gov.in)"
+    },
+    {
+      "title": "A **separate taxpayer.**",
+      "body": "The Income-tax Act, 2025, in force from 1 April 2026, lists a **Hindu undivided family** as a 'person' of its own. The tax department assesses an HUF as a separate entity.",
+      "ref": "Income-tax Act 2025 · Sec 1(3), 2(77)(b)"
+    },
+    {
+      "title": "**Daughters** are coparceners too.",
+      "body": "Since 9 Sep 2005, in a joint Hindu family governed by Mitakshara law, a coparcener's daughter is a **coparcener by birth** in her own right, with the same rights and liabilities as a son.",
+      "ref": "Hindu Succession Act 1956 · Sec 6(1) (as amended 2005)"
+    },
+    {
+      "title": "Father alive in 2005? **Doesn't matter.**",
+      "body": "The Supreme Court held this covers daughters born **before or after** the amendment, and the father need not have been living on 9 Sep 2005.",
+      "note": "Partitions before 20 Dec 2004 not affected",
+      "ref": "Supreme Court, Vineeta Sharma (2020); HSA 1956 · Sec 6(5)"
+    },
+    {
+      "title": "The **karta** runs the family.",
+      "body": "A joint Hindu family acts through its **karta** in managing family property. The Supreme Court says the karta has wide discretion on whether a legal necessity exists and how to meet it.",
+      "ref": "Supreme Court, 2025 INSC 1120 · Para 11"
+    },
+    {
+      "title": "Karta can sell for **legal necessity.**",
+      "list": [
+        "Family debts and government dues",
+        "Maintenance of coparceners and their families",
+        "Marriage expenses, incl. coparceners' daughters",
+        "Necessary litigation to protect the estate"
+      ],
+      "note": "Otherwise, a coparcener can challenge it",
+      "ref": "Supreme Court, 2025 INSC 1120 · Para 11"
+    }
+  ],
+  "sources": [
+    "Income-tax Act, 2025 – Sec 1(3), 2(77)",
+    "Hindu Succession Act, 1956 – Sec 6 (cra.tn.gov.in copy)",
+    "Supreme Court: Vineeta Sharma (2020); 2025 INSC 1120",
+    "Income Tax Department – HUF (incometaxindia.gov.in)"
+  ],
+  "caption": "HUF, karta, coparcener: what do these words actually mean? 👇\n\n1️⃣ An HUF is a family of persons lineally descended from a common ancestor, including their wives and unmarried daughters; it can't be created by contract\n2️⃣ The Income-tax Act, 2025 treats an HUF as a separate 'person' for tax\n3️⃣ Since 9 Sep 2005, a coparcener's daughter is a coparcener by birth, with the same rights as a son\n4️⃣ The Supreme Court held the father need not have been alive on 9 Sep 2005\n5️⃣ The karta manages joint family property and can sell it for legal necessity or the benefit of the estate\n6️⃣ A coparcener can challenge a sale made without legal necessity\n\nSource: Hindu Succession Act, 1956 (Sec 6); Income-tax Act, 2025 (Sec 2(77)); Supreme Court judgments\n\nThis post is AI-assisted and for general awareness only. It is not legal advice. For your situation, speak to a lawyer.\n\n👉 Like & follow @adalatiq for daily legal facts and know-your-rights tips\n\nStuck with a legal problem? Ask AdalatIQ free → adalatiq.com\n\n#HUF #HinduLaw #DaughtersRights #UPSC #Constitution #Exam #Job #AdalatIQ"
+}

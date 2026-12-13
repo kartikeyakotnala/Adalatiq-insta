@@ -1,0 +1,49 @@
+{
+  "id": "095-electricity-disconnection",
+  "lang": "en",
+  "hook": "The lineman came and **cut my power.** No warning.",
+  "hook_q": "Can my electricity connection be cut without notice?",
+  "slides": [
+    {
+      "title": "Unpaid bill? **15 days' notice** first.",
+      "body": "If you don't pay electricity charges, the supplier can cut your supply only after giving you **written notice** of at least 15 clear days.",
+      "ref": "Electricity Act 2003 · Sec 56(1)"
+    },
+    {
+      "title": "Disputing the bill? **Pay under protest.**",
+      "body": "Supply can't be cut if you deposit, under protest, the amount claimed or your **average monthly charge** for the past six months, whichever is less, while the dispute is pending.",
+      "ref": "Electricity Act 2003 · Sec 56(1), proviso"
+    },
+    {
+      "title": "Old dues: a **2-year limit.**",
+      "body": "A sum can't be recovered after 2 years from when it first became due, unless it was **continuously shown** as arrears in your bills. Supply can't be cut for such dues.",
+      "ref": "Electricity Act 2003 · Sec 56(2)"
+    },
+    {
+      "title": "Theft is **different.**",
+      "body": "If theft is detected, an authorised officer can disconnect **immediately**, but must file a written complaint within 24 hours. Supply returns within 48 hours of depositing or paying the assessed amount.",
+      "ref": "Electricity Act 2003 · Sec 135(1A)"
+    },
+    {
+      "title": "Paid up? **Quick reconnection.**",
+      "body": "If cut for unpaid dues, your connection must be restored within the time your **State Commission** sets, not more than 6 working hours after the discom receives the dues and charges.",
+      "ref": "Electricity (Rights of Consumers) Rules 2020 · Rule 9(2)"
+    },
+    {
+      "title": "Complain to the **CGRF.**",
+      "list": [
+        "Your discom's Consumer Grievance Redressal Forum",
+        "Normally decided within 30 days",
+        "Not satisfied? Go to the Electricity Ombudsman",
+        "Exact procedure depends on your State"
+      ],
+      "ref": "Electricity (Rights of Consumers) Rules 2020 · Rule 15"
+    }
+  ],
+  "sources": [
+    "Electricity Act, 2003 – Sec 56, 135 (cercind.gov.in)",
+    "Electricity (Rights of Consumers) Rules, 2020",
+    "G.S.R. 818(E), 31.12.2020 – Rules 9, 15"
+  ],
+  "caption": "Power cut over an unpaid bill, with no warning? Know the rules. 👇\n\n1️⃣ For unpaid charges, the supplier must give at least 15 clear days' written notice before disconnecting\n2️⃣ Disputing the bill? Supply can't be cut if you deposit, under protest, the claimed amount or your 6-month average monthly charge, whichever is less\n3️⃣ Dues older than 2 years can't be recovered unless continuously shown as arrears\n4️⃣ Theft is an exception: immediate disconnection, but a written complaint must follow within 24 hours\n5️⃣ After you pay, reconnection within your State Commission's time limit, max 6 working hours\n6️⃣ Complain to your discom's Consumer Grievance Redressal Forum, then the Electricity Ombudsman\n\nSource: Electricity Act, 2003 (Sec 56, 135); Electricity (Rights of Consumers) Rules, 2020 (Rules 9, 15)\n\nThis post is AI-assisted and for general awareness only. It is not legal advice. For your situation, speak to a lawyer.\n\n👉 Like & follow @adalatiq for daily legal facts and know-your-rights tips\n\nStuck with a legal problem? Ask AdalatIQ free → adalatiq.com\n\n#ElectricityBill #ConsumerRights #PowerCut #UPSC #Constitution #Exam #Job #AdalatIQ"
+}

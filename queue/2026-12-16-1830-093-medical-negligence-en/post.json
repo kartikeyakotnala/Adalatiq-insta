@@ -1,0 +1,56 @@
+{
+  "id": "093-medical-negligence",
+  "lang": "en",
+  "hook": "The hospital was careless and **we paid the price.**",
+  "hook_q": "How do I complain about medical negligence by a doctor or hospital?",
+  "slides": [
+    {
+      "title": "Paid treatment can be a **consumer case.**",
+      "body": "Consumer law covers a 'service of any description' you pay for, but not one given **free of charge**. A 'deficiency' includes any act of **negligence.**",
+      "ref": "Consumer Protection Act 2019 · Sec 2(7), 2(11), 2(42)"
+    },
+    {
+      "title": "Pick the **right commission.**",
+      "list": [
+        "Paid up to ₹50 lakh: District Commission",
+        "₹50 lakh to ₹2 crore: State Commission",
+        "Above ₹2 crore: National Commission"
+      ],
+      "note": "Based on the amount paid",
+      "ref": "CP (Jurisdiction) Rules 2021 · Rules 3-5"
+    },
+    {
+      "title": "How to **file.**",
+      "list": [
+        "Within 2 years of the cause of action",
+        "Where you live or work is fine",
+        "File online on e-Jagriti",
+        "No fee if you paid up to ₹5 lakh"
+      ],
+      "ref": "CPA 2019 · Sec 34(2)(d), 35(1), 69(1); CDRC Rules 2020 · Rule 7 (am. 2023)"
+    },
+    {
+      "title": "Patient died? **Family can file.**",
+      "body": "If the consumer has died, a **legal heir or legal representative** can file. The commission can order compensation for loss or injury caused by **negligence.**",
+      "ref": "CPA 2019 · Sec 2(5)(vi), 39(1)(d)"
+    },
+    {
+      "title": "A bad outcome **isn't proof.**",
+      "body": "In a 2025 case, the National Commission held that complications after surgery don't by themselves prove negligence, and rejected the claim because there was no **expert evidence** linking the harm to negligence.",
+      "ref": "NCDRC · Takam James v. Dr. Navanil Barua, 30 Apr 2025 (DoCA digest)"
+    },
+    {
+      "title": "Also complain to the **Medical Council.**",
+      "body": "State Medical Councils take disciplinary action for a doctor's professional or ethical misconduct. After an enquiry and hearing, a doctor's name can be **removed from the register.**",
+      "note": "Decision due within 6 months",
+      "ref": "NMC Act 2019 · Sec 30(2); MCI Ethics Regs 2002 · 8.2, 8.4"
+    }
+  ],
+  "sources": [
+    "Consumer Protection Act, 2019 and Rules 2020, 2021",
+    "PIB, 16 Nov 2025 – e-Jagriti; DoCA digest 2025",
+    "National Medical Commission Act, 2019 – Sec 30",
+    "MCI Ethics Regulations 2002 – Ch 8 (nmc.org.in)"
+  ],
+  "caption": "Hurt by a careless doctor or hospital? There are two places to complain. 👇\n\n1️⃣ Paid medical treatment can be a 'service' under consumer law, and negligence counts as a 'deficiency'\n2️⃣ Up to ₹50 lakh paid: District Commission; up to ₹2 crore: State; above that: National\n3️⃣ File within 2 years, where you live, online on e-Jagriti; no fee up to ₹5 lakh\n4️⃣ If the patient died, a legal heir can file\n5️⃣ Complications after surgery alone may not prove negligence; evidence matters\n6️⃣ You can also complain to your State Medical Council about professional misconduct\n\nSource: Consumer Protection Act, 2019; CP (Jurisdiction) Rules, 2021; NMC Act, 2019 (Sec 30)\n\nThis post is AI-assisted and for general awareness only. It is not legal advice. For your situation, speak to a lawyer.\n\n👉 Like & follow @adalatiq for daily legal facts and know-your-rights tips\n\nStuck with a legal problem? Ask AdalatIQ free → adalatiq.com\n\n#MedicalNegligence #ConsumerRights #PatientRights #UPSC #Constitution #Exam #Job #AdalatIQ"
+}

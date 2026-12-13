@@ -1,0 +1,56 @@
+{
+  "id": "096-gift-deed",
+  "lang": "en",
+  "hook": "Papa wants to **gift me the flat.** What paperwork?",
+  "hook_q": "What is a gift deed and does it need to be registered?",
+  "slides": [
+    {
+      "title": "A gift is **free and voluntary.**",
+      "body": "A gift is a transfer of existing movable or immovable property, made **voluntarily and without consideration** by the donor, and accepted by or on behalf of the donee.",
+      "ref": "Transfer of Property Act 1882 · Sec 122"
+    },
+    {
+      "title": "It must be **accepted in time.**",
+      "body": "The donee must accept during the donor's lifetime, while the donor is still capable of giving. If the donee dies before accepting, the gift is **void.**",
+      "ref": "Transfer of Property Act 1882 · Sec 122"
+    },
+    {
+      "title": "Land or house? **Register it.**",
+      "body": "A gift of immovable property must be made by a **registered instrument**, signed by or on behalf of the donor and attested by at least two witnesses.",
+      "note": "Muslim law gifts follow their own rules",
+      "ref": "TPA 1882 · Sec 123, 129; Registration Act 1908 · Sec 17(1)(a)"
+    },
+    {
+      "title": "Movable things: **delivery works.**",
+      "body": "Movable property can be gifted either by a registered instrument or simply **by delivery.**",
+      "ref": "Transfer of Property Act 1882 · Sec 123"
+    },
+    {
+      "title": "Unregistered deed? **It won't count.**",
+      "body": "A document that must be registered but isn't won't affect the property, and can't be received as **evidence** of the transaction. Present it for registration within 4 months of signing.",
+      "ref": "Registration Act 1908 · Sec 23, 49"
+    },
+    {
+      "title": "Can a gift be **taken back?**",
+      "list": [
+        "Not at the donor's mere will: a gift agreed to be revocable that way is void (wholly or in part)",
+        "Yes, on an agreed event outside the donor's control",
+        "Yes, where a contract could be rescinded"
+      ],
+      "note": "Future property can't be gifted",
+      "ref": "Transfer of Property Act 1882 · Sec 124, 126"
+    },
+    {
+      "title": "Stamp duty? **Depends on your State.**",
+      "body": "Stamp duty rates on documents like a gift deed are set by **each State.** Check your State's stamp and registration department before you sign.",
+      "ref": "Constitution · Sch 7, List II, Entry 63"
+    }
+  ],
+  "sources": [
+    "Transfer of Property Act, 1882 – Sec 122-126, 129",
+    "Registration Act, 1908 – Sec 17, 23, 49",
+    "Constitution of India – Sch 7, List II, Entry 63",
+    "Official copies: Delhi Courts, India Code, CBDT"
+  ],
+  "caption": "Gifting a house or land to family? Here's what the law needs. 👇\n\n1️⃣ A gift is a voluntary transfer of existing property without consideration, accepted by the donee\n2️⃣ It must be accepted during the donor's lifetime\n3️⃣ A gift of immovable property needs a registered deed, signed by the donor and attested by two witnesses\n4️⃣ Movable property can be gifted by simple delivery\n5️⃣ An unregistered gift deed for property won't affect the property or count as evidence of the transfer\n6️⃣ Stamp duty depends on your State\n\nSource: Transfer of Property Act, 1882 (Sec 122-126); Registration Act, 1908 (Sec 17, 23, 49)\n\nThis post is AI-assisted and for general awareness only. It is not legal advice. For your situation, speak to a lawyer.\n\n👉 Like & follow @adalatiq for daily legal facts and know-your-rights tips\n\nStuck with a legal problem? Ask AdalatIQ free → adalatiq.com\n\n#GiftDeed #PropertyLaw #UPSC #Constitution #Exam #Job #AdalatIQ"
+}

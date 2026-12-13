@@ -1,0 +1,40 @@
+{
+  "id": "100-non-compete",
+  "lang": "en",
+  "hook": "My offer letter says I **can't join a rival.** Is that legal?",
+  "hook_q": "Can my employer stop me from joining a competitor after I leave?",
+  "slides": [
+    {
+      "title": "Restraint of trade is **void.**",
+      "body": "Any agreement that stops someone from carrying on a lawful profession, trade or business of any kind is **void to that extent.**",
+      "ref": "Indian Contract Act 1872 · Sec 27"
+    },
+    {
+      "title": "Only one **written exception.**",
+      "body": "Someone who **sells the goodwill** of a business may agree with the buyer not to run a similar business within local limits the court finds reasonable, for as long as the buyer runs a like business there.",
+      "note": "This is about selling a business",
+      "ref": "Indian Contract Act 1872 · Sec 27, Exception 1"
+    },
+    {
+      "title": "While employed, **different rules.**",
+      "body": "Promises that apply **during** your job are generally not treated as restraint of trade, unless the contract is unconscionable, excessively harsh, unreasonable or one-sided.",
+      "ref": "Supreme Court · Golikari (1967), cited in 2025 INSC 691"
+    },
+    {
+      "title": "After you leave, **Sec 27 applies.**",
+      "body": "The Supreme Court has said the restraint-of-trade rule never applies while a job continues, and applies **only when the contract comes to an end.**",
+      "ref": "Supreme Court · Krishan Murgai (1980), cited in 2025 INSC 691"
+    },
+    {
+      "title": "Service **bonds** can be valid.",
+      "body": "In 2025, the Supreme Court upheld a public sector bank's 3-year minimum-service clause with ₹2 lakh damages for leaving early. It was **not** a restraint of trade.",
+      "ref": "Supreme Court · Vijaya Bank v. Narnaware, 2025 INSC 691"
+    }
+  ],
+  "sources": [
+    "Indian Contract Act, 1872 – Section 27 (comtax.up.nic.in)",
+    "Vijaya Bank v. Narnaware, 2025 INSC 691 (sci.gov.in)",
+    "Gujarat Bottling v. Coca Cola, 1995 (sci.gov.in)"
+  ],
+  "caption": "Signed a 'no joining competitors' clause? Here's what Indian law says. 👇\n\n1️⃣ Section 27: an agreement stopping anyone from a lawful profession, trade or business is void to that extent\n2️⃣ The only written exception is for someone who sells the goodwill of a business\n3️⃣ Promises that apply while you're still employed are generally not restraint of trade\n4️⃣ The Supreme Court says the restraint-of-trade rule applies only when the job contract ends\n5️⃣ Minimum-service bonds can still be valid: the Supreme Court upheld one in 2025\n\nSource: Indian Contract Act, 1872 (Sec 27); Supreme Court, Vijaya Bank v. Prashant B Narnaware (2025)\n\nThis post is AI-assisted and for general awareness only. It is not legal advice. For your situation, speak to a lawyer.\n\n👉 Like & follow @adalatiq for daily legal facts and know-your-rights tips\n\nStuck with a legal problem? Ask AdalatIQ free → adalatiq.com\n\n#NonCompete #EmploymentLaw #ContractAct #UPSC #Constitution #Exam #Job #AdalatIQ"
+}

@@ -1,0 +1,55 @@
+{
+  "id": "092-bail-surety",
+  "lang": "en",
+  "hook": "A friend asked me to **stand surety.** What am I signing?",
+  "hook_q": "What happens if I stand surety for someone's bail?",
+  "slides": [
+    {
+      "title": "You promise **they'll show up.**",
+      "body": "A surety signs a bond that the accused will attend court at the stated time and place, and **keep attending** until told otherwise by the police officer or court.",
+      "ref": "BNSS 2023 · Sec 485(1)"
+    },
+    {
+      "title": "The court **checks you first.**",
+      "list": [
+        "You must declare how many people you stand surety for, including this accused",
+        "The court may take affidavits or hold an inquiry into your fitness"
+      ],
+      "ref": "BNSS 2023 · Sec 485(4), 486"
+    },
+    {
+      "title": "Want out? **Ask to be discharged.**",
+      "body": "A surety can apply to a Magistrate **at any time** to discharge the bond. The Magistrate issues an arrest warrant to bring the accused before him.",
+      "ref": "BNSS 2023 · Sec 489(1), (2)"
+    },
+    {
+      "title": "Then the accused needs **a new surety.**",
+      "body": "When the accused appears or surrenders, your bond is discharged. The accused must find other sufficient sureties, or the Magistrate may **send him to jail.**",
+      "ref": "BNSS 2023 · Sec 489(3)"
+    },
+    {
+      "title": "If they skip court: **forfeiture.**",
+      "list": [
+        "Court is satisfied the bond is forfeited and records why",
+        "You're asked to pay the bond's penalty or show cause",
+        "Unpaid penalty can be recovered like a fine",
+        "If not recovered: civil jail up to 6 months"
+      ],
+      "ref": "BNSS 2023 · Sec 491(1), (2)"
+    },
+    {
+      "title": "Some **relief** exists.",
+      "list": [
+        "Court may let you pay only part, recording reasons",
+        "Surety dies before forfeiture: estate is free",
+        "Appeal against the order: Magistrate's to Sessions Judge"
+      ],
+      "ref": "BNSS 2023 · Sec 491(3), (4), 495"
+    }
+  ],
+  "sources": [
+    "Bharatiya Nagarik Suraksha Sanhita, 2023 – Sec 485-495",
+    "BNSS official text (NCRB, Ministry of Home Affairs)"
+  ],
+  "caption": "Standing surety for someone's bail is a real legal promise. Know what you're signing. 👇\n\n1️⃣ You guarantee the accused will attend court as directed\n2️⃣ You must declare how many people you stand surety for, including this accused\n3️⃣ You can apply to a Magistrate at any time to be discharged\n4️⃣ Then the accused must find a new surety, or may be sent to jail\n5️⃣ If the bond is forfeited, you can be asked to pay the penalty, recovered like a fine\n6️⃣ If it can't be recovered, civil jail of up to 6 months is possible\n\nSource: Bharatiya Nagarik Suraksha Sanhita, 2023 (Sec 485-495)\n\nThis post is AI-assisted and for general awareness only. It is not legal advice. For your situation, speak to a lawyer.\n\n👉 Like & follow @adalatiq for daily legal facts and know-your-rights tips\n\nStuck with a legal problem? Ask AdalatIQ free → adalatiq.com\n\n#Bail #Surety #CriminalLaw #UPSC #Constitution #Exam #Job #AdalatIQ"
+}

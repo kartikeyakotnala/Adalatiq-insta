@@ -1,0 +1,57 @@
+{
+  "id": "106-fir-vs-complaint",
+  "lang": "en",
+  "hook": "Something criminal happened. Do I go to the **police or the court?**",
+  "hook_q": "What's the difference between an FIR and a complaint?",
+  "slides": [
+    {
+      "title": "An FIR goes to **the police.**",
+      "body": "For a cognizable offence, you give information to the officer in charge of a police station, orally or electronically. Any police station, **whatever the area** where the offence happened.",
+      "note": "You get a free copy",
+      "ref": "BNSS 2023 · Sec 173(1), 173(2)"
+    },
+    {
+      "title": "A complaint goes to **a Magistrate.**",
+      "body": "A complaint is an allegation, oral or written, to a Magistrate that someone, known or unknown, committed an offence, asking the Magistrate to act. A police report usually **isn't** one.",
+      "ref": "BNSS 2023 · Sec 2(1)(h)"
+    },
+    {
+      "title": "Non-cognizable? Police **send you on.**",
+      "body": "For a non-cognizable offence, police enter the information in a book and **refer you to the Magistrate.** They can't investigate it without a Magistrate's order.",
+      "ref": "BNSS 2023 · Sec 174(1), 174(2)"
+    },
+    {
+      "title": "FIR refused? **Go higher.**",
+      "timeline": [
+        {
+          "date": "Step 1",
+          "text": "Send the substance of your information in writing, by post, to the Superintendent of Police."
+        },
+        {
+          "date": "Step 2",
+          "text": "If that fails, apply to a Magistrate, with an affidavit."
+        },
+        {
+          "date": "Step 3",
+          "text": "After any inquiry and hearing the police, the Magistrate may order an investigation."
+        }
+      ],
+      "ref": "BNSS 2023 · Sec 173(4), 175(3)"
+    },
+    {
+      "title": "The Magistrate **examines you** on oath.",
+      "body": "On a complaint, the Magistrate examines you and any witnesses present **on oath**, and records it in writing. The accused must get a chance to be heard before cognizance is taken.",
+      "ref": "BNSS 2023 · Sec 223(1)"
+    },
+    {
+      "title": "The Magistrate may **order a probe.**",
+      "body": "Before issuing process to the accused, the Magistrate may hold an inquiry or direct a police investigation, to decide whether there's **sufficient ground** to proceed.",
+      "ref": "BNSS 2023 · Sec 225(1)"
+    }
+  ],
+  "sources": [
+    "Bharatiya Nagarik Suraksha Sanhita, 2023 – Sections 2(1)(h), 173, 174, 175(3) (indiacode.nic.in)",
+    "Bharatiya Nagarik Suraksha Sanhita, 2023 – Sections 223(1), 225(1) (indiacode.nic.in)"
+  ],
+  "caption": "Police station or Magistrate's court? Know the difference between an FIR and a complaint. 👇\n\n1️⃣ An FIR is information about a cognizable offence given to the police, orally or electronically, at any police station, whatever the area\n2️⃣ You get a free copy of what's recorded\n3️⃣ A complaint is an allegation made to a Magistrate, orally or in writing\n4️⃣ For non-cognizable offences, police refer you to the Magistrate and can't investigate without a Magistrate's order\n5️⃣ FIR refused? Write by post to the SP, then apply to a Magistrate with an affidavit\n6️⃣ On a complaint, the Magistrate examines you on oath and may order an inquiry or police investigation\n\nSource: Bharatiya Nagarik Suraksha Sanhita, 2023 – Sections 2(1)(h), 173, 174, 175(3), 223, 225\n\nThis post is AI-assisted and for general awareness only. It is not legal advice. For your situation, speak to a lawyer.\n\n👉 Like & follow @adalatiq for daily legal facts and know-your-rights tips\n\nStuck with a legal problem? Ask AdalatIQ free → adalatiq.com\n\n#FIR #BNSS #KnowYourRights #UPSC #Constitution #Exam #Job #AdalatIQ"
+}

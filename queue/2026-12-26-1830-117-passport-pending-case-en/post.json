@@ -1,0 +1,50 @@
+{
+  "id": "117-passport-pending-case",
+  "lang": "en",
+  "hook": "There's a **criminal case** against me. Can I still get a passport?",
+  "hook_q": "Can I get a passport if a case is pending?",
+  "slides": [
+    {
+      "title": "The default rule: **refusal.**",
+      "body": "The passport authority shall refuse a passport for foreign travel if proceedings for an offence you allegedly committed are **pending before a criminal court** in India.",
+      "ref": "Passports Act 1967 · Sec 6(2)(f)"
+    },
+    {
+      "title": "An FIR alone **isn't enough.**",
+      "body": "Under MEA's 2019 Office Memorandum, a mere FIR or a case under investigation isn't covered. Proceedings count as pending only once a court has **taken cognizance.**",
+      "ref": "MEA OM 10.10.2019 · Delhi HC, Yogesh Raheja, 20.02.2026"
+    },
+    {
+      "title": "The way out: **court permission.**",
+      "body": "Using its Sec 22 power, the Centre exempts such citizens from Sec 6(2)(f) if they produce an order of the court concerned **permitting them to leave India.**",
+      "ref": "Passports Act 1967 · Sec 22; MEA Notification GSR 570(E), 25.08.1993"
+    },
+    {
+      "title": "How long it's **valid.**",
+      "list": [
+        "Court names a passport period: that period",
+        "Order names no period at all: one year",
+        "Travel allowed for under a year: one year",
+        "Travel allowed for over a year: that travel period"
+      ],
+      "ref": "MEA Notification GSR 570(E), 25.08.1993 · Para (a)"
+    },
+    {
+      "title": "Give a written **undertaking.**",
+      "body": "You undertake in writing to appear before the court whenever required while the passport is valid. MEA's form asks for the case number, court, police station and hearing dates.",
+      "ref": "GSR 570(E) · Para (d); MEA CPV Division circular, 2014"
+    },
+    {
+      "title": "Renewal **can't be refused** outright.",
+      "body": "If the trial court permits it, the passport authority can't refuse renewal altogether. Whether you may actually travel abroad is for the **criminal court** to decide.",
+      "ref": "SC, Mahesh Kumar Agarwal (2025 INSC 1476) · Delhi HC, Mukul Mittal, 02.02.2026"
+    }
+  ],
+  "sources": [
+    "Passports Act, 1967 – Section 6(2)(f) and Section 22",
+    "MEA Notification GSR 570(E), 25 Aug 1993, and MEA circular on pending criminal cases (passportindia.gov.in)",
+    "Delhi High Court, Mukul Mittal v. Regional Passport Office, W.P.(C) 6612/2025, 2 Feb 2026 (delhihighcourt.nic.in)",
+    "Delhi High Court, Yogesh Raheja v. Union of India, W.P.(C) 4795/2025, 20 Feb 2026 (delhihighcourt.nic.in)"
+  ],
+  "caption": "A criminal case is pending against you. Can you still get a passport? 👇\n\n1️⃣ The law says a passport shall be refused if a case against you is pending before a criminal court in India\n2️⃣ A mere FIR or investigation doesn't count; the court must have taken cognizance\n3️⃣ The way out: an order from the court concerned permitting you to leave India\n4️⃣ The passport lasts for the period the court names; if none is named, usually one year\n5️⃣ You must undertake in writing to appear before the court whenever required\n6️⃣ If the trial court permits it, renewal can't be refused altogether\n\nSource: Passports Act, 1967 (Sec 6(2)(f), 22); MEA Notification GSR 570(E), 1993\n\nThis post is AI-assisted and for general awareness only. It is not legal advice. For your situation, speak to a lawyer.\n\n👉 Like & follow @adalatiq for daily legal facts and know-your-rights tips\n\nStuck with a legal problem? Ask AdalatIQ free → adalatiq.com\n\n#Passport #KnowYourRights #CriminalLaw #UPSC #Constitution #Exam #Job #AdalatIQ"
+}

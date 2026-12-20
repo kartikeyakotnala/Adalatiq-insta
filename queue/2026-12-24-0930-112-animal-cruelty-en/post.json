@@ -1,0 +1,54 @@
+{
+  "id": "112-animal-cruelty",
+  "lang": "en",
+  "hook": "Someone is **beating a stray dog.** Can I do anything?",
+  "hook_q": "Is animal cruelty a crime, and how do I report it?",
+  "slides": [
+    {
+      "title": "Cruelty is an **offence.**",
+      "list": [
+        "Beating, kicking, overloading or torturing an animal",
+        "An owner not giving food, water or shelter",
+        "Abandoning an animal to starve or go thirsty",
+        "Running a place for animal fights"
+      ],
+      "ref": "Prevention of Cruelty to Animals Act 1960 · Sec 11(1)(a), (h), (i), (n)"
+    },
+    {
+      "title": "The 1960 Act's **penalties.**",
+      "timeline": [
+        {
+          "date": "First offence",
+          "text": "Fine of ₹10 to ₹50."
+        },
+        {
+          "date": "Repeat in 3 years",
+          "text": "Fine of ₹25 to ₹100, or jail up to three months, or both."
+        }
+      ],
+      "ref": "Prevention of Cruelty to Animals Act 1960 · Sec 11(1)"
+    },
+    {
+      "title": "Killing or maiming? **Up to 5 years.**",
+      "body": "Committing mischief by killing, poisoning, maiming or rendering useless any animal is punishable under the BNS with jail up to **five years**, or fine, or both.",
+      "ref": "Bharatiya Nyaya Sanhita 2023 · Sec 325"
+    },
+    {
+      "title": "Tell the **police.**",
+      "body": "Cruel killing, animal fights and shooting matches are cognizable under the Act. An officer above constable rank can **seize the animal** and produce it before a magistrate or a vet.",
+      "ref": "PCA Act 1960 · Sec 31, Sec 34"
+    },
+    {
+      "title": "Or complain to **AWBI.**",
+      "body": "You can report cruelty directly to the Animal Welfare Board of India. AWBI takes up complaints with State Governments and District Collectors; **State authorities** act against offenders.",
+      "ref": "AWBI (awbi.gov.in) · India.gov.in services · PIB, 25.03.2025"
+    }
+  ],
+  "sources": [
+    "Prevention of Cruelty to Animals Act, 1960 – Sections 11, 31, 34 (awbi.gov.in; Maharashtra Police copy)",
+    "Bharatiya Nyaya Sanhita, 2023 – Section 325 (WB Home Dept copy)",
+    "Animal Welfare Board of India – Cruelty complaints (awbi.gov.in)",
+    "PIB, Ministry of Fisheries, Animal Husbandry & Dairying – Lok Sabha reply, 25 Mar 2025"
+  ],
+  "caption": "Saw someone hurting an animal? The law is on the animal's side. 👇\n\n1️⃣ Beating, torturing, abandoning or not feeding your animal is cruelty under the 1960 Act\n2️⃣ First offence: fine of ₹10 to ₹50. Repeat within 3 years: fine up to ₹100, or up to 3 months' jail, or both\n3️⃣ Mischief by killing, poisoning or maiming an animal: up to 5 years' jail under the BNS\n4️⃣ Cruel killing and animal fights are cognizable; police can seize the animal\n5️⃣ You can also report cruelty to the Animal Welfare Board of India\n\nSource: Prevention of Cruelty to Animals Act, 1960 (Sec 11, 31, 34); Bharatiya Nyaya Sanhita, 2023 (Sec 325)\n\nThis post is AI-assisted and for general awareness only. It is not legal advice. For your situation, speak to a lawyer.\n\n👉 Like & follow @adalatiq for daily legal facts and know-your-rights tips\n\nStuck with a legal problem? Ask AdalatIQ free → adalatiq.com\n\n#AnimalCruelty #AnimalWelfare #KnowYourRights #UPSC #Constitution #Exam #Job #AdalatIQ"
+}

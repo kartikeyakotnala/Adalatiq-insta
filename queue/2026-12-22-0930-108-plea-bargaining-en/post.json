@@ -1,0 +1,66 @@
+{
+  "id": "108-plea-bargaining",
+  "lang": "en",
+  "hook": "Facing a criminal case and want to **end it early?**",
+  "hook_q": "What is plea bargaining, and who can use it?",
+  "slides": [
+    {
+      "title": "Settle the case, **lighter sentence.**",
+      "body": "The accused can apply to work out a settlement with the prosecution or complainant and the victim, which may include **compensation.** The court can then give a reduced sentence or probation.",
+      "ref": "BNSS 2023 · Sec 290, 291, 293"
+    },
+    {
+      "title": "Which cases **qualify.**",
+      "list": [
+        "Offences punishable with up to 7 years",
+        "Cases on a police report or a complaint",
+        "Not offences against a woman or a child",
+        "Not socio-economic offences notified by the Centre"
+      ],
+      "ref": "BNSS 2023 · Sec 289(1), 289(2)"
+    },
+    {
+      "title": "Who **can't** use it.",
+      "list": [
+        "A juvenile or child under the JJ Act, 2015",
+        "Someone earlier convicted of the same offence",
+        "Anyone whose application isn't voluntary"
+      ],
+      "ref": "BNSS 2023 · Sec 290(4)(b), 300"
+    },
+    {
+      "title": "Apply within **30 days.**",
+      "timeline": [
+        {"date": "30 days", "text": "From the framing of charge, file the application with an affidavit."},
+        {"date": "In camera", "text": "The court examines you privately, without the other side, to check it's voluntary."},
+        {"date": "60 days", "text": "Maximum time given to work out a settlement."}
+      ],
+      "ref": "BNSS 2023 · Sec 290(1), (2), (4)"
+    },
+    {
+      "title": "How much **less** punishment?",
+      "list": [
+        "Minimum sentence set: half of it",
+        "First-time offender: one-fourth of the minimum",
+        "No minimum: one-fourth of the maximum",
+        "First-time offender: one-sixth of the maximum"
+      ],
+      "note": "Probation is also possible",
+      "ref": "BNSS 2023 · Sec 293(b), (c), (d)"
+    },
+    {
+      "title": "The victim gets **compensation.**",
+      "body": "The court awards the victim compensation as agreed. What you state in the application **can't be used** for any purpose other than plea bargaining.",
+      "ref": "BNSS 2023 · Sec 293(a), 299"
+    },
+    {
+      "title": "The judgment is **final.**",
+      "body": "No appeal lies against it, except a special leave petition to the Supreme Court (Art 136) or a writ petition to the High Court (Art 226, 227).",
+      "ref": "BNSS 2023 · Sec 295"
+    }
+  ],
+  "sources": [
+    "Bharatiya Nagarik Suraksha Sanhita, 2023 – Chapter XXIII, Sections 289–300 (indiacode.nic.in)"
+  ],
+  "caption": "Want to end a criminal case early? Know how plea bargaining works. 👇\n\n1️⃣ Only for offences punishable with up to 7 years\n2️⃣ Not for offences against a woman or a child, notified socio-economic offences, or juveniles\n3️⃣ Apply within 30 days of the framing of charge, with an affidavit\n4️⃣ Up to 60 days to work out a settlement, which may include compensation to the victim\n5️⃣ Sentence can be cut to half or one-fourth of the minimum, or one-fourth or one-sixth of the maximum\n6️⃣ The judgment is final; only an SLP or writ petition lies\n\nSource: Bharatiya Nagarik Suraksha Sanhita, 2023 – Sections 289–300\n\nThis post is AI-assisted and for general awareness only. It is not legal advice. For your situation, speak to a lawyer.\n\n👉 Like & follow @adalatiq for daily legal facts and know-your-rights tips\n\nStuck with a legal problem? Ask AdalatIQ free → adalatiq.com\n\n#PleaBargaining #BNSS #CriminalLaw #UPSC #Constitution #Exam #Job #AdalatIQ"
+}

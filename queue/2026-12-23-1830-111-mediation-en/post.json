@@ -1,0 +1,62 @@
+{
+  "id": "111-mediation",
+  "lang": "en",
+  "hook": "Before years in court, try **talking it out.**",
+  "hook_q": "What is mediation and can it settle my dispute without a trial?",
+  "slides": [
+    {
+      "title": "A neutral person helps you **agree.**",
+      "body": "Both sides try to reach an amicable settlement with the help of a third person, the mediator, who has **no power** to impose a settlement on them.",
+      "note": "The process is confidential",
+      "ref": "Mediation Act 2023 · Sec 3(h) · NALSA FAQs"
+    },
+    {
+      "title": "The court can **refer** your case.",
+      "body": "If a court sees elements of a settlement, it can refer the case to arbitration, conciliation, judicial settlement (including Lok Adalat) or mediation. Mediation **doesn't need** both sides' consent.",
+      "ref": "CPC 1908 · Sec 89 · Supreme Court, Afcons, 26.07.2010"
+    },
+    {
+      "title": "Settled? It becomes a **decree.**",
+      "body": "A settlement reached on a court's reference goes back to the court, which passes a **decree** in its terms. If mediation fails, the case continues.",
+      "ref": "Supreme Court, Afcons Infrastructure v. Cherian Varkey, 26.07.2010"
+    },
+    {
+      "title": "Cases that usually **suit it.**",
+      "list": [
+        "Contract and money claims",
+        "Trade and commerce disputes",
+        "Matrimonial, maintenance and child custody",
+        "Consumer disputes"
+      ],
+      "ref": "Supreme Court, Afcons, 26.07.2010 (para 19)"
+    },
+    {
+      "title": "Usually **not** for these.",
+      "list": [
+        "Prosecution for criminal offences",
+        "Serious allegations of fraud or forgery",
+        "Disputes over election to public office",
+        "Claims against minors or deities"
+      ],
+      "ref": "Supreme Court, Afcons, 26.07.2010 (para 18)"
+    },
+    {
+      "title": "Business dispute? **Mediate first.**",
+      "body": "A commercial suit not seeking urgent interim relief can't be filed until pre-institution mediation through Legal Services Authorities is tried. It must end in **three months**, plus two if both agree.",
+      "note": "For disputes of ₹3 lakh or more",
+      "ref": "Commercial Courts Act 2015 · Sec 12A · NALSA"
+    },
+    {
+      "title": "New Mediation Act: **partly** in force.",
+      "body": "Only some sections of the Mediation Act 2023, such as definitions and the Mediation Council of India, came into force on **9 Oct 2023**. Other parts start only when the Centre notifies them.",
+      "ref": "S.O. 4384(E), 9 Oct 2023 · Mediation Act 2023 · Sec 1(3)"
+    }
+  ],
+  "sources": [
+    "Code of Civil Procedure, 1908 – Section 89; Supreme Court, Afcons Infrastructure Ltd. v. Cherian Varkey Construction Co., 26 July 2010 (api.sci.gov.in)",
+    "Commercial Courts Act, 2015 – Section 12A; NALSA – Pre-Institution Mediation (nalsa.gov.in)",
+    "Mediation Act, 2023 – Sections 1(3), 3(h); Notification S.O. 4384(E), 9 Oct 2023 (egazette.gov.in)",
+    "NALSA – FAQs (nalsa.gov.in)"
+  ],
+  "caption": "Not every dispute has to end in a full trial. Here's how mediation works. 👇\n\n1️⃣ A neutral mediator helps both sides reach their own settlement; the mediator can't impose one\n2️⃣ A court can refer a pending case to mediation, Lok Adalat, conciliation or arbitration\n3️⃣ A settlement reached on a court's reference becomes a decree; if it fails, the case continues\n4️⃣ Usually suited to contract, money, family and consumer disputes, not criminal prosecutions or serious fraud\n5️⃣ Commercial suits without urgent relief need pre-institution mediation first, within three months (plus two)\n6️⃣ The Mediation Act 2023 is only partly in force so far\n\nSource: Code of Civil Procedure, 1908 – Section 89; Commercial Courts Act, 2015 – Section 12A; Mediation Act, 2023 (S.O. 4384(E))\n\nThis post is AI-assisted and for general awareness only. It is not legal advice. For your situation, speak to a lawyer.\n\n👉 Like & follow @adalatiq for daily legal facts and know-your-rights tips\n\nStuck with a legal problem? Ask AdalatIQ free → adalatiq.com\n\n#Mediation #DisputeResolution #KnowYourRights #UPSC #Constitution #Exam #Job #AdalatIQ"
+}

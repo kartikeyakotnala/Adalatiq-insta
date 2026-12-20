@@ -1,0 +1,47 @@
+{
+  "id": "110-summons",
+  "lang": "en",
+  "hook": "A criminal court sent me a summons. **Can I just ignore it?**",
+  "hook_q": "What is a summons, and what if I ignore it?",
+  "slides": [
+    {
+      "title": "A court's **written order** to appear.",
+      "body": "A summons is a process to compel your appearance. It's in writing, in duplicate, signed and sealed, or issued **electronically** with a seal image or digital signature.",
+      "ref": "BNSS 2023 · Chapter VI · Sec 63"
+    },
+    {
+      "title": "How it **reaches you.**",
+      "list": [
+        "By police or an officer, personally if possible",
+        "By electronic communication, as State rules provide",
+        "With an adult family member living with you",
+        "If all else fails, fixed on your house"
+      ],
+      "ref": "BNSS 2023 · Sec 64, 66, 67"
+    },
+    {
+      "title": "Ignore it? **Arrest warrant.**",
+      "body": "If the summons was duly served and you don't appear without a **reasonable excuse**, the court may, after recording reasons, issue a warrant for your arrest.",
+      "ref": "BNSS 2023 · Sec 90(b)"
+    },
+    {
+      "title": "Absconding? **Proclamation** and attachment.",
+      "body": "If a warrant can't be executed because you're absconding or hiding, the court can publish a proclamation to appear within **at least 30 days**, and attach your property.",
+      "ref": "BNSS 2023 · Sec 84(1), 85(1)"
+    },
+    {
+      "title": "Skipping it **intentionally** is a crime.",
+      "list": [
+        "Skip a court summons: up to 6 months' simple jail, ₹10,000 fine, or both",
+        "Ignore a proclamation: up to 3 years, fine, or community service",
+        "Declared proclaimed offender: up to 7 years and fine"
+      ],
+      "ref": "BNS 2023 · Sec 208(b), 209"
+    }
+  ],
+  "sources": [
+    "Bharatiya Nagarik Suraksha Sanhita, 2023 – Sections 63, 64, 66, 67, 84, 85, 90 (indiacode.nic.in)",
+    "Bharatiya Nyaya Sanhita, 2023 – Sections 208, 209 (indiacode.nic.in)"
+  ],
+  "caption": "Got a court summons? Don't ignore it. 👇\n\n1️⃣ A summons is a written court order to appear; it can also be electronic\n2️⃣ It can be served personally, electronically, through an adult family member, or by fixing it on your house\n3️⃣ Ignore a duly served summons without reasonable excuse, and the court may issue an arrest warrant\n4️⃣ Absconding can lead to a proclamation and attachment of your property\n5️⃣ Intentionally skipping a court summons can mean up to 6 months' simple jail, a ₹10,000 fine, or both\n\nSource: Bharatiya Nagarik Suraksha Sanhita, 2023 – Sections 63–67, 84, 85, 90; Bharatiya Nyaya Sanhita, 2023 – Sections 208, 209\n\nThis post is AI-assisted and for general awareness only. It is not legal advice. For your situation, speak to a lawyer.\n\n👉 Like & follow @adalatiq for daily legal facts and know-your-rights tips\n\nStuck with a legal problem? Ask AdalatIQ free → adalatiq.com\n\n#Summons #BNSS #KnowYourRights #UPSC #Constitution #Exam #Job #AdalatIQ"
+}

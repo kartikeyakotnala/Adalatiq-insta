@@ -1,0 +1,61 @@
+{
+  "id": "116-salary-deductions",
+  "lang": "en",
+  "hook": "My boss **cut my salary** for a broken machine. Is that allowed?",
+  "hook_q": "Can my employer deduct money from my salary?",
+  "slides": [
+    {
+      "title": "Only deductions **the law allows.**",
+      "body": "Since 21 Nov 2025, the Code on Wages, 2019 governs wages. It replaced the Payment of Wages Act, 1936. No deduction is allowed except those the Code **authorises.**",
+      "ref": "Code on Wages 2019 · Sec 18(1), 69(1); S.O. 5322(E)"
+    },
+    {
+      "title": "What **can** be deducted.",
+      "list": [
+        "Fines, and absence from duty",
+        "Loss directly due to your neglect or default",
+        "Housing supplied by the employer",
+        "Recovery of advances and approved loans",
+        "Income-tax, court orders, PF and social security"
+      ],
+      "ref": "Code on Wages 2019 · Sec 18(2)"
+    },
+    {
+      "title": "Total cap: **50%** of wages.",
+      "body": "All deductions together in a wage period can't exceed **50% of your wages.** Any excess can only be recovered in the manner the rules prescribe.",
+      "ref": "Code on Wages 2019 · Sec 18(3), (4)"
+    },
+    {
+      "title": "Fines have **strict rules.**",
+      "list": [
+        "Only for acts in a Government-approved notice",
+        "You get a chance to explain first",
+        "Max 3% of wages in a wage period",
+        "No fines on anyone under 15",
+        "No instalments, nothing after 90 days"
+      ],
+      "ref": "Code on Wages 2019 · Sec 19(1), (3)–(6)"
+    },
+    {
+      "title": "Damage or loss? **Hear you first.**",
+      "body": "Before deducting for damage or loss, the employer must give you a chance to show cause. The deduction can't exceed the loss caused by **your negligence or default.**",
+      "ref": "Code on Wages 2019 · Sec 21(1), (2)"
+    },
+    {
+      "title": "Absence cuts must be **proportionate.**",
+      "body": "A cut for absence can't exceed the share of the wage period you missed. If 10 or more workers stay away together without notice or reasonable cause, it can include up to **8 days' wages.**",
+      "ref": "Code on Wages 2019 · Sec 20(2) and proviso"
+    },
+    {
+      "title": "Wrong deduction? **File a claim.**",
+      "body": "You, your registered trade union or the Inspector-cum-Facilitator can apply to the authority under the Code within **three years.** It can order compensation up to 10 times the claim.",
+      "ref": "Code on Wages 2019 · Sec 45(1), (2), (4), (6)"
+    }
+  ],
+  "sources": [
+    "Code on Wages, 2019 – Sections 18, 19, 20, 21, 45, 69 (indiacode.nic.in)",
+    "S.O. 5322(E), 21 Nov 2025 – Code on Wages commencement (egazette.gov.in)",
+    "Ministry of Labour & Employment – FAQs on Labour Codes & Central Rules, as on 25.10.2026 (labour.gov.in)"
+  ],
+  "caption": "Salary cut without reason? Your employer can only deduct what the law allows. 👇\n\n1️⃣ Since 21 Nov 2025, the Code on Wages, 2019 governs deductions; it replaced the Payment of Wages Act, 1936\n2️⃣ Allowed: fines, absence, loss due to your neglect, housing, advances, tax, PF and a few others\n3️⃣ All deductions together can't cross 50% of your wages\n4️⃣ Fines need a Government-approved notice and a chance to explain, and can't exceed 3% of wages\n5️⃣ Before a cut for damage or loss, you must get a chance to show cause\n6️⃣ Wrongly deducted? File a claim before the authority within three years\n\nSource: Code on Wages, 2019 (Sec 18, 19, 20, 21, 45)\n\nThis post is AI-assisted and for general awareness only. It is not legal advice. For your situation, speak to a lawyer.\n\n👉 Like & follow @adalatiq for daily legal facts and know-your-rights tips\n\nStuck with a legal problem? Ask AdalatIQ free → adalatiq.com\n\n#SalaryDeduction #CodeOnWages #LabourRights #UPSC #Constitution #Exam #Job #AdalatIQ"
+}

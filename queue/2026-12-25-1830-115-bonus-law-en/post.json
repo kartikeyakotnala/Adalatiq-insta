@@ -1,0 +1,80 @@
+{
+  "id": "115-bonus-law",
+  "lang": "en",
+  "hook": "Festival season came and went with **no bonus.** Am I owed one?",
+  "hook_q": "Who gets a bonus under the law?",
+  "slides": [
+    {
+      "title": "Bonus now comes under a **new law.**",
+      "body": "The Payment of Bonus Act, 1965 has been repealed. From **21 Nov 2025**, statutory bonus is governed by the Code on Wages, 2019.",
+      "ref": "Code on Wages 2019 · Sec 69(1); S.O. 5322(E), 21.11.2025"
+    },
+    {
+      "title": "Who is **eligible.**",
+      "list": [
+        "You work where 20 or more persons are employed",
+        "You worked at least 30 days in the accounting year",
+        "Your wage is within the ceiling the Government notifies",
+        "Apprentices are not covered"
+      ],
+      "note": "Central sphere ceiling: ₹21,000 a month",
+      "ref": "Code on Wages 2019 · Sec 26(1), 41(2), 2(k); S.O. 4711(E)"
+    },
+    {
+      "title": "At least **8.33%.**",
+      "body": "The minimum bonus is 8.33% of your wages or ₹100, whichever is higher, even if the employer has no allocable surplus. A bigger surplus can raise it to a maximum of **20%.**",
+      "ref": "Code on Wages 2019 · Sec 26(1), (3), (5)"
+    },
+    {
+      "title": "Worked out on a **capped wage.**",
+      "body": "In the Central sphere, if you earn over ₹7,000 a month, bonus is calculated as if your wage were ₹7,000 or the Centre's **minimum wage**, whichever is higher.",
+      "note": "State sphere? Depends on your State.",
+      "ref": "Code on Wages 2019 · Sec 26(2); S.O. 4710(E), 25.08.2026"
+    },
+    {
+      "title": "When you **lose** your bonus.",
+      "list": [
+        "Dismissed for fraud",
+        "Dismissed for riotous or violent behaviour at work",
+        "Dismissed for theft, misappropriation or sabotage",
+        "Dismissed after conviction for sexual harassment"
+      ],
+      "note": "Proven misconduct losses can be deducted",
+      "ref": "Code on Wages 2019 · Sec 29, Sec 38"
+    },
+    {
+      "title": "Paid within **8 months.**",
+      "timeline": [
+        {
+          "date": "8 months",
+          "text": "From the close of the accounting year, credited to your bank account."
+        },
+        {
+          "date": "Extension",
+          "text": "The Government can extend the time, but extensions can't total more than two years."
+        },
+        {
+          "date": "1 month",
+          "text": "After the award or settlement, if a bonus dispute was pending."
+        }
+      ],
+      "ref": "Code on Wages 2019 · Sec 39(1), (2)"
+    },
+    {
+      "title": "Some workplaces are **left out.**",
+      "list": [
+        "LIC and the Reserve Bank of India",
+        "Units under Government departments or local authorities",
+        "Universities and educational institutions",
+        "Non-profit hospitals and welfare institutions"
+      ],
+      "ref": "Code on Wages 2019 · Sec 41(1)"
+    }
+  ],
+  "sources": [
+    "Code on Wages, 2019 – Sections 2(k), 26, 29, 38, 39, 41, 69 (indiacode.nic.in)",
+    "S.O. 5322(E), 21 Nov 2025 – Code on Wages commencement (egazette.gov.in)",
+    "S.O. 4711(E) and S.O. 4710(E), 25 Aug 2026 – bonus wage ceilings, Ministry of Labour & Employment (labour.gov.in)"
+  ],
+  "caption": "No bonus this year? Here's who is entitled under the law. 👇\n\n1️⃣ Since 21 Nov 2025, bonus comes under the Code on Wages, 2019; the Payment of Bonus Act, 1965 is repealed\n2️⃣ You need at least 30 days' work in the year, at a workplace with 20 or more persons\n3️⃣ Wage ceiling for eligibility in the Central sphere: ₹21,000 a month; State sphere depends on your State\n4️⃣ Minimum bonus: 8.33% of wages or ₹100, whichever is higher; maximum 20%\n5️⃣ Dismissal for fraud, violence, theft or sabotage, or after a sexual harassment conviction, means no bonus\n6️⃣ Bonus must be paid within 8 months of the close of the accounting year\n\nSource: Code on Wages, 2019 (Sec 26, 29, 39, 41, 69); S.O. 4710(E) and 4711(E), 2026\n\nThis post is AI-assisted and for general awareness only. It is not legal advice. For your situation, speak to a lawyer.\n\n👉 Like & follow @adalatiq for daily legal facts and know-your-rights tips\n\nStuck with a legal problem? Ask AdalatIQ free → adalatiq.com\n\n#Bonus #CodeOnWages #LabourRights #UPSC #Constitution #Exam #Job #AdalatIQ"
+}

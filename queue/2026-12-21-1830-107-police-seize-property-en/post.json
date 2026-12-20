@@ -1,0 +1,49 @@
+{
+  "id": "107-police-seize-property",
+  "lang": "en",
+  "hook": "Police took my things, and now my **bank account** is frozen.",
+  "hook_q": "Can police seize my property during an investigation?",
+  "slides": [
+    {
+      "title": "Yes, police **can seize** property.",
+      "body": "Any police officer may seize property alleged or suspected to be stolen, or found in circumstances that create **suspicion of an offence.**",
+      "ref": "BNSS 2023 · Sec 106(1)"
+    },
+    {
+      "title": "Seizure must be **reported.**",
+      "body": "The officer must report the seizure to the **Magistrate** at once. A junior officer must also report it to the officer in charge of the police station.",
+      "ref": "BNSS 2023 · Sec 106(2), 106(3)"
+    },
+    {
+      "title": "Custody **on a bond.**",
+      "body": "If the property can't easily be moved, or police custody isn't needed for the investigation, police may hand it to a person who signs a bond to **produce it in court** when required.",
+      "ref": "BNSS 2023 · Sec 106(3)"
+    },
+    {
+      "title": "Proceeds of crime? **Court order** needed.",
+      "list": [
+        "Police apply to the court, with senior police approval",
+        "Court can ask you to explain within 14 days",
+        "After hearing you, it may attach the property",
+        "If notice would defeat the purpose, an interim order"
+      ],
+      "ref": "BNSS 2023 · Sec 107(1), (2), (4), (5)"
+    },
+    {
+      "title": "Where attached money **goes.**",
+      "body": "If the court finds it is proceeds of crime, the District Magistrate shares it among people **affected by the crime**, within 60 days. Anything unclaimed or left over goes to the Government.",
+      "ref": "BNSS 2023 · Sec 107(6), (7), (8)"
+    },
+    {
+      "title": "Bank accounts: **one court's view.**",
+      "body": "The Delhi High Court held in January 2026 that Sec 106 gives police **no power to freeze** bank accounts. That needs a Magistrate's order under Sec 107. It followed Bombay and Kerala HC rulings.",
+      "note": "High Courts differ. Ask a lawyer.",
+      "ref": "Delhi HC, Malabar Gold v. Union of India, W.P.(C) 4198/2025, 16.01.2026"
+    }
+  ],
+  "sources": [
+    "Bharatiya Nagarik Suraksha Sanhita, 2023 – Sections 106, 107 (indiacode.nic.in)",
+    "Delhi High Court, Malabar Gold and Diamond Ltd. v. Union of India, W.P.(C) 4198/2025, 16 Jan 2026 (delhihighcourt.nic.in)"
+  ],
+  "caption": "Police seized your things or froze your account? Know the rules. 👇\n\n1️⃣ Police may seize property suspected to be stolen or linked to an offence\n2️⃣ Every seizure must be reported to the Magistrate at once\n3️⃣ Police may hand property to someone who signs a bond to produce it in court\n4️⃣ Attaching proceeds of crime needs a court order, after a 14-day notice (or an interim order in urgent cases)\n5️⃣ Attached proceeds go to people affected by the crime; unclaimed amounts go to the Government\n6️⃣ The Delhi High Court has held that freezing a bank account needs a Magistrate's order under Sec 107, not Sec 106 (High Courts differ on this)\n\nSource: Bharatiya Nagarik Suraksha Sanhita, 2023 – Sections 106, 107; Delhi High Court, Malabar Gold v. Union of India (2026)\n\nThis post is AI-assisted and for general awareness only. It is not legal advice. For your situation, speak to a lawyer.\n\n👉 Like & follow @adalatiq for daily legal facts and know-your-rights tips\n\nStuck with a legal problem? Ask AdalatIQ free → adalatiq.com\n\n#BNSS #PoliceSeizure #KnowYourRights #UPSC #Constitution #Exam #Job #AdalatIQ"
+}

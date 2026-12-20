@@ -1,0 +1,64 @@
+{
+  "id": "118-aadhaar-correction",
+  "lang": "en",
+  "hook": "My Aadhaar has the **wrong name** or date of birth.",
+  "hook_q": "How do I correct my Aadhaar details?",
+  "slides": [
+    {
+      "title": "Two ways to **update.**",
+      "list": [
+        "At an Aadhaar enrolment centre, showing original documents",
+        "Online on UIDAI's website or app (address only), uploading copies",
+        "Or let your documents be fetched electronically"
+      ],
+      "ref": "Aadhaar (Enrolment and Update) Regulations 2016 · Reg 19(1), 19(2)"
+    },
+    {
+      "title": "What you can do **online.**",
+      "body": "On the myAadhaar portal you can update your **address** and upload fresh identity and address documents, after an OTP sent to your registered mobile.",
+      "ref": "UIDAI · Updating data on Aadhaar; OM 13.05.2026 (uidai.gov.in)"
+    },
+    {
+      "title": "At a centre, **much more.**",
+      "body": "At an enrolment centre, demographic details, photo and local language can be updated; full biometric centres update fingerprints and iris too. You get a number to **track** your request.",
+      "ref": "UIDAI · Updating data on Aadhaar; Regulations 2016 · Reg 19(7)"
+    },
+    {
+      "title": "Limits on **big changes.**",
+      "list": [
+        "Name: twice",
+        "Date of birth: once",
+        "Gender: once",
+        "Address and mobile number: no limit"
+      ],
+      "ref": "Regulations 2016 · Reg 19(3); UIDAI FAQs"
+    },
+    {
+      "title": "Crossed the limit? **Exception** route.",
+      "body": "For a third name change, you need a **Gazette notification** of the change. If the request is rejected for crossing the limit, call 1947 or email the UIDAI regional office.",
+      "ref": "UIDAI FAQs (uidai.gov.in); Regulations 2016 · Reg 19(3)"
+    },
+    {
+      "title": "What it **costs.**",
+      "list": [
+        "Demographic update, online or at a centre: ₹75",
+        "Biometric update: ₹125",
+        "Document update on myAadhaar: free till 14 June 2027",
+        "Children's mandatory biometric update at 5–7 and 15–17: free"
+      ],
+      "note": "Rates valid till 30 Sept 2028",
+      "ref": "UIDAI OM 19.09.2025 · Table 1; UIDAI OM 13.05.2026"
+    },
+    {
+      "title": "Carry the **right proof.**",
+      "body": "You need proof of identity and address, plus proof of date of birth or relationship where it applies, from UIDAI's list of **acceptable documents.**",
+      "ref": "Regulations 2016 · Reg 19(1), Schedule II (replaced May 2026)"
+    }
+  ],
+  "sources": [
+    "Aadhaar (Enrolment and Update) Regulations, 2016 (as amended) – Regulation 19, Schedule II (uidai.gov.in)",
+    "UIDAI Office Memorandum on revised fees, 19 Sept 2025, and OM on free myAadhaar document update, 13 May 2026",
+    "UIDAI – Updating data on Aadhaar, and FAQs (uidai.gov.in)"
+  ],
+  "caption": "Wrong name, date of birth or address on your Aadhaar? Here's how to fix it. 👇\n\n1️⃣ Name, date of birth and gender: at an Aadhaar enrolment centre; address can also be updated online\n2️⃣ On myAadhaar you can update your address and documents with an OTP on your registered mobile\n3️⃣ Name can be changed twice; date of birth and gender once\n4️⃣ For a third name change you need a Gazette notification; call 1947 if rejected\n5️⃣ Demographic update ₹75, biometric update ₹125; document update on myAadhaar free till 14 June 2027\n6️⃣ Carry proof from UIDAI's list of acceptable documents\n\nSource: Aadhaar (Enrolment and Update) Regulations, 2016 (Reg 19); UIDAI fee OM, 19 Sept 2025\n\nThis post is AI-assisted and for general awareness only. It is not legal advice. For your situation, speak to a lawyer.\n\n👉 Like & follow @adalatiq for daily legal facts and know-your-rights tips\n\nStuck with a legal problem? Ask AdalatIQ free → adalatiq.com\n\n#Aadhaar #UIDAI #KnowYourRights #UPSC #Constitution #Exam #Job #AdalatIQ"
+}

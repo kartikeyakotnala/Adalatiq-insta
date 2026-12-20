@@ -1,0 +1,61 @@
+{
+  "id": "119-voter-list",
+  "lang": "en",
+  "hook": "My name is **missing** from the voter list.",
+  "hook_q": "How do I get added to, or fix, the voter list?",
+  "slides": [
+    {
+      "title": "Who can **register.**",
+      "list": [
+        "Citizen of India",
+        "18 or older on the qualifying date",
+        "Ordinarily resident in the constituency",
+        "Not disqualified under the law"
+      ],
+      "ref": "Representation of the People Act 1950 · Sec 16, 19"
+    },
+    {
+      "title": "Four chances **a year.**",
+      "body": "The qualifying dates are **1 January, 1 April, 1 July and 1 October.** The roll is updated every quarter, so you can be enrolled in the quarter after you turn 18.",
+      "note": "At 17, you can apply in advance",
+      "ref": "RP Act 1950 · Sec 14(b), as amended 2021; ECI via PIB, 28.07.2022"
+    },
+    {
+      "title": "Pick the **right form.**",
+      "list": [
+        "Form 6: new voter",
+        "Form 8: correction, shifting, replacement EPIC, PwD marking",
+        "Form 7: objection to a name, or deletion",
+        "Form 6A: overseas Indian voter"
+      ],
+      "ref": "Registration of Electors Rules 1960 · Rules 8A, 13 (amended 2022)"
+    },
+    {
+      "title": "Apply **online or offline.**",
+      "body": "Apply on ECI's voter portal or the **Voter Helpline App.** Or get the free form at the ERO office and submit it in person, by post or via your Booth Level Officer.",
+      "note": "Voter helpline: 1950",
+      "ref": "Election Commission of India (ecisveep.nic.in)"
+    },
+    {
+      "title": "Aadhaar is **voluntary.**",
+      "body": "You may give your Aadhaar number, but no one can be **denied enrolment** or have their name deleted for not giving it.",
+      "ref": "ECI Press Note, 28.07.2022 (pib.gov.in)"
+    },
+    {
+      "title": "Only **one** constituency.",
+      "body": "You can be registered in only one constituency. Owning a house somewhere doesn't by itself make you ordinarily resident there. Moved? Use **Form 8** to shift.",
+      "ref": "RP Act 1950 · Sec 17, 20(1); Registration of Electors Rules · Rule 13"
+    },
+    {
+      "title": "Don't wait for **elections.**",
+      "body": "After the last date for nominations, no corrections or new inclusions are made until the election is over. Check your name early on the **Voter Helpline App.**",
+      "ref": "RP Act 1950 · Sec 23(3); ECI (ecisveep.nic.in)"
+    }
+  ],
+  "sources": [
+    "Representation of the People Act, 1950 – Sections 14(b), 16, 17, 19, 20, 23(3)",
+    "Registration of Electors Rules, 1960 – Rules 8A, 13, as amended by S.O. 2802(E), 17 June 2022",
+    "Election Commission of India – Press Note, 28 July 2022 (pib.gov.in) and voter guide (ecisveep.nic.in)"
+  ],
+  "caption": "Name missing or wrong in the voter list? Here's how to fix it. 👇\n\n1️⃣ Any Indian citizen aged 18 on a qualifying date and ordinarily resident in the constituency can register\n2️⃣ There are four qualifying dates a year: 1 Jan, 1 Apr, 1 Jul and 1 Oct; at 17 you can apply in advance\n3️⃣ Form 6 for new voters, Form 8 for corrections and shifting, Form 7 for objections or deletion\n4️⃣ Apply online, on the Voter Helpline App, or through your Booth Level Officer\n5️⃣ Giving Aadhaar is voluntary\n6️⃣ After the last date for nominations, no changes are made till the election ends, so check early\n\nSource: Representation of the People Act, 1950 (Sec 14, 19, 23); Registration of Electors Rules, 1960 (Rules 8A, 13)\n\nThis post is AI-assisted and for general awareness only. It is not legal advice. For your situation, speak to a lawyer.\n\n👉 Like & follow @adalatiq for daily legal facts and know-your-rights tips\n\nStuck with a legal problem? Ask AdalatIQ free → adalatiq.com\n\n#VoterList #ElectionCommission #RightToVote #UPSC #Constitution #Exam #Job #AdalatIQ"
+}

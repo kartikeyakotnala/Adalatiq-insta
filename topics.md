@@ -29,9 +29,9 @@ language codes, e.g. `- [x] Question — 003 (en, ta)`.
 - [x] Can police take my fingerprints, photos or DNA? — 088 (en)
 - [x] Someone posted something false and damaging about me. Is that defamation? — 089 (en)
 - [x] What happens if a child commits a crime? — 090 (en)
-- [ ] What is the difference between an FIR and a complaint to a Magistrate?
-- [ ] Can police seize my property or bank account during an investigation?
-- [ ] What is a plea bargain and who can use it?
+- [x] What is the difference between an FIR and a complaint to a Magistrate? — 106 (en)
+- [x] Can police seize my property or bank account during an investigation? — 107 (en)
+- [x] What is a plea bargain and who can use it? — 108 (en)
 
 ## Free legal help and courts
 - [x] I can't afford a lawyer. Can I get one for free? — 002 (en, hi)
@@ -45,9 +45,9 @@ language codes, e.g. `- [x] Question — 003 (en, ta)`.
 - [x] What is a Public Interest Litigation and who can file one? — 074 (en)
 - [x] What is a caveat and when should I file one? — 091 (en)
 - [x] What happens if I stand surety for someone's bail? — 092 (en)
-- [ ] How do I get a certified copy of a court order or judgment?
-- [ ] What is a summons, and what happens if I ignore one?
-- [ ] What is mediation and can it settle my dispute without a trial?
+- [x] How do I get a certified copy of a court order or judgment? — 109 (en)
+- [x] What is a summons, and what happens if I ignore one? — 110 (en)
+- [x] What is mediation and can it settle my dispute without a trial? — 111 (en)
 
 ## Consumer rights
 - [x] A shop refused to refund a defective product. What can I do? — 029 (en)
@@ -64,9 +64,9 @@ language codes, e.g. `- [x] Question — 003 (en, ta)`.
 - [x] How do I complain about medical negligence by a doctor or hospital? — 093 (en)
 - [x] How do I complain about a misleading advertisement? — 094 (en)
 - [x] Can my electricity connection be cut without notice? — 095 (en)
-- [ ] Can a gym or coaching centre refuse to refund my fees?
-- [ ] What can I do about a wrong or inflated electricity or water bill?
-- [ ] Is a warranty different from a guarantee, and what can I claim?
+- [ ] Can a gym or coaching centre refuse to refund my fees? — skipped 2026-12-20: no central rule for gyms; coaching-centre refund rules are central guidelines left to State laws
+- [ ] What can I do about a wrong or inflated electricity or water bill? — skipped 2026-12-20: billing/forum rules set by State Commissions; water bills are municipal
+- [ ] Is a warranty different from a guarantee, and what can I claim? — skipped 2026-12-20: no official text distinguishes a consumer 'warranty' from a 'guarantee' (Contract Act s.126 guarantee is a surety contract)
 
 ## Renting and property
 - [ ] Can my landlord keep my security deposit? — skipped 2026-11-15: deposit caps and refund rules are State rent-law specific
@@ -85,8 +85,8 @@ language codes, e.g. `- [x] Question — 003 (en, ta)`.
 - [x] Can a co-owner sell jointly owned property without my consent? — 097 (en)
 - [x] Can a bank take my house if I miss loan EMIs? What are my rights under SARFAESI? — 098 (en)
 - [x] What is a Hindu Undivided Family (HUF) and who is the karta? — 099 (en)
-- [ ] What is an encroachment on public land and how do I report it?
-- [ ] Is cruelty to animals a crime, and how do I report it?
+- [ ] What is an encroachment on public land and how do I report it? — skipped 2026-12-20: governed by State land-revenue and municipal laws
+- [x] Is cruelty to animals a crime, and how do I report it? — 112 (en)
 
 ## Family and marriage
 - [x] How do I register my marriage? — 042 (en)
@@ -101,8 +101,8 @@ language codes, e.g. `- [x] Question — 003 (en, ta)`.
 - [ ] How do I change my name legally? — drafted as 051 on 2026-11-22 but held: deptpub.gov.in uploaded a revised adult name-change guideline (30 Oct 2026) that couldn't be opened to check
 - [x] Can a husband claim maintenance from his wife? — 080 (en)
 - [x] How does a contested divorce work? — 081 (en)
-- [ ] Can a divorced wife claim a share in her husband's property?
-- [ ] Is a second marriage legal while the first spouse is alive?
+- [x] Can a divorced wife claim a share in her husband's property? — 113 (en)
+- [x] Is a second marriage legal while the first spouse is alive? — 114 (en)
 
 ## Work and money
 - [x] My employer hasn't paid my salary. What can I do? — 052 (en)
@@ -119,9 +119,9 @@ language codes, e.g. `- [x] Question — 003 (en, ta)`.
 - [x] How many working hours and how much paid leave am I entitled to? — 083 (en)
 - [x] Can my employer stop me from joining a competitor after I leave? — 100 (en)
 - [ ] A company misused my personal data. What are my rights? — held 2026-12-13 (draft 101): DPDP Act rights, grievance route, Board complaints and penalties come into force only on 13 May 2027 (G.S.R. 843(E)); redo after that
-- [ ] What is the Payment of Bonus law and who gets a bonus?
-- [ ] Can my employer deduct money from my salary?
-- [ ] Can I be forced to resign or serve a full notice period?
+- [x] What is the Payment of Bonus law and who gets a bonus? — 115 (en)
+- [x] Can my employer deduct money from my salary? — 116 (en)
+- [ ] Can I be forced to resign or serve a full notice period? — skipped 2026-12-20: depends on the employment contract and State standing orders
 
 ## Government and documents
 - [x] How do I file an RTI application? — 004 (en)
@@ -132,9 +132,9 @@ language codes, e.g. `- [x] Question — 003 (en, ta)`.
 - [ ] What is a caste certificate and how do I apply for one? — skipped 2026-11-29: issued under State rules; procedure varies by State
 - [x] How do I file a grievance on CPGRAMS? — 084 (en)
 - [x] How do I file a complaint with the Lokpal? — 102 (en)
-- [ ] Can I get a passport if a criminal case is pending against me?
-- [ ] How do I correct a mistake in my Aadhaar details?
-- [ ] How do I get my name added to, or corrected in, the voter list?
+- [x] Can I get a passport if a criminal case is pending against me? — 117 (en)
+- [x] How do I correct a mistake in my Aadhaar details? — 118 (en)
+- [x] How do I get my name added to, or corrected in, the voter list? — 119 (en)
 
 ## Women, children and senior citizens
 - [x] What are a woman's rights at a police station? — 064 (en)

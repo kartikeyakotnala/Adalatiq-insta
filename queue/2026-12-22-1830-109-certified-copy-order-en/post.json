@@ -1,0 +1,70 @@
+{
+  "id": "109-certified-copy-order",
+  "lang": "en",
+  "hook": "I need a copy of the judgment to **file an appeal.**",
+  "hook_q": "How do I get a certified copy of a court order or judgment?",
+  "slides": [
+    {
+      "title": "Jail sentence? **Free copy.**",
+      "body": "If the accused is sentenced to imprisonment, a copy of the judgment must be given to them **free of cost**, immediately after it is pronounced.",
+      "ref": "BNSS 2023 · Sec 404(1)"
+    },
+    {
+      "title": "Accused? Ask for a **certified copy.**",
+      "body": "On application, the accused gets a certified copy without delay. It's **free** if the accused can appeal the judgment. If the High Court passes or confirms a death sentence, it's given free even unasked.",
+      "ref": "BNSS 2023 · Sec 404(2) and proviso"
+    },
+    {
+      "title": "Affected by the order? **Apply.**",
+      "body": "Anyone affected by a criminal court's judgment or order can apply for a copy of it, or of any deposition or record, on paying the **prescribed charges.** The court may give it free for a special reason.",
+      "note": "Not affected? High Court rules apply",
+      "ref": "BNSS 2023 · Sec 404(5), 404(6)"
+    },
+    {
+      "title": "Civil case? Copies **for appeal.**",
+      "body": "In civil suits, copies of the judgment must be made available to the parties immediately after it is pronounced, for filing an appeal, on paying charges set by **High Court rules.**",
+      "note": "Charges set by your High Court",
+      "ref": "CPC 1908 · Order XX Rule 6B"
+    },
+    {
+      "title": "Supreme Court? **Apply online.**",
+      "list": [
+        "Use the Supreme Court's online copying portal",
+        "For AoRs, authorised advocates, counsel, parties-in-person",
+        "Authenticated (not certified) soft copy by email: free",
+        "Certified hard copy: counter or speed post"
+      ],
+      "ref": "Supreme Court of India · Online Copying FAQs (registry.sci.gov.in)"
+    },
+    {
+      "title": "How long the **Supreme Court** takes.",
+      "timeline": [
+        {
+          "date": "1 day",
+          "text": "Urgent copy of a judgment, order or record of proceedings."
+        },
+        {
+          "date": "Up to 3 days",
+          "text": "Ordinary copy of a judgment, order or record of proceedings."
+        },
+        {
+          "date": "About 7 days",
+          "text": "Other documents; longer if the record must come from another branch."
+        }
+      ],
+      "ref": "Supreme Court of India · Online Copying FAQs (registry.sci.gov.in)"
+    },
+    {
+      "title": "Just want to **read it?**",
+      "body": "Search **eCourts Services** by case number, party name or order date, and view the order or judgment as a PDF.",
+      "ref": "eCourts Services (services.ecourts.gov.in)"
+    }
+  ],
+  "sources": [
+    "Bharatiya Nagarik Suraksha Sanhita, 2023 – Section 404 (Gazette copy, meglaw.gov.in)",
+    "Code of Civil Procedure, 1908 – Order XX Rule 6B (Govt of Maharashtra reprint)",
+    "Supreme Court of India – Online Copying FAQs (registry.sci.gov.in)",
+    "eCourts Services – Court Orders (services.ecourts.gov.in)"
+  ],
+  "caption": "Need a copy of a court judgment or order? Here's how it works. 👇\n\n1️⃣ Accused sentenced to imprisonment: a free copy of the judgment right after it is pronounced\n2️⃣ The accused can apply for a certified copy, free if the judgment is appealable by the accused\n3️⃣ Anyone affected by a criminal court's order can apply for a copy on paying the prescribed charges\n4️⃣ Civil suits: copies are made available to parties right after the judgment, on charges set by High Court rules\n5️⃣ Supreme Court: apply on its online copying portal; an authenticated soft copy by email is free\n6️⃣ Just want to read an order? View it as a PDF on eCourts Services\n\nSource: Bharatiya Nagarik Suraksha Sanhita, 2023 – Section 404; Code of Civil Procedure, 1908 – Order XX Rule 6B; Supreme Court Online Copying FAQs\n\nThis post is AI-assisted and for general awareness only. It is not legal advice. For your situation, speak to a lawyer.\n\n👉 Like & follow @adalatiq for daily legal facts and know-your-rights tips\n\nStuck with a legal problem? Ask AdalatIQ free → adalatiq.com\n\n#CertifiedCopy #CourtJudgment #KnowYourRights #UPSC #Constitution #Exam #Job #AdalatIQ"
+}

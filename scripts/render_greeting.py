@@ -93,6 +93,60 @@ def chhath_svg():
             f'{soop(270, 1170, .75)}</svg>')
 
 
+def xmas_tree(cx, base, h):
+    """A layered pine with coral and gold baubles, a garland of lights and a star."""
+    w = h * .72
+    tiers = ""
+    for k, (top, bot, half) in enumerate([(0, .42, .42), (.22, .7, .62), (.48, 1.0, .82)]):
+        y0, y1, hw = base - h + top * h, base - h + bot * h, half * w / 2 / .82
+        tiers += (f'<path d="M{cx} {y0:.0f} L{cx + hw:.0f} {y1:.0f} Q{cx} {y1 + 26:.0f} {cx - hw:.0f} {y1:.0f}Z" '
+                  f'fill="{["#2F7A4A", "#28693F", "#1F5734"][k]}"/>')
+    rnd = random.Random(25)
+    balls = ""
+    for _ in range(16):
+        t = rnd.uniform(.2, .95); yy = base - h + t * h; half = t * w / 2 * .8
+        xx = cx + rnd.uniform(-half, half)
+        col = rnd.choice(["#E8523A", "#F2B544", "#FBF2E4", "#E8523A"])
+        balls += f'<circle cx="{xx:.0f}" cy="{yy:.0f}" r="{rnd.randint(9, 15)}" fill="{col}"/><circle cx="{xx - 4:.0f}" cy="{yy - 4:.0f}" r="3" fill="#fff" opacity=".7"/>'
+    garland = ""
+    for t0 in (.35, .62, .88):
+        y = base - h + t0 * h; hw = t0 * w / 2 * .85
+        garland += f'<path d="M{cx - hw:.0f} {y - 14:.0f} Q{cx} {y + 30:.0f} {cx + hw:.0f} {y - 22:.0f}" stroke="#FFE29A" stroke-width="3" fill="none" opacity=".8"/>'
+        garland += "".join(f'<circle cx="{cx - hw + 2 * hw * i / 7:.0f}" cy="{y - 14 + 34 * math.sin(math.pi * i / 7) - 4 * i / 7:.0f}" r="6" fill="#FFE29A"/>'
+                           f'<circle cx="{cx - hw + 2 * hw * i / 7:.0f}" cy="{y - 14 + 34 * math.sin(math.pi * i / 7) - 4 * i / 7:.0f}" r="16" fill="url(#glow)"/>' for i in range(8))
+    top = base - h
+    star = (f'<circle cx="{cx}" cy="{top - 6}" r="60" fill="url(#glow)"/>'
+            f'<path d="M{cx} {top - 42} l11 25 l27 3 l-20 18 l6 27 l-24 -14 l-24 14 l6 -27 l-20 -18 l27 -3z" fill="#F2B544" stroke="#FFE29A" stroke-width="3"/>')
+    return (f'<rect x="{cx - 18}" y="{base - 6}" width="36" height="40" fill="#5A3412"/>{tiers}{garland}{balls}{star}')
+
+
+def gift(x, y, w, h, col, ribbon):
+    return (f'<rect x="{x}" y="{y}" width="{w}" height="{h}" rx="6" fill="{col}"/>'
+            f'<rect x="{x + w / 2 - 7}" y="{y}" width="14" height="{h}" fill="{ribbon}"/>'
+            f'<rect x="{x}" y="{y + h * .35:.0f}" width="{w}" height="12" fill="{ribbon}"/>'
+            f'<path d="M{x + w / 2} {y} q-34 -32 -40 -6 q10 14 40 6 q34 -32 40 -6 q-10 14 -40 6z" fill="{ribbon}"/>')
+
+
+def xmas_svg():
+    rnd = random.Random(12)
+    pts = [(rnd.randint(0, 1080), rnd.randint(0, 1240)) for _ in range(160)]
+    pts = [(x, y) for x, y in pts if not (x < 920 and 190 < y < 820)][:110]   # keep snow off the words
+    snow = "".join(f'<circle cx="{x}" cy="{y}" r="{rnd.uniform(2,6):.1f}" fill="#FFFFFF" '
+                   f'opacity="{rnd.uniform(.25,.8):.2f}"/>' for x, y in pts)
+    flakes = "".join(f'<g transform="translate({x} {y}) scale({sc})" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round" opacity=".55">'
+                     + "".join(f'<path d="M0 0 L0 -22 M0 -14 l-6 -6 M0 -14 l6 -6" transform="rotate({a})"/>' for a in range(0, 360, 60)) + '</g>'
+                     for x, y, sc in [(980, 210, 1.1), (700, 120, .8), (1010, 560, .9), (590, 880, .7), (990, 900, .8)])
+    gifts = gift(330, 1150, 110, 80, "#E8523A", "#F2B544") + gift(450, 1175, 80, 55, "#F2B544", "#E8523A") + gift(40, 1170, 70, 60, "#FBF2E4", "#E8523A")
+    return (f'<svg class="art" viewBox="0 0 1080 1350" xmlns="http://www.w3.org/2000/svg">'
+            f'<defs><radialGradient id="glow"><stop offset="0" stop-color="#FFC861" stop-opacity=".75"/>'
+            f'<stop offset="1" stop-color="#FFC861" stop-opacity="0"/></radialGradient></defs>'
+            f'{snow}{flakes}<path d="M0 1215 Q300 1185 600 1210 T1080 1200 L1080 1350 L0 1350Z" fill="#E9EEF2" opacity=".07"/>'
+            f'{xmas_tree(210, 1225, 330)}{gifts}</svg>')
+
+
+SCENES = {"chhath": lambda: chhath_svg(), "christmas": lambda: xmas_svg()}
+
+
 def scene_svg():
     rnd = random.Random(8)
     bokeh = "".join(f'<circle cx="{rnd.randint(0,1080)}" cy="{rnd.randint(0,900)}" r="{rnd.randint(8,34)}" '
@@ -132,14 +186,17 @@ h1 .hl{{color:#F2B544;font-style:italic}}
 """
 
 
+XMAS_CSS = """body{background:radial-gradient(ellipse at 50% 25%,#173A2C 0%,#0E2219 55%,#08140F 100%)}
+.msg{max-width:660px}"""
+
 CHHATH_CSS = """body{background:linear-gradient(180deg,#1A0F24 0%,#3B1830 38%,#8A3330 62%,#D9623A 74%,#2A1420 74.2%)}
 h1{font-size:132px} .msg{max-width:640px}"""
 
 
 def build(g):
     title = re.sub(r"\*\*(.+?)\*\*", r"<span class='hl'>\1</span>", E(g["title"]))
-    return (f"<!doctype html><html><head><meta charset='utf-8'><style>{CSS}{CHHATH_CSS if g.get('kind') == 'chhath' else ''}</style></head><body>"
-            f"<div class='tex'></div>{chhath_svg() if g.get('kind') == 'chhath' else scene_svg()}<div class='frame'></div>"
+    return (f"<!doctype html><html><head><meta charset='utf-8'><style>{CSS}{ {'chhath': CHHATH_CSS, 'christmas': XMAS_CSS}.get(g.get('kind'), '')}</style></head><body>"
+            f"<div class='tex'></div>{SCENES.get(g.get('kind'), scene_svg)()}<div class='frame'></div>"
             f"<div class='top'><div class='brand'>{render.LOGO}<span>Adalat<b>IQ</b></span></div>"
             f"<div class='kick'>{E(g.get('kicker', ''))}</div></div>"
             f"<div class='txt'><h1>{title}</h1><div class='msg'>{E(g['message'])}</div>"

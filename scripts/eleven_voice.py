@@ -140,6 +140,14 @@ def main(ep_dir):
     if not KEY: sys.exit("ELEVENLABS_API_KEY secret is missing (Settings -> Secrets and variables -> Actions).")
     if ep_dir == "--cast":
         return cast_samples()
+    if ep_dir == "--list":       # account overview, uses no credits
+        sub = call("GET", "/v1/user/subscription")
+        print(f"Plan: {sub.get('tier')} | credits used {sub.get('character_count')} of {sub.get('character_limit')} | "
+              f"custom voices {sub.get('voice_slots_used', '?')} of {sub.get('voice_limit')} | resets {sub.get('next_character_count_reset_unix')}")
+        for v in call("GET", "/v1/voices").get("voices", []):
+            lab = v.get("labels") or {}
+            print(f"VOICE {v.get('name')!r} | {v.get('category')} | {lab.get('gender')} {lab.get('age')} {lab.get('accent')} | {v.get('voice_id')}")
+        return
     ep = ROOT / ep_dir
     script = json.loads((ep / "script.json").read_text())
     # Gate: audio is only made for a finalised, fact-checked script.

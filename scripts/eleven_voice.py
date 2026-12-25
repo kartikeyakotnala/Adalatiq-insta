@@ -8,7 +8,7 @@ Writes <ep>/voice.mp3 and <ep>/timings.json (per line: start, end, char_times), 
 story/voices.lock.json so every episode uses the same voices.
 Needs env ELEVENLABS_API_KEY. Standard library only.
 """
-import base64, json, os, subprocess, sys, urllib.error, urllib.request
+import base64, json, os, subprocess, sys, urllib.error, urllib.parse, urllib.request
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -26,26 +26,61 @@ def call(method, path, body=None, timeout=300):
         raise RuntimeError(f"ElevenLabs {method} {path}: HTTP {e.code} {e.read().decode(errors='replace')[:400]}")
 
 
+def pick_library_voice(who, spec, taken):
+    """Best Hindi voice in the ElevenLabs Voice Library for this character (None if the library is unavailable)."""
+    q = {"language": spec.get("language", "hi"), "gender": spec.get("gender", ""), "age": spec.get("age", ""), "page_size": 100}
+    try:
+        found = call("GET", "/v1/shared-voices?" + urllib.parse.urlencode({k: v for k, v in q.items() if v}))["voices"]
+        if len(found) < 3:      # widen: drop the age filter
+            q.pop("age"); found += call("GET", "/v1/shared-voices?" + urllib.parse.urlencode({k: v for k, v in q.items() if v}))["voices"]
+    except RuntimeError as e:
+        print(f"Voice Library not available ({e}); will design a voice instead."); return None
+    want = spec.get("use_cases", [])
+    def score(v):
+        s = 0.0
+        if spec.get("age") and v.get("age") == spec["age"]: s += 6          # right age matters most
+        if spec.get("gender") and (v.get("gender") or "").lower() == spec["gender"]: s += 6
+        if v.get("use_case") in want: s += 3 - want.index(v["use_case"]) * 0.5
+        if v.get("category") in ("professional", "high_quality"): s += 1.5
+        if (v.get("language") or "").lower() == "hi": s += 2
+        if v.get("live_moderation_enabled"): s -= 5
+        if v.get("notice_period"): s -= 0.5
+        s += min(3.0, (v.get("usage_character_count_1y") or 0) / 2e7)
+        s += min(1.0, (v.get("cloned_by_count") or 0) / 2e4)
+        return s
+    ok = [v for v in found if v.get("voice_id") not in taken and v.get("free_users_allowed", True) is not None]
+    if not ok: return None
+    best = max(ok, key=score)
+    print(f"{who}: chose library voice '{best.get('name')}' ({best.get('gender')}, {best.get('age')}, {best.get('accent')}, "
+          f"{best.get('use_case')}, {best.get('descriptive')})")
+    made = call("POST", f"/v1/voices/add/{best['public_owner_id']}/{best['voice_id']}", {"new_name": spec["name"]})
+    return made["voice_id"], best["voice_id"], best.get("name")
+
+
 def voice_ids(cast):
     lock_p = ROOT / "story/voices.lock.json"
     lock = json.loads(lock_p.read_text()) if lock_p.exists() else {}
-    have = {v["name"].strip().lower(): v["voice_id"] for v in call("GET", "/v1/voices").get("voices", [])}
+    have = {v["voice_id"] for v in call("GET", "/v1/voices").get("voices", [])}
+    taken = {x.get("library_id") for x in lock.values() if isinstance(x, dict)}
     out = {}
     for who, spec in cast.items():
-        name = spec["name"]
-        if lock.get(who) and lock[who] in have.values():
-            out[who] = lock[who]; continue
-        if name.lower() in have:
-            out[who] = have[name.lower()]
+        entry = lock.get(who)
+        if isinstance(entry, dict) and entry.get("voice_id") in have:
+            out[who] = entry["voice_id"]; continue
+        pick = pick_library_voice(who, spec, taken)
+        if pick:
+            vid, lib_id, lib_name = pick
+            lock[who] = {"voice_id": vid, "library_id": lib_id, "library_name": lib_name, "source": "library"}
+            taken.add(lib_id)
         else:
-            print(f"Designing a new voice for {who} ({name})")
+            print(f"Designing a new voice for {who} ({spec['name']})")
             prev = call("POST", "/v1/text-to-voice/design", {"voice_description": spec["design"], "model_id": "eleven_multilingual_ttv_v2",
                                                              "auto_generate_text": True})["previews"]
-            made = call("POST", "/v1/text-to-voice", {"voice_name": name, "voice_description": spec["design"][:1000],
+            made = call("POST", "/v1/text-to-voice", {"voice_name": spec["name"], "voice_description": spec["design"][:1000],
                                                       "generated_voice_id": prev[0]["generated_voice_id"]})
-            out[who] = made["voice_id"]
-        lock[who] = out[who]
-    lock_p.write_text(json.dumps(lock, indent=2))
+            vid = made["voice_id"]; lock[who] = {"voice_id": vid, "source": "designed"}
+        out[who] = vid
+        lock_p.write_text(json.dumps(lock, indent=2, ensure_ascii=False))
     return out
 
 
@@ -75,12 +110,31 @@ def char_times_for(text, seg_chars, seg_times, fallback):
     return out
 
 
+def load_cast():
+    cast = json.loads((ROOT / "story/voices.json").read_text()); cast.pop("_note", None); return cast
+
+
+def cast_samples():
+    """Pick (or reuse) every recurring character's voice and save a short sample of each to story/cast/<who>.mp3."""
+    cast = load_cast(); ids = voice_ids(cast); out = ROOT / "story/cast"; out.mkdir(exist_ok=True)
+    for who, spec in cast.items():
+        r = dialogue([{"text": spec["sample"], "voice_id": ids[who]}], "eleven_v3")
+        (out / f"{who}.mp3").write_bytes(base64.b64decode(r["audio_base64"]))
+        print(f"Sample saved: story/cast/{who}.mp3")
+
+
 def main(ep_dir):
     if not KEY: sys.exit("ELEVENLABS_API_KEY secret is missing (Settings -> Secrets and variables -> Actions).")
+    if ep_dir == "--cast":
+        return cast_samples()
     ep = ROOT / ep_dir
     script = json.loads((ep / "script.json").read_text())
-    cast = json.loads((ROOT / "story/voices.json").read_text()); cast.pop("_note", None)
-    cast.update(script.get("voices", {}))
+    # Gate: audio is only made for a finalised, fact-checked script.
+    v = script.get("verification") or {}
+    if script.get("status") != "verified" or not v.get("report") or not (ROOT / v["report"]).exists():
+        sys.exit("Refusing to voice: script.json must have \"status\": \"verified\" and \"verification\": {\"report\": "
+                 "\"<path to the independent fact-check report in the repo>\"} pointing to an existing file.")
+    cast = load_cast(); cast.update(script.get("voices", {}))
     speakers = {l["speaker"] for l in script["lines"]}
     ids = voice_ids({w: cast[w] for w in speakers})
     model = script.get("tts_model", "eleven_v3")

@@ -19,6 +19,9 @@ does not approve anything; the fact-checks and `engine.py check` are the gates.
    hashtags from WEEKLY_BUILD.md.
 3. Independent check: spawn an agent that has not seen your drafting; give it `post.json`, its sources and the new
    script lines + captions + reel caption. Every claim must match post.json/its sources; cut anything else.
+   Save its report as `story/episodes/<post-id>/factcheck.md`, fix what it flags, then mark the script final:
+   `"status": "verified", "verification": {"report": "story/episodes/<post-id>/factcheck.md", "checked": "<date>"}`.
+   The voice job refuses any script without this, so no audio is ever made from an unchecked script.
 4. Commit + push the script, then voice it:
    `gh api -X POST repos/kartikeyakotnala/Adalatiq-insta/actions/workflows/story-voice.yml/dispatches -f ref=main -f 'inputs[episode]=story/episodes/<post-id>'`
    Wait for the run to finish (about 1–2 min), then `git pull`.

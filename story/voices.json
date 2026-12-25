@@ -1,7 +1,55 @@
 {
-  "_note": "Recurring cast. eleven_voice.py looks each voice up by name in the ElevenLabs account and, if it is missing, designs it from the description and saves it. Episodes can add new characters in script.json under \"voices\".",
-  "nyaya":   {"name": "Nyaya",   "design": "A warm, confident young Indian woman in her late 20s, the friendly narrator of a legal-awareness reel. Clear, expressive Hindi and Hinglish with a neutral North Indian accent, smooth and trustworthy like a popular Instagram explainer, close-mic studio quality."},
-  "rahul":   {"name": "Rahul",   "design": "A young Indian man in his mid-20s from North India, speaking casual Hinglish with a natural Delhi accent. Friendly, slightly nervous, expressive everyday middle-class guy. Clear close-mic studio recording, medium pitch, conversational pace."},
-  "scammer": {"name": "Scammer", "design": "An Indian man in his 30s, overly polite and fake-sweet, slightly fast, pleading tone like a call-centre caller. Hindi with a North Indian accent, clear studio recording."},
-  "sharma":  {"name": "Sharma ji", "design": "An Indian man in his early 60s, a smug North Indian landlord. Deep, slightly husky voice with a thick Hindi accent, slow and lazy delivery, sounds pleased with himself. Comedic uncle character, clear studio recording."}
+  "_note": "Recurring cast. eleven_voice.py picks each voice from the ElevenLabs Voice Library (Hindi, matching gender/age/use case), adds it to the account under this name and records it in voices.lock.json; if the library is unavailable it designs one from 'design'. Episodes can add characters in script.json under \"voices\" with the same fields.",
+  "nyaya": {
+    "name": "Nyaya",
+    "design": "A warm, confident young Indian woman in her late 20s, the friendly narrator of a legal-awareness reel. Clear, expressive Hindi and Hinglish with a neutral North Indian accent, smooth and trustworthy like a popular Instagram explainer, close-mic studio quality.",
+    "language": "hi",
+    "gender": "female",
+    "age": "young",
+    "use_cases": [
+      "narrative_story",
+      "informative_educational",
+      "conversational",
+      "social_media"
+    ],
+    "sample": "[warm] नमस्ते! मैं न्याया हूँ, AdalatIQ से। आज मैं आपको बताती हूँ आपके हक़ के बारे में।"
+  },
+  "rahul": {
+    "name": "Rahul",
+    "design": "A young Indian man in his mid-20s from North India, speaking casual Hinglish with a natural Delhi accent. Friendly, slightly nervous, expressive everyday middle-class guy. Clear close-mic studio recording, medium pitch, conversational pace.",
+    "language": "hi",
+    "gender": "male",
+    "age": "young",
+    "use_cases": [
+      "conversational",
+      "characters_animation",
+      "social_media"
+    ],
+    "sample": "[nervous] अरे यार, मेरे अकाउंट से पैसे कट गए! अब मैं क्या करूँ?"
+  },
+  "scammer": {
+    "name": "Scammer",
+    "design": "An Indian man in his 30s, overly polite and fake-sweet, slightly fast, pleading tone like a call-centre caller. Hindi with a North Indian accent, clear studio recording.",
+    "language": "hi",
+    "gender": "male",
+    "age": "middle_aged",
+    "use_cases": [
+      "characters_animation",
+      "conversational"
+    ],
+    "sample": "[pleading, fake-sweet] भैया, गलती से आपके नंबर पर पैसे चले गए... प्लीज़ वापस कर दो ना!"
+  },
+  "sharma": {
+    "name": "Sharma ji",
+    "design": "An Indian man in his early 60s, a smug North Indian landlord. Deep, slightly husky voice with a thick Hindi accent, slow and lazy delivery, sounds pleased with himself. Comedic uncle character, clear studio recording.",
+    "language": "hi",
+    "gender": "male",
+    "age": "old",
+    "use_cases": [
+      "characters_animation",
+      "conversational",
+      "narrative_story"
+    ],
+    "sample": "[smug, slow] डिपॉज़िट? कौन सा डिपॉज़िट, बेटा? हेहे।"
+  }
 }

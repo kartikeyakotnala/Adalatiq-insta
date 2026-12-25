@@ -21,6 +21,19 @@ story/examples/        a complete script to copy from (Ep 2, UPI "galti se paise
 story/episodes/<id>/   one folder per reel: script.json, voice.mp3, timings.json, timeline.json, check.json
 ```
 
+## Voice gate (audio only for a finalised, verified script)
+`eleven_voice.py` refuses to make audio unless `script.json` has `"status": "verified"` and
+`"verification": {"report": "story/episodes/<id>/factcheck.md", "checked": "<date>"}` pointing to the independent
+fact-check report committed in the repo. Write the report first, fix everything it flags, then set the status.
+Changing any line after verification means re-checking it.
+
+## Voices
+`story/voices.json` lists the recurring cast with the kind of Hindi voice each needs (gender, age, use case).
+The first time a character speaks, the job picks the best-matching Hindi voice from the ElevenLabs Voice Library,
+adds it to the account under the character's name and records it in `story/voices.lock.json`; after that the same
+voice is always reused. To re-cast someone, delete their entry from voices.lock.json (and optionally the voice in
+ElevenLabs) and run the job with `--cast`, which also saves a sample of every character to `story/cast/<who>.mp3`.
+
 ## Writing script.json
 Copy `story/examples/ep02-galti-se-paise.json`. Keys:
 - `lines`: `{id, speaker, text}` in speaking order. Speakers: `nyaya` (narrator), `rahul`, `scammer`, `sharma`,

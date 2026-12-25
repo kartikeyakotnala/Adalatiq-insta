@@ -1,5 +1,5 @@
 {
-  "_note": "Recurring cast. eleven_voice.py picks each voice from the ElevenLabs Voice Library (Hindi, matching gender/age/use case), adds it to the account under this name and records it in voices.lock.json; if the library is unavailable it designs one from 'design'. Episodes can add characters in script.json under \"voices\" with the same fields.",
+  "_note": "Recurring cast. eleven_voice.py picks each voice from the ElevenLabs Voice Library (Hindi, matching gender/age/use case), adds it to the account under this name and records it in voices.lock.json; if the library is unavailable it designs one from 'design'. Episodes can add characters in script.json under \"voices\" with the same fields. A character with \"use\" is pinned to that exact voice name in the account (the owner's choice) and never re-picked.",
   "nyaya": {
     "name": "Nyaya",
     "design": "A warm, confident young Indian woman in her late 20s, the friendly narrator of a legal-awareness reel. Clear, expressive Hindi and Hinglish with a neutral North Indian accent, smooth and trustworthy like a popular Instagram explainer, close-mic studio quality.",
@@ -62,7 +62,8 @@
       "news",
       "devotional",
       "trailer"
-    ]
+    ],
+    "use": "Bunty - Funny Best Friend"
   },
   "scammer": {
     "name": "Scammer",
@@ -107,20 +108,25 @@
     ],
     "sample": "[smug, slow] डिपॉज़िट? कौन सा डिपॉज़िट, बेटा? हेहे।",
     "prefer": [
-      "uncle",
-      "elder",
-      "grandpa",
-      "wise",
-      "husky",
-      "character",
+      "dramatic",
+      "expressive",
       "funny",
-      "expressive"
+      "character",
+      "uncle",
+      "grandpa",
+      "elder",
+      "husky",
+      "powerful"
     ],
     "avoid": [
+      "calm",
+      "soft",
+      "meditation",
       "news",
       "devotional",
       "documentary",
-      "trailer"
+      "whisper",
+      "peruvian"
     ]
   },
   "narrator": {
@@ -155,6 +161,7 @@
       "calm"
     ],
     "design": "A confident, energetic young Indian man narrating a fast Instagram explainer reel in Hindi and Hinglish, clear and engaging, neutral North Indian accent, close-mic studio quality.",
-    "sample": "[energetic] दस रुपये का सिक्का... और दुकानदार बोला — ये नहीं चलेगा! आइए, समझाता हूँ।"
+    "sample": "[energetic] दस रुपये का सिक्का... और दुकानदार बोला — ये नहीं चलेगा! आइए, समझाता हूँ।",
+    "use": "Viraj - Dramatic, Powerful and Epic"
   }
 }

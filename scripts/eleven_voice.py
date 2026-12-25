@@ -79,9 +79,15 @@ def voice_ids(cast):
     mine = call("GET", "/v1/voices").get("voices", [])
     have = {v["voice_id"] for v in mine}
     own = {v["name"].strip().lower(): v["voice_id"] for v in mine if v.get("category") in ("generated", "cloned")}
+    by_name = {v["name"].strip().lower(): v["voice_id"] for v in mine}
     taken = {x.get("library_id") for x in lock.values() if isinstance(x, dict)}
     out = {}
     for who, spec in cast.items():
+        if spec.get("use"):                                   # pinned by the owner
+            vid = by_name.get(spec["use"].strip().lower())
+            if not vid: sys.exit(f"Pinned voice '{spec['use']}' for {who} is not in the ElevenLabs account (My Voices).")
+            out[who] = vid; lock[who] = {"voice_id": vid, "source": "pinned", "name": spec["use"]}
+            lock_p.write_text(json.dumps(lock, indent=2, ensure_ascii=False)); print(f"{who}: pinned voice '{spec['use']}'"); continue
         entry = lock.get(who)
         if isinstance(entry, dict) and entry.get("voice_id") in have and not (FORCE_DESIGN and entry.get("source") == "library"):
             out[who] = entry["voice_id"]; continue

@@ -443,7 +443,7 @@ def tl_value(v, t, cue, default):
         return cur
     return default if v is None else v
 
-CHARS = {"rahul": C.c_rahul, "nyaya": C.c_nyaya, "scammer": C.c_scammer, "sharma": C.c_sharma}
+CHARS = {"rahul": C.c_rahul, "nyaya": C.c_nyaya, "scammer": C.c_scammer, "sharma": C.c_sharma, "priya": C.c_priya, "shadow": C.c_shadow}
 
 def el_char(c, e, t, ctx):
     cue = ctx["cue"]; fn = CHARS[e["who"]]
@@ -468,6 +468,10 @@ def el_char(c, e, t, ctx):
         kw = dict(mood=mood, pose=pose, talk=talk, blink=blinking(t, e.get("seed", 1.3)), look=e.get("look", 0.0), hop=hop)
     elif e["who"] == "scammer":
         kw = dict(talk=talk, t=t)
+    elif e["who"] == "priya":
+        kw = dict(mood=mood, pose=pose, talk=talk, blink=blinking(t, e.get("seed", 0.7)), look=e.get("look", 0.0), hop=hop)
+    elif e["who"] == "shadow":
+        kw = dict(t=t, phone=e.get("phone", False))
     elif e["who"] == "sharma":
         kw = dict(mood=mood, talk=talk, chai=e.get("chai", True), blink=blinking(t, e.get("seed", 2.2)))
     c.save(); c.translate(x, y); c.scale(-s if e.get("flip") else s, s); fn(c, 0, 0, **kw); c.restore()

@@ -302,3 +302,109 @@ def c_nyaya(c, x, y, mood="smile", pose="idle", talk=0.0, blink=False, look=0.0,
     if pose == "wave":
         tx, ty = hands[1]
         for k in range(4): shape(c, LINE([(tx - 14 + k * 10, ty - 14), (tx - 18 + k * 12, ty - 44)]), None, NSK, 9)
+
+
+# ---------------------------------------------------------------- Priya (Rahul's didi) + shadow figure
+PSK = (238, 188, 150); PHAIR = (54, 38, 40); KURTA = (186, 160, 230); KURTA2 = (150, 124, 204); DUP = (255, 150, 170); SALW = (252, 240, 226)
+
+def c_priya(c, x, y, mood="neutral", pose="idle", talk=0.0, blink=False, look=0.0, hop=0):
+    y = y - hop
+    for sx in (-1, 1):  # salwar legs + juttis
+        shape(c, wP([(x + sx * 26 - 18, y - 100), (x + sx * 26 + 18, y - 100), (x + sx * 26 + 14, y - 26), (x + sx * 26 - 14, y - 26)], s=sx), SALW, INK, 5)
+        blob(c, x + sx * 30, y - 18, 30, 15, (210, 90, 110), s=sx * 2, lw=5)
+    # long braid behind, over image-left shoulder
+    for i in range(5):
+        blob(c, x - 128 + i * 2, y - 380 + i * 50, 30 - i * 2, 30, PHAIR, s=i + 1, lw=5)
+    shape(c, wE(x - 120, y - 140, 14, 10, s=3), DUP, INK, 4)
+    # kurta body (a-line)
+    shape(c, wP([(x - 92, y - 270), (x + 92, y - 270), (x + 118, y - 96), (x - 118, y - 96)], s=1.6, amp=2.2), KURTA, INK, 7)
+    shape(c, wP([(x - 30, y - 270), (x + 30, y - 270), (x, y - 220)], s=2), KURTA2, INK, 4)
+    for i in range(3): shape(c, E(x, y - 200 + i * 30, 6), (255, 226, 120))
+    # dupatta across the chest
+    shape(c, wP([(x - 92, y - 262), (x - 60, y - 276), (x + 110, y - 150), (x + 96, y - 118)], s=4), DUP, INK, 5)
+    arms = {"idle": ((-90, -250, -120, -150), (90, -250, 120, -150)),
+            "phone": ((-80, -250, -10, -215), (90, -250, 120, -150)),
+            "thumbs": ((-90, -250, -120, -150), (86, -255, 150, -330)),
+            "hug": ((-90, -250, -40, -200), (90, -250, 40, -200)),
+            "point": ((-90, -250, -120, -150), (92, -260, 210, -320))}[pose]
+    hands = []
+    for (x0, y0, x1, y1) in arms:
+        shape(c, LINE([(x + x0, y + y0), (x + x1, y + y1)]), None, INK, 38)
+        shape(c, LINE([(x + x0, y + y0), (x + x1, y + y1)]), None, KURTA, 26)
+        hands.append((x + x1, y + y1))
+    hx, hy = x, y - 440
+    for sx in (-1, 1):
+        blob(c, hx + sx * 158, hy + 26, 20, 28, PSK, s=sx * 3, lw=6)
+        shape(c, E(hx + sx * 158, hy + 70, 9), (255, 210, 90), INK, 3)
+    blob(c, hx, hy, 164, 152, PSK, s=0.8)
+    hair = [(hx - 168, hy + 40), (hx - 172, hy - 70), (hx - 124, hy - 140), (hx - 30, hy - 168), (hx + 70, hy - 162), (hx + 142, hy - 116),
+            (hx + 170, hy - 40), (hx + 166, hy + 40), (hx + 138, hy - 30), (hx + 70, hy - 96), (hx + 6, hy - 112), (hx - 4, hy - 100),
+            (hx - 70, hy - 96), (hx - 138, hy - 30)]
+    shape(c, wP(hair, s=5.1, amp=2.5), PHAIR, INK, 7)
+    shape(c, LINE([(hx, hy - 166), (hx + 2, hy - 104)]), None, (120, 80, 80), 4)  # centre parting
+    shape(c, E(hx, hy - 40, 9), (230, 70, 90))  # bindi
+    ex, ey = 60, hy + 34
+    for sx in (-1, 1): shape(c, wE(hx + sx * 104, ey + 50, 28, 14, s=sx), (255, 140, 150, 150))
+    lk = look * 8
+    for sx in (-1, 1):
+        X = hx + sx * ex
+        if blink and mood not in ("happy",):
+            shape(c, ARC(X, ey - 4, 22, 20, 160), None, INK, 8)
+        elif mood == "happy":
+            shape(c, ARC(X, ey + 10, 24, 200, 340), None, INK, 9)
+        elif mood == "scared":
+            shape(c, E(X, ey, 32, 36), (255, 255, 255)); shape(c, E(X, ey, 32, 36), None, INK, 6)
+            shape(c, E(X + lk * 0.6, ey + 2, 8), INK)
+        else:
+            shape(c, E(X, ey, 25, 29), (255, 255, 255)); shape(c, E(X, ey, 25, 29), None, INK, 6)
+            shape(c, E(X + 3 + lk, ey + 5, 11), (74, 42, 26)); shape(c, E(X + 3 + lk, ey + 5, 6), INK)
+            shape(c, E(X + lk, ey - 1, 3.5), (255, 255, 255))
+        shape(c, LINE([(X + sx * 22, ey - 12), (X + sx * 34, ey - 24)]), None, INK, 5)  # lashes
+        if mood in ("worried", "scared"): shape(c, LINE([(hx + sx * 30, ey - 60), (hx + sx * 88, ey - 42)]), None, PHAIR, 8)
+        elif mood == "confident": shape(c, LINE([(hx + sx * 28, ey - 50), (hx + sx * 88, ey - 58)]), None, PHAIR, 8)
+        else: shape(c, ARC(X, ey - 28, 30, 215, 325), None, PHAIR, 7)
+    if talk > 0:
+        shape(c, wE(hx, ey + 82, 22, 8 + 20 * talk, s=1), (200, 66, 70), INK, 5)
+    elif mood == "happy":
+        shape(c, PA([("M", hx - 34, ey + 70), ("C", hx - 18, ey + 108, hx + 18, ey + 108, hx + 34, ey + 70), ("Z",)]), (200, 66, 70), INK, 5)
+    elif mood == "scared":
+        shape(c, wE(hx, ey + 86, 18, 22, s=2), (200, 66, 70), INK, 5)
+    elif mood == "worried":
+        shape(c, wP([(hx - 34, ey + 84), (hx - 16, ey + 72), (hx, ey + 84), (hx + 16, ey + 72), (hx + 34, ey + 84)], s=2, close=False), None, INK, 6)
+    elif mood == "confident":
+        shape(c, PA([("M", hx - 30, ey + 74), ("C", hx - 8, ey + 94, hx + 26, ey + 90, hx + 38, ey + 68)]), None, INK, 7)
+    else:
+        shape(c, ARC(hx, ey + 58, 26, 30, 150), None, INK, 7)
+    if mood == "worried": drop(c, hx + 150, hy - 80, 14)
+    for i, (hxp, hyp) in enumerate(hands): blob(c, hxp, hyp, 22, 22, PSK, s=i + 2, lw=6)
+    if pose == "phone":
+        px, py = hands[0][0] + 24, hands[0][1] - 30
+        shape(c, RR(px - 32, py - 56, px + 32, py + 56, 14), (90, 90, 110), INK, 6)
+        shape(c, RR(px - 23, py - 44, px + 23, py + 44, 8), (200, 230, 255))
+        blob(c, hands[0][0], hands[0][1], 22, 22, PSK, s=1, lw=6)
+    if pose == "thumbs":
+        tx, ty = hands[1]
+        shape(c, wP([(tx - 10, ty - 10), (tx - 8, ty - 62), (tx + 10, ty - 62), (tx + 12, ty - 10)], s=3), PSK, INK, 5)
+
+
+def c_shadow(c, x, y, t=0.0, phone=False):
+    """A faceless, ominous silhouette (no comedy): dark hoodie and cap, two faint eyes."""
+    D, D2 = (44, 40, 62), (62, 56, 86)
+    sway = 6 * math.sin(t * 1.4)
+    for sx in (-1, 1):
+        shape(c, wP([(x + sx * 28 - 18, y - 110), (x + sx * 28 + 18, y - 110), (x + sx * 28 + 16, y - 26), (x + sx * 28 - 16, y - 26)], s=sx), D, INK, 6)
+        blob(c, x + sx * 34, y - 20, 34, 18, (30, 28, 40), s=sx, lw=6)
+    blob(c, x, y - 185, 108, 100, D2, s=2.1)
+    for sx in (-1, 1):  # hands in pockets
+        shape(c, LINE([(x + sx * 94, y - 200), (x + sx * 70, y - 140)]), None, INK, 42)
+        shape(c, LINE([(x + sx * 94, y - 200), (x + sx * 70, y - 140)]), None, D2, 30)
+    hx, hy = x + sway, y - 420
+    blob(c, hx, hy, 170, 160, D, s=1.4)
+    shape(c, wP([(hx - 176, hy - 40), (hx - 150, hy - 150), (hx, hy - 182), (hx + 150, hy - 150), (hx + 176, hy - 40)], s=3, close=True), (30, 28, 44), INK, 7)
+    shape(c, wP([(hx + 60, hy - 60), (hx + 250, hy - 48), (hx + 240, hy - 20), (hx + 60, hy - 30)], s=4), (30, 28, 44), INK, 6)  # cap brim
+    for sx in (-1, 1):
+        shape(c, E(hx + sx * 54, hy + 30, 13, 9), (235, 235, 245, 220))
+    if phone:
+        px, py = x + 70, y - 160
+        shape(c, RR(px - 30, py - 52, px + 30, py + 52, 12), (30, 30, 40), INK, 5)
+        shape(c, RR(px - 22, py - 42, px + 22, py + 42, 6), (150, 220, 255, 200))

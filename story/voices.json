@@ -163,5 +163,44 @@
     "design": "A confident, energetic young Indian man narrating a fast Instagram explainer reel in Hindi and Hinglish, clear and engaging, neutral North Indian accent, close-mic studio quality.",
     "sample": "[energetic] दस रुपये का सिक्का... और दुकानदार बोला — ये नहीं चलेगा! आइए, समझाता हूँ।",
     "use": "Viraj - Dramatic, Powerful and Epic"
+  },
+  "priya": {
+    "name": "Priya",
+    "language": "hi",
+    "gender": "female",
+    "age": "young",
+    "use_cases": [
+      "conversational",
+      "characters_animation",
+      "narrative_story",
+      "social_media"
+    ],
+    "design": "A young Indian woman in her early 20s, a college student from North India, speaking natural Hindi with a soft Delhi accent. Expressive and sincere: can sound anxious and then firm and brave. Clear close-mic studio recording.",
+    "sample": "[worried] फिर वही आदमी... और अब तो रोज़ मैसेज भी आ रहे हैं। [firm] अब मैं डरूँगी नहीं।",
+    "prefer": [
+      "young",
+      "natural",
+      "expressive",
+      "conversational",
+      "sweet",
+      "sincere",
+      "emotional",
+      "clear",
+      "relatable"
+    ],
+    "avoid": [
+      "customer care",
+      "ivr",
+      "seductive",
+      "sexy",
+      "whisper",
+      "asmr",
+      "mythology",
+      "devotional",
+      "news",
+      "old",
+      "peruvian",
+      "angry"
+    ]
   }
 }

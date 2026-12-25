@@ -49,3 +49,11 @@ does not approve anything; the fact-checks and `engine.py check` are the gates.
 Run workflow → mode `batch`, count `2` → Run. Links appear in the run log and in `published/*/result.json`.
 
 **Test the token without posting:** same, with mode `check`.
+
+### Series title card (from EP 1, 2026-12-25 onward)
+Every MPU reel is an episode of the **AdalatIQ Awareness Series**.
+- Line `l01` is the hook: one punchy line of 2–4 seconds that grabs attention (story, not the law).
+- Add to script.json: `"series": {"name": "AdalatIQ Awareness Series", "ep": <story/series.json next_ep>, "after": "l01"}`.
+  `tighten` leaves a ~1 s silent gap after the hook; the renderer plays the series card there (wipe in, "EPISODE N" badge, wipe out) with its own whoosh + chime. The cover badge shows "EP N" automatically (leave `cover.ep` out).
+- The card is on screen only: the narrator does not say the episode number.
+- In the publish commit, bump `next_ep` in story/series.json by 1. Never reuse a number.

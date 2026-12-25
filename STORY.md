@@ -69,3 +69,6 @@ Copy `story/examples/ep02-galti-se-paise.json`. Keys:
 - ~140 spoken words; audio is played at 1.2x (script "speed", default 1.2) so reels land at 55–65 s. Mostly the narrator; other characters get 1–2 short lines.
 - Every legal claim must come from the carousel's fact-checked `post.json` (government sources). Nothing new.
 - Captions are Hinglish in Roman letters; the end card carries "Legal awareness, not legal advice."
+
+## Series card
+`"series": {"name", "ep", "after": "l01"}` inserts a ~1 s title card ("AdalatIQ Awareness Series · EPISODE N") right after the hook line, with a silent gap held for it in `tighten`, and sets the cover badge to EP N. See POSTING.md.

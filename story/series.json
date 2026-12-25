@@ -1,0 +1,5 @@
+{
+  "name": "AdalatIQ Awareness Series",
+  "next_ep": 1,
+  "note": "MPU copies {name, ep: next_ep, after: <hook line id>} into script.json as \"series\", and bumps next_ep by 1 in the same commit that publishes the reel. Reels before EP 1 (coins, UPI, stalking) are pilots."
+}

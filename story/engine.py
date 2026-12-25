@@ -38,6 +38,8 @@ def talkv(t): return 0.5 + 0.5 * math.sin(t * 24)
 def blinking(t, seed=0.0): return ((t + seed) % 3.1) < 0.12
 
 # ====================================================================== episode + timeline
+STING_GAP = 1.3   # seconds of source audio (≈1.08s at 1.2x) held after the hook for the series card
+
 class Episode:
     def __init__(self, d):
         self.dir = Path(d)
@@ -55,6 +57,13 @@ class Episode:
         for k, b in enumerate(bs):
             self.bstart.append(0.0 if k == 0 else self.lt[b["lines"][0]]["start"] - b.get("lead", 0.0))
         self.bend = self.bstart[1:] + [self.total]
+        self.sting = None
+        sr = self.script.get("series")
+        if sr and sr.get("after") in self.lt:
+            ids = [l["id"] for l in self.tl["lines"]]; i = ids.index(sr["after"])
+            t0 = self.lt[sr["after"]]["end"] + 0.03
+            t1 = self.tl["lines"][i + 1]["start"] - 0.03 if i + 1 < len(ids) else t0 + 1.0
+            self.sting = (t0, t1, sr.get("name", "AdalatIQ Awareness Series"), int(sr["ep"]))
 
     def speaking(self, who, t_abs):
         return self.mouth(who, t_abs) > 0.05
@@ -132,18 +141,20 @@ def tighten(ep):
     SR = 44100
     raw = np.frombuffer(subprocess.run(["ffmpeg", "-loglevel", "error", "-i", str(ep.dir / "voice.mp3"), "-ac", "1", "-ar", str(SR),
                                         "-f", "f32le", "-"], capture_output=True, check=True).stdout, np.float32)
-    out = [np.zeros(int(0.2 * SR), np.float32)]; cur = 0.2; lines = []; prev = None; pad = 0.04
+    out = [np.zeros(int(0.2 * SR), np.float32)]; cur = 0.2; lines = []; prev = None; prev_id = None; pad = 0.04
     for l in tm["lines"]:
         a, b = max(0, l["start"] - pad), min(len(raw) / SR, l["end"] + pad)
         if prev is not None:
-            g = 0.16 if l["speaker"] != prev else 0.06; out.append(np.zeros(int(g * SR), np.float32)); cur += g
+            g = 0.16 if l["speaker"] != prev else 0.06
+            if prev_id == ep.script.get("series", {}).get("after"): g = STING_GAP   # room for the series title card
+            out.append(np.zeros(int(g * SR), np.float32)); cur += g
         x = raw[int(a * SR): int(b * SR)].copy()
         x, tmap = squeeze_pauses(x, SR)
         f = int(0.01 * SR); x[:f] *= np.linspace(0, 1, f); x[-f:] *= np.linspace(1, 0, f)
         conv = lambda t_orig, a=a, cur=cur, tmap=tmap: cur + tmap(t_orig - a)
         lines.append({"id": l["id"], "speaker": l["speaker"], "text": l["text"], "start": conv(l["start"]), "end": conv(l["end"]),
                       "char_times": [conv(ct) for ct in l["char_times"]]})
-        out.append(x); cur += len(x) / SR; prev = l["speaker"]
+        out.append(x); cur += len(x) / SR; prev = l["speaker"]; prev_id = l["id"]
     tail = 1.4; out.append(np.zeros(int(tail * SR), np.float32))
     v = np.concatenate(out)
     speed = float(ep.script.get("speed", 1.2))      # default 1.2x (pitch unchanged); reels feel slow at 1.0
@@ -751,10 +762,36 @@ def render_beat_frame(c, ep, k, t):
             ELS[e["el"]](c, e, t, ctx)
     else:
         draw_layer(c, b, t, ctx)
+    if ep.sting: draw_sting(c, ep.sting, ep.bstart[k] + t)
     if k == 0: f = eio(prog(t, 0, 0.25))
     elif k == len(ep.script["beats"]) - 1: f = 1 - eio(prog(t, d - 0.6, 0.6))
     else: f = 1.0
     if f < 0.999: shape(c, RR(0, 0, W, H, 0), (0, 0, 0, int(255 * (1 - f))))
+
+def draw_sting(c, st, T):
+    """Series title card: navy panel wipes in from the right, badge pops, wipes out to the left."""
+    t0, t1, name, n = st
+    if not (t0 <= T <= t1): return
+    d = t1 - t0; u = T - t0; tin, tout = 0.16, 0.16
+    if u < tin: off = W * (1 - eio(u / tin))
+    elif u > d - tout: off = -W * eio((u - (d - tout)) / tout)
+    else: off = 0.0
+    c.save(); c.translate(off, 0)
+    shape(c, RR(-40, 0, W + 40, H, 0), NAVY)
+    for i in range(14):   # light rays
+        a0 = i * math.pi / 7 + u * 0.4
+        shape(c, PL([(540, 900), (540 + 1800 * math.cos(a0), 900 + 1800 * math.sin(a0)), (540 + 1800 * math.cos(a0 + 0.16), 900 + 1800 * math.sin(a0 + 0.16))]), (255, 255, 255, 14))
+    k1 = pop(T, t0 + 0.08); k2 = pop(T, t0 + 0.22)
+    lg = sprite("Adalat", 120, WHITE); iq = sprite("IQ", 120, GOLD)
+    gap = -34; wl = lg[1] + iq[1] + gap
+    draw_spr(c, lg, 540 - wl / 2 + lg[1] / 2, 620, k1); draw_spr(c, iq, 540 + wl / 2 - iq[1] / 2, 620, k1)
+    say(c, name.upper(), 540, 780, 56, k1, "plain_gold")
+    c.save(); c.translate(540, 1000); c.rotate(-0.04); c.scale(max(k2, 0.001), max(k2, 0.001))
+    shape(c, C.wP([(-300, -110), (300, -110), (300, 110), (-300, 110)], s=4), GOLD, INK, 8); c.restore()
+    draw_spr(c, sprite(f"EPISODE {n}", 110, NAVY), 540, 1000, k2, rot=-0.04)
+    for i, (sx, sy) in enumerate([(200, 1180), (880, 840), (860, 1180), (220, 840)]):
+        C.sparkle(c, sx, sy, 26 * pop(T, t0 + 0.3 + i * 0.05))
+    c.restore()
 
 def frame_to_img(s):
     s.flush(); a = np.ndarray((H, W, 4), np.uint8, buffer=s.get_data()); return Image.fromarray(a[..., [2, 1, 0]].copy())
@@ -817,7 +854,8 @@ def cover(ep):
     say(c, cv["tag"], 540, 330, 58, 1.0, "red", rot=-0.02)
     say(c, cv["title1"], 540, 470, 112, 1.0, "plain")
     say(c, cv["title2"], 540, 610, 150, 1.0, "plain_gold", rot=-0.02)
-    if cv.get("ep"): say(c, cv["ep"], 200, 1640, 50, 1.0, "gold", rot=-0.04, pad=(26, 10))
+    badge = f'EP {ep.script["series"]["ep"]}' if ep.script.get("series") else cv.get("ep")
+    if badge: say(c, badge, 200, 1640, 50, 1.0, "gold", rot=-0.04, pad=(26, 10))
     aw = sprite("Adalat", 64, WHITE, PB, 7)[1]; iw = sprite("IQ", 64, GOLD, PB, 7)[1]; x0 = 720 - (aw + iw - 34) / 2
     draw_spr(c, sprite("Adalat", 64, WHITE, PB, 7), x0 + aw / 2, 1640); draw_spr(c, sprite("IQ", 64, GOLD, PB, 7), x0 + aw - 34 + iw / 2, 1640)
     im = frame_to_img(s); im.save(ep.dir / "cover.jpg", quality=92)

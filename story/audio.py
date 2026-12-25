@@ -172,6 +172,9 @@ def build_bed(ep, out):
         layers = [b] + ([b["split"]["top"], b["split"]["bottom"]] if "split" in b else [])
         for L in layers:
             for e in L.get("elements", []): element_sfx(M, ep, k, e)
+    if getattr(ep, "sting", None):   # series card: whoosh in, chime, whoosh out
+        t0, t1 = ep.sting[0], ep.sting[1]
+        whoosh(M, t0 - 0.05, 0.3, 0.2); chime_up(M, t0 + 0.2, 0.2); ding(M, t0 + 0.24, 91, 0.22); whoosh(M, t1 - 0.2, 0.3, 0.16)
     v = _load(ep.dir / "voice_tight.wav")
     env = np.convolve(np.abs(v), np.ones(int(0.03 * SR)) / int(0.03 * SR), "same"); act = (env > 0.01).astype(np.float64)
     a1, a2 = 1 - np.exp(-1 / (0.05 * SR)), 1 - np.exp(-1 / (0.4 * SR))
@@ -185,6 +188,9 @@ def build_bed(ep, out):
         wf.setnchannels(2); wf.setsampwidth(2); wf.setframerate(SR); wf.writeframes((mix * 32767).astype(np.int16).tobytes())
 
 def voice_over_bed(ep):
+    if getattr(ep, "sting", None):   # series card: whoosh in, chime, whoosh out
+        t0, t1 = ep.sting[0], ep.sting[1]
+        whoosh(M, t0 - 0.05, 0.3, 0.2); chime_up(M, t0 + 0.2, 0.2); ding(M, t0 + 0.24, 91, 0.22); whoosh(M, t1 - 0.2, 0.3, 0.16)
     v = _load(ep.dir / "voice_tight.wav"); b = _load(ep.dir / "bed.wav") * 0.55
     n = min(len(v), len(b)); v, b = v[:n], b[:n]
     act = np.convolve(np.abs(v), np.ones(2048) / 2048, "same") > 0.01

@@ -57,9 +57,24 @@ class Episode:
         self.bend = self.bstart[1:] + [self.total]
 
     def speaking(self, who, t_abs):
-        for l in self.tl["lines"]:
-            if l["speaker"] == who and l["start"] <= t_abs <= l["end"]: return True
-        return False
+        return self.mouth(who, t_abs) > 0.05
+
+    def mouth(self, who, t_abs):
+        """0..1 mouth opening for `who`: only while one of their lines plays AND the voice is audible."""
+        if not any(l["speaker"] == who and l["start"] - 0.02 <= t_abs <= l["end"] + 0.02 for l in self.tl["lines"]): return 0.0
+        if not hasattr(self, "_env"):
+            p = self.dir / "voice_tight.wav"
+            if not p.exists(): self._env = None
+            else:
+                a = np.frombuffer(subprocess.run(["ffmpeg", "-loglevel", "error", "-i", str(p), "-ac", "1", "-ar", "8000", "-f", "f32le", "-"],
+                                                 capture_output=True, check=True).stdout, np.float32)
+                n = len(a) // 80; e = np.sqrt(np.mean(a[: n * 80].reshape(n, 80) ** 2, axis=1))   # 100 Hz envelope
+                self._env = e / (np.percentile(e[e > 0], 95) + 1e-9) if (e > 0).any() else e
+        if self._env is None: return 0.6
+        i = int(t_abs * 100)
+        if i < 0 or i >= len(self._env): return 0.0
+        v = float(self._env[i])
+        return 0.0 if v < 0.12 else min(1.0, v * 1.3)
 
     def cue(self, c, k, missing=None):
         """Resolve a cue to seconds relative to beat k's start."""
@@ -81,22 +96,53 @@ class Episode:
         else: t = l["start"]
         return t - b0 + c.get("offset", 0.0)
 
+def squeeze_pauses(x, SR, min_gap=0.2, keep=0.09, rel_db=-38.0):
+    """Shrink silences longer than min_gap inside a line to `keep` seconds. Returns (audio, time_map)."""
+    hop = int(0.01 * SR); n = len(x) // hop
+    if n < 10: return x, (lambda t: t)
+    rms = np.sqrt(np.mean(x[: n * hop].reshape(n, hop) ** 2, axis=1) + 1e-12)
+    thr = rms.max() * 10 ** (rel_db / 20)
+    quiet = rms < thr
+    cuts = []; i = 0                                   # (start_sample, end_sample) to remove
+    while i < n:
+        if quiet[i]:
+            j = i
+            while j < n and quiet[j]: j += 1
+            if (j - i) * 0.01 > min_gap and i > 0 and j < n:
+                keep_h = keep / 2
+                cuts.append((int((i * 0.01 + keep_h) * SR), int((j * 0.01 - keep_h) * SR)))
+            i = j
+        else: i += 1
+    if not cuts: return x, (lambda t: t)
+    parts, last = [], 0
+    for a, b in cuts: parts.append(x[last:a]); last = b
+    parts.append(x[last:])
+    removed = [(a / SR, (b - a) / SR) for a, b in cuts]
+    def tmap(t):
+        d = 0.0
+        for a, r in removed:
+            if t >= a + r: d += r
+            elif t > a: d += t - a
+        return t - d
+    return np.concatenate(parts), tmap
+
 def tighten(ep):
     """Cut the ElevenLabs audio into lines, shrink gaps, and write timeline.json + voice_tight.wav."""
     tm = json.loads((ep.dir / "timings.json").read_text())
     SR = 44100
     raw = np.frombuffer(subprocess.run(["ffmpeg", "-loglevel", "error", "-i", str(ep.dir / "voice.mp3"), "-ac", "1", "-ar", str(SR),
                                         "-f", "f32le", "-"], capture_output=True, check=True).stdout, np.float32)
-    out = [np.zeros(int(0.25 * SR), np.float32)]; cur = 0.25; lines = []; prev = None; pad = 0.05
+    out = [np.zeros(int(0.2 * SR), np.float32)]; cur = 0.2; lines = []; prev = None; pad = 0.04
     for l in tm["lines"]:
         a, b = max(0, l["start"] - pad), min(len(raw) / SR, l["end"] + pad)
         if prev is not None:
-            g = 0.32 if l["speaker"] != prev else 0.16; out.append(np.zeros(int(g * SR), np.float32)); cur += g
+            g = 0.16 if l["speaker"] != prev else 0.06; out.append(np.zeros(int(g * SR), np.float32)); cur += g
         x = raw[int(a * SR): int(b * SR)].copy()
+        x, tmap = squeeze_pauses(x, SR)
         f = int(0.01 * SR); x[:f] *= np.linspace(0, 1, f); x[-f:] *= np.linspace(1, 0, f)
-        shift = cur - a
-        lines.append({"id": l["id"], "speaker": l["speaker"], "text": l["text"], "start": l["start"] + shift, "end": l["end"] + shift,
-                      "char_times": [ct + shift for ct in l["char_times"]]})
+        conv = lambda t_orig, a=a, cur=cur, tmap=tmap: cur + tmap(t_orig - a)
+        lines.append({"id": l["id"], "speaker": l["speaker"], "text": l["text"], "start": conv(l["start"]), "end": conv(l["end"]),
+                      "char_times": [conv(ct) for ct in l["char_times"]]})
         out.append(x); cur += len(x) / SR; prev = l["speaker"]
     tail = 1.4; out.append(np.zeros(int(tail * SR), np.float32))
     v = np.concatenate(out)
@@ -409,7 +455,7 @@ def el_char(c, e, t, ctx):
         dx, dy = {"bottom": (0, 700), "left": (-700, 0), "right": (700, 0), "top": (0, -900)}[ent.get("from", "bottom")]
         x += dx * (1 - k); y += dy * (1 - k)
     if "until" in e and t > cue(e["until"]): return
-    talk = talkv(t) if ctx["ep"].speaking(e["who"], ctx["b0"] + t) and not e.get("mute") else 0.0
+    talk = 0.0 if e.get("mute") else ctx["ep"].mouth(e["who"], ctx["b0"] + t) * (0.75 + 0.25 * math.sin(t * 30))
     kw = {}
     mood = tl_value(e.get("mood"), t, cue, "neutral"); pose = tl_value(e.get("pose"), t, cue, "idle")
     hop = abs(wave(t, 1.6, e["hop"])) if e.get("hop") else 0
@@ -454,7 +500,7 @@ def el_doc(c, e, t, ctx):
             say(c, st["text"], x + 20, y + 10, st.get("size", 200), ks * (1.6 - 0.6 * clamp(ks)), st.get("style", "red"), rot=-0.12, pad=(50, 24))
 
 def el_icon(c, e, t, ctx):
-    icon(c, e["kind"], e.get("x", 800), e.get("y", 1180), pop(t, ctx["cue"](e.get("at", 0))) * e.get("s", 1.0), e.get("label"))
+    icon(c, e["kind"], e.get("x", 800), e.get("y", 1180) + 8 * math.sin(t * 2.0), pop(t, ctx["cue"](e.get("at", 0))) * e.get("s", 1.0), e.get("label"))
 
 def el_bubble(c, e, t, ctx):
     cue = ctx["cue"]; k = pop(t, cue(e.get("at", 0)))
@@ -540,21 +586,39 @@ def el_counter(c, e, t, ctx):
         draw_spr(c, sprite(e["sign"], 46, WHITE, PB, 6), x, y + 80)
 
 def el_coin(c, e, t, ctx):
-    """₹10 bimetal coin: {x, y, r, at, spin (s), label, symbol (bool), stamp {text, at}}."""
-    cue = ctx["cue"]; k = pop(t, cue(e.get("at", 0)))
+    """₹10 bimetal coin: {x, y, r, at, label, symbol, spin_at: [cues], stamp {text, at}}.
+    Spins (3D flip) and glints at 'at' and at every spin_at cue (e.g. when the narration mentions the coin)."""
+    cue = ctx["cue"]; t0 = cue(e.get("at", 0)); k = pop(t, t0)
     if k <= 0.01: return
-    x, y, r = e.get("x", 540), e.get("y", 880), e.get("r", 220) * k
-    sx = abs(math.cos(max(0.0, e.get("spin", 0) - t) * 7)) if t < e.get("spin", 0) else 1.0
-    sx = max(0.12, sx)
-    c.save(); c.translate(x, y); c.scale(sx, 1.0)
-    shape(c, C.wE(0, 0, r, r, s=1), (236, 196, 90), INK, 8)
-    shape(c, C.wE(0, 0, r * 0.68, r * 0.68, s=2), (214, 214, 222), INK, 6)
+    spins = [t0] + [cue(x) for x in e.get("spin_at", [])]
+    sx, glint = 1.0, -1.0
+    for ts in spins:
+        dt = t - ts
+        if 0 <= dt < 0.9: sx = math.cos(eio(dt / 0.9) * 2 * math.pi)          # one full flip
+        if 0.5 <= dt < 1.3: glint = (dt - 0.5) / 0.8                             # light sweep after the flip
+    if glint < 0:                                                               # occasional idle glint
+        ph = (t + e.get("x", 0) * 0.001) % 3.2
+        if ph < 0.8: glint = ph / 0.8
+    x = e.get("x", 540); y = e.get("y", 880) + 10 * math.sin(t * 2.2 + x * 0.01); r = e.get("r", 220) * k
+    face = abs(sx) > 0.35; sxa = max(0.08, abs(sx))
+    c.save(); c.translate(x, y); c.rotate(0.05 * math.sin(t * 1.7)); c.scale(sxa, 1.0)
+    shape(c, C.wE(0, 0, r, r, s=1), (236, 196, 90) if face else (200, 160, 70), INK, 8)
+    shape(c, C.wE(0, 0, r * 0.68, r * 0.68, s=2), (214, 214, 222) if face else (190, 150, 66), INK, 6)
     for i in range(24):
         a = i / 24 * 2 * math.pi; shape(c, LINE([(r * 0.82 * math.cos(a), r * 0.82 * math.sin(a)), (r * 0.92 * math.cos(a), r * 0.92 * math.sin(a))]), None, (190, 150, 60), 4)
+    if 0 <= glint <= 1:                                                         # diagonal shine band, clipped to the coin
+        c.save(); c.arc(0, 0, r * 0.97, 0, 2 * math.pi); c.clip()
+        gx = -r * 1.6 + glint * r * 3.2
+        shape(c, PL([(gx - r * 0.18, -r * 1.2), (gx + r * 0.18, -r * 1.2), (gx + r * 0.18 - r * 0.7, r * 1.2), (gx - r * 0.18 - r * 0.7, r * 1.2)]), (255, 255, 255, 150))
+        c.restore()
     c.restore()
-    if sx > 0.5:
-        draw_spr(c, sprite(e.get("label", "10"), int(r * 0.55) or 1, (90, 90, 100)), x, y + r * 0.06, sx * k / max(k, 0.01))
-        if e.get("symbol", True): draw_spr(c, sprite("₹", int(r * 0.3) or 1, (90, 90, 100)), x, y - r * 0.42, sx)
+    if face:
+        draw_spr(c, sprite(e.get("label", "10"), max(1, int(r * 0.55)), (90, 90, 100)), x, y + r * 0.06, sxa)
+        if e.get("symbol", True): draw_spr(c, sprite("₹", max(1, int(r * 0.3)), (90, 90, 100)), x, y - r * 0.42, sxa)
+    for i in range(3):                                                          # twinkles
+        ph = (t * 0.9 + i * 0.37) % 1.0
+        if ph < 0.5:
+            a = i * 2.1 + 0.6; C.sparkle(c, x + math.cos(a) * r * 1.15, y + math.sin(a) * r * 1.15, 14 * math.sin(ph / 0.5 * math.pi) + 2)
     st = e.get("stamp")
     if st and t >= cue(st["at"]):
         ks = pop(t, cue(st["at"]), 0.25)
@@ -643,8 +707,8 @@ def punch(layer, t, cue):
         else: continue
         try: dt = t - cue(tc)
         except Exception: continue
-        if 0 <= dt < 0.4: b = max(b, math.sin(dt / 0.4 * math.pi) * (1 - dt / 0.4))
-    return 1 + 0.05 * b
+        if 0 <= dt < 0.6: b = max(b, math.sin(dt / 0.6 * math.pi) ** 2)
+    return 1 + 0.025 * b
 
 def draw_layer(c, layer, t, ctx, clip=None):
     cue = ctx["cue"]
@@ -670,8 +734,8 @@ def render_beat_frame(c, ep, k, t):
     b = ep.script["beats"][k]; d = ep.bend[k] - ep.bstart[k]
     ctx = {"ep": ep, "k": k, "b0": ep.bstart[k], "d": d, "cue": lambda x, k=k: ep.cue(x, k)}
     C.BOIL[0] = math.floor((ep.bstart[k] + t) * 8) * 1.7
-    if k > 0 and t < 0.22:          # punch-in on every cut
-        sc = 1 + 0.12 * (1 - eo(t / 0.22))
+    if k > 0 and t < 0.4:           # gentle eased zoom-in on every cut
+        sc = 1 + 0.06 * (1 - eio(t / 0.4))
         c.translate(W / 2, H / 2); c.scale(sc, sc); c.translate(-W / 2, -H / 2)
     if "split" in b:
         draw_layer(c, b["split"]["top"], t, ctx, clip=(0, 0, W, 960))

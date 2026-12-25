@@ -103,7 +103,6 @@
      "y": 900,
      "r": 260,
      "at": 0,
-     "spin": 1.2,
      "stamp": {
       "text": "NAHI CHALEGA!",
       "at": {
@@ -112,7 +111,14 @@
        "offset": 0.0
       },
       "size": 110
-     }
+     },
+     "spin_at": [
+      {
+       "line": "l01",
+       "word": "सिक्का",
+       "offset": 0.0
+      }
+     ]
     },
     {
      "el": "caption",
@@ -316,7 +322,14 @@
       "word": "रुपये के निशान",
       "offset": 0.0
      },
-     "symbol": true
+     "symbol": true,
+     "spin_at": [
+      {
+       "line": "l05",
+       "word": "सारे सिक्के",
+       "offset": 0.0
+      }
+     ]
     },
     {
      "el": "coin",
@@ -328,7 +341,14 @@
       "word": "बिना निशान",
       "offset": 0.0
      },
-     "symbol": false
+     "symbol": false,
+     "spin_at": [
+      {
+       "line": "l05",
+       "word": "सारे सिक्के",
+       "offset": 0.0
+      }
+     ]
     },
     {
      "el": "rule",
@@ -427,7 +447,14 @@
       "word": "एक रुपये",
       "offset": 0.0
      },
-     "label": "1"
+     "label": "1",
+     "spin_at": [
+      {
+       "line": "l07",
+       "word": "सिक्के",
+       "offset": 0.0
+      }
+     ]
     },
     {
      "el": "coin",
@@ -439,7 +466,14 @@
       "word": "एक रुपये",
       "offset": 0.2
      },
-     "label": "5"
+     "label": "5",
+     "spin_at": [
+      {
+       "line": "l07",
+       "word": "सिक्के",
+       "offset": 0.0
+      }
+     ]
     },
     {
      "el": "coin",
@@ -451,7 +485,14 @@
       "word": "एक रुपये",
       "offset": 0.4
      },
-     "label": "10"
+     "label": "10",
+     "spin_at": [
+      {
+       "line": "l07",
+       "word": "सिक्के",
+       "offset": 0.0
+      }
+     ]
     },
     {
      "el": "rule",
@@ -502,7 +543,14 @@
       "line": "l08",
       "word": "सिक्के",
       "offset": 0.0
-     }
+     },
+     "spin_at": [
+      {
+       "line": "l08",
+       "word": "सिक्के",
+       "offset": 0.0
+      }
+     ]
     },
     {
      "el": "rule",
@@ -674,7 +722,14 @@
      "at": {
       "line": "l11",
       "offset": 0.6
-     }
+     },
+     "spin_at": [
+      {
+       "line": "l11",
+       "word": "सिक्का",
+       "offset": 0.0
+      }
+     ]
     },
     {
      "el": "caption",

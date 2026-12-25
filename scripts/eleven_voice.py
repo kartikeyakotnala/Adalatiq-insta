@@ -185,6 +185,8 @@ def main(ep_dir):
                 print(f"{model} refused ({e}); retrying with eleven_v3"); model = "eleven_v3"; r = dialogue(inputs, model)
             else: raise
         part = ep / f"voice_part{n}.mp3"; part.write_bytes(base64.b64decode(r["audio_base64"])); parts.append(part)
+        # keep the raw response (minus audio) so a later failure never wastes the credits just spent
+        (ep / f"voice_part{n}.json").write_text(json.dumps({k: v for k, v in r.items() if k != "audio_base64"}, ensure_ascii=False))
         al = r.get("alignment") or r.get("normalized_alignment") or {}
         chars, starts = al.get("characters", []), al.get("character_start_times_seconds", [])
         for i, l in enumerate(group):
@@ -195,8 +197,12 @@ def main(ep_dir):
             ct = char_times_for(l["text"], chars[cs:ce], starts[cs:ce], a)
             timings.append({"id": l["id"], "speaker": l["speaker"], "text": l["text"], "start": a + offset, "end": b + offset,
                             "char_times": [t + offset for t in ct]})
-        dur = float(subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", str(part)],
-                                   capture_output=True, text=True).stdout.strip())
+        try:
+            dur = float(subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", str(part)],
+                                       capture_output=True, text=True).stdout.strip())
+        except (OSError, ValueError):
+            ends = al.get("character_end_times_seconds") or [max(s["end_time_seconds"] for s in r["voice_segments"])]
+            dur = max(ends) + 0.3
         offset += dur
     if len(parts) == 1: parts[0].rename(ep / "voice.mp3")
     else:

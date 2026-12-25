@@ -1,0 +1,10 @@
+{
+  "ok": true,
+  "problems": [],
+  "warnings": [
+    "beat 1: caption \"\"SIKKA BAND HO GAYA!\"\" shrunk to fit",
+    "beat 6: caption \"1. BANK NE MANA KIYA? SHIKAYAT\" shrunk to fit",
+    "duration 71.2s is long for a reel (aim ≤ 65s)"
+  ],
+  "duration": 71.16
+}

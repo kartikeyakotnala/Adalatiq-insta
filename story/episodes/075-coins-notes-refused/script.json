@@ -217,7 +217,7 @@
     },
     {
      "el": "caption",
-     "text": "BAND??!",
+     "text": "BAND?!",
      "at": {
       "line": "l03"
      },
@@ -333,11 +333,12 @@
     {
      "el": "char",
      "who": "nyaya",
-     "x": 190,
-     "y": 1660,
-     "s": 0.6,
+     "x": 880,
+     "y": 1760,
+     "s": 0.55,
      "pose": "point",
-     "mood": "smile"
+     "mood": "smile",
+     "flip": true
     },
     {
      "el": "rule",
@@ -370,8 +371,8 @@
      "at": {
       "line": "l06"
      },
-     "y": 1450,
-     "size": 70,
+     "y": 1390,
+     "size": 64,
      "style": "navy",
      "rot": -0.02
     }
@@ -595,9 +596,9 @@
        "line": "l11"
       },
       [
-       640,
+       560,
        1020,
-       1.2
+       1.15
       ]
      ]
     ]
@@ -780,5 +781,6 @@
   "report": "story/episodes/075-coins-notes-refused/factcheck.md",
   "checked": "2026-12-25",
   "fixes": "l09 now says 'बैंक मना करे' (Ombudsman covers banks only); लोकपाल -> ओम्बड्समैन; l13 बताइए"
- }
+ },
+ "speed": 1.08
 }

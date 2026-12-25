@@ -202,6 +202,9 @@ def main():
         print(f"OK: token works for Instagram @{username} (account ID {ig_id}).")
         print(f"Posts published via API in the last 24h: {limit.get('quota_usage')} "
               f"(limit {limit.get('config', {}).get('quota_total')}).")
+        recent = api("GET", f"{ig_id}/media", fields="timestamp,media_product_type,permalink,caption", limit=4).get("data", [])
+        for m in recent:
+            print(f"Recent: {m.get('timestamp')} {m.get('media_product_type')} {m.get('permalink')} | {(m.get('caption') or '')[:60]!r}")
         queued = sorted(p.name for p in QUEUE.iterdir() if p.is_dir())
         print(f"Queued posts: {len(queued)}" + ("".join(f"\n  - {q}" for q in queued)))
         return

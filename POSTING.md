@@ -29,7 +29,9 @@ does not approve anything; the fact-checks and `engine.py check` are the gates.
    script.json and re-check; then `render <ep>`, `cover <ep>`, `check <ep>` (must print "ok": true).
 6. Copy `reel.mp4`, `cover.jpg`, `reel_caption.txt` and `script.json` (renamed `story.json`) into the queue folder,
    commit, push, and publish that one folder (count=1). The job posts the carousel, then the story reel with its cover.
-7. Report both Instagram links. If the reel could not be made after two tries (e.g. the ElevenLabs secret is
+7. Report both Instagram links. If the run fails after the carousel went live (check mode now lists the latest
+   posts), post only the reel: `-f 'inputs[mode]=reel' -f 'inputs[folder]=<queue folder>' -f 'inputs[carousel_link]=<link>'`.
+   Never re-run batch for a folder whose carousel is already live. If the reel could not be made after two tries (e.g. the ElevenLabs secret is
    missing or out of credits), post the carousel alone and say why.
 
 **For Claude (when the owner asks to post):**

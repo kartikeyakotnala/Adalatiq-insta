@@ -1,0 +1,7 @@
+{
+  "_note": "Recurring cast. eleven_voice.py looks each voice up by name in the ElevenLabs account and, if it is missing, designs it from the description and saves it. Episodes can add new characters in script.json under \"voices\".",
+  "nyaya":   {"name": "Nyaya",   "design": "A warm, confident young Indian woman in her late 20s, the friendly narrator of a legal-awareness reel. Clear, expressive Hindi and Hinglish with a neutral North Indian accent, smooth and trustworthy like a popular Instagram explainer, close-mic studio quality."},
+  "rahul":   {"name": "Rahul",   "design": "A young Indian man in his mid-20s from North India, speaking casual Hinglish with a natural Delhi accent. Friendly, slightly nervous, expressive everyday middle-class guy. Clear close-mic studio recording, medium pitch, conversational pace."},
+  "scammer": {"name": "Scammer", "design": "An Indian man in his 30s, overly polite and fake-sweet, slightly fast, pleading tone like a call-centre caller. Hindi with a North Indian accent, clear studio recording."},
+  "sharma":  {"name": "Sharma ji", "design": "An Indian man in his early 60s, a smug North Indian landlord. Deep, slightly husky voice with a thick Hindi accent, slow and lazy delivery, sounds pleased with himself. Comedic uncle character, clear studio recording."}
+}

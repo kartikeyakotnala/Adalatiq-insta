@@ -1,0 +1,35 @@
+name: Story reel voice
+
+on:
+  workflow_dispatch:
+    inputs:
+      episode:
+        description: "Episode folder, e.g. story/episodes/ep03-fake-courier"
+        required: true
+
+permissions:
+  contents: write
+
+concurrency:
+  group: story-voice
+  cancel-in-progress: false
+
+jobs:
+  voice:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          ref: main
+      - name: Generate the voice track with ElevenLabs
+        env:
+          ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
+        run: python3 scripts/eleven_voice.py "${{ github.event.inputs.episode }}"
+      - name: Save the audio and timings
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add "${{ github.event.inputs.episode }}" story/voices.lock.json
+          git commit -m "Voice for ${{ github.event.inputs.episode }}" || exit 0
+          for i in 1 2 3; do git pull --rebase -q origin main && git push && break; sleep 5; done

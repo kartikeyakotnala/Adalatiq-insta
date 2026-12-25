@@ -118,10 +118,12 @@ def wait_ready(container_id, tries=30, soft=False):
     sys.exit(msg)
 
 
-def publish_reel(ig_id, base, caption):
-    """Post reel.mp4 as a Reel (also shown in the feed). Returns (media_id, permalink); raises ApiError on failure."""
+def publish_reel(ig_id, base, caption, cover=False):
+    """Post reel.mp4 as a Reel (also shown in the feed). Returns (media_id, permalink); raises ApiError on failure.
+    cover=True uses cover.jpg from the same folder as the Reels-tab cover."""
+    extra = {"cover_url": f"{base}/cover.jpg"} if cover else {}
     c = api("POST", f"{ig_id}/media", soft=True, media_type="REELS", video_url=f"{base}/reel.mp4",
-            caption=caption, share_to_feed="true")["id"]
+            caption=caption, share_to_feed="true", **extra)["id"]
     wait_ready(c, tries=72, soft=True)          # videos take longer to process (up to ~6 min)
     media_id = api("POST", f"{ig_id}/media_publish", soft=True, creation_id=c)["id"]
     return media_id, api("GET", media_id, soft=True, fields="permalink").get("permalink")
@@ -150,9 +152,13 @@ def publish(ig_id, folder):
     link = api("GET", media_id, fields="permalink").get("permalink")
     print(f"Published {folder.name}: {link}")
     result = {"media_id": media_id, "permalink": link, "published_at": datetime.now(IST).isoformat()}
-    if (folder / "reel.mp4").exists() and os.environ.get("POST_REELS", "false").lower() == "true":
+    # Story reels (folders with story.json, made by story/engine.py) always post; the older slide-based
+    # Reels only post when POST_REELS is "true".
+    story = (folder / "story.json").exists()
+    if (folder / "reel.mp4").exists() and (story or os.environ.get("POST_REELS", "false").lower() == "true"):
+        reel_caption = (folder / "reel_caption.txt").read_text(encoding="utf-8") if (folder / "reel_caption.txt").exists() else caption
         try:
-            reel_id, reel_link = publish_reel(ig_id, base, caption)
+            reel_id, reel_link = publish_reel(ig_id, base, reel_caption, cover=(folder / "cover.jpg").exists())
             result.update(reel_id=reel_id, reel_permalink=reel_link)
             print(f"Published reel {folder.name}: {reel_link}")
         except ApiError as err:            # the carousel is already live; don't fail the whole run

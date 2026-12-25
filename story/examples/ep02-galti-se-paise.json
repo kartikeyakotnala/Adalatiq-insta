@@ -1,0 +1,1240 @@
+{
+ "id": "test-ep02",
+ "title": "Paisa aaya hi nahi tha! (engine test)",
+ "lines": [
+  {
+   "id": "l00",
+   "speaker": "nyaya",
+   "text": "राहुल के अकाउंट में पाँच हज़ार आए... और दस मिनट में उसके अपने पाँच हज़ार गायब हो गए। जबकि पैसा कभी आया ही नहीं था!"
+  },
+  {
+   "id": "l01",
+   "speaker": "nyaya",
+   "text": "ये कैसे हुआ?"
+  },
+  {
+   "id": "l02",
+   "speaker": "nyaya",
+   "text": "और आपके साथ ना हो, उसके लिए क्या करें?"
+  },
+  {
+   "id": "l03",
+   "speaker": "nyaya",
+   "text": "आइए समझाती हूँ।"
+  },
+  {
+   "id": "l04",
+   "speaker": "nyaya",
+   "text": "रात के दस बजे।"
+  },
+  {
+   "id": "l05",
+   "speaker": "nyaya",
+   "text": "फ़ोन पर मैसेज आया —"
+  },
+  {
+   "id": "l06",
+   "speaker": "nyaya",
+   "text": "\"आपके अकाउंट में पाँच हज़ार रुपये क्रेडिट हुए।\""
+  },
+  {
+   "id": "l07",
+   "speaker": "nyaya",
+   "text": "दो मिनट बाद..."
+  },
+  {
+   "id": "l08",
+   "speaker": "nyaya",
+   "text": "कॉल।"
+  },
+  {
+   "id": "l09",
+   "speaker": "scammer",
+   "text": "भैया, गलती से आपके नंबर पर पाँच हज़ार चले गए... बेटी की फ़ीस के पैसे थे, प्लीज़ वापस कर दो!"
+  },
+  {
+   "id": "l10",
+   "speaker": "nyaya",
+   "text": "राहुल अच्छा लड़का है,"
+  },
+  {
+   "id": "l11",
+   "speaker": "nyaya",
+   "text": "उसने तुरंत पैसे लौटा दिए।"
+  },
+  {
+   "id": "l12",
+   "speaker": "nyaya",
+   "text": "पर वो मैसेज बैंक का नहीं था... नकली था।"
+  },
+  {
+   "id": "l13",
+   "speaker": "nyaya",
+   "text": "पहली बात —"
+  },
+  {
+   "id": "l14",
+   "speaker": "nyaya",
+   "text": "मैसेज पर नहीं, अपने बैंक ऐप में बैलेंस चेक करो।"
+  },
+  {
+   "id": "l15",
+   "speaker": "nyaya",
+   "text": "दूसरी बात —"
+  },
+  {
+   "id": "l16",
+   "speaker": "nyaya",
+   "text": "पैसे लेने के लिए UPI पिन कभी नहीं लगता।"
+  },
+  {
+   "id": "l17",
+   "speaker": "nyaya",
+   "text": "पिन माँगा, मतलब पैसा जा रहा है।"
+  },
+  {
+   "id": "l18",
+   "speaker": "nyaya",
+   "text": "तीसरी बात —"
+  },
+  {
+   "id": "l19",
+   "speaker": "nyaya",
+   "text": "अगर सच में गलती से पैसे आए हैं, तो खुद मत लौटाओ।"
+  },
+  {
+   "id": "l20",
+   "speaker": "nyaya",
+   "text": "सामने वाले से कहो, अपने बैंक से शिकायत करे।"
+  },
+  {
+   "id": "l21",
+   "speaker": "nyaya",
+   "text": "और अगर धोखा हो गया — तो तुरंत वन-नाइन-थ्री-ज़ीरो पर कॉल करो,"
+  },
+  {
+   "id": "l22",
+   "speaker": "nyaya",
+   "text": "या साइबरक्राइम डॉट जीओवी डॉट इन पर शिकायत करो। पहला घंटा सबसे कीमती है।"
+  },
+  {
+   "id": "l23",
+   "speaker": "rahul",
+   "text": "अब मैं मैसेज नहीं, बैंक ऐप देखता हूँ!"
+  },
+  {
+   "id": "l24",
+   "speaker": "nyaya",
+   "text": "ऐसे ही अपने हक़ जानने के लिए —"
+  },
+  {
+   "id": "l25",
+   "speaker": "nyaya",
+   "text": "AdalatIQ डॉट कॉम।"
+  },
+  {
+   "id": "l26",
+   "speaker": "nyaya",
+   "text": "फ्री, किसी भी भाषा में। आपके पास भी ऐसा कॉल आया है? कमेंट में बताओ!"
+  }
+ ],
+ "beats": [
+  {
+   "lines": [
+    "l00"
+   ],
+   "bg": "peach",
+   "music": "playful",
+   "cam": {
+    "from": [
+     540,
+     900,
+     1.0
+    ],
+    "to": [
+     540,
+     900,
+     1.06
+    ]
+   },
+   "shake": [
+    {
+     "line": "l00",
+     "word": "गायब",
+     "offset": 0.0
+    }
+   ],
+   "elements": [
+    {
+     "el": "phone",
+     "x": 540,
+     "y": 850,
+     "s": 1.12,
+     "screen": {
+      "kind": "balance",
+      "from": 5000,
+      "to": 0,
+      "sub": "+ ₹5,000 credited",
+      "change": {
+       "line": "l00",
+       "word": "दस मिनट",
+       "offset": 0.0
+      },
+      "change_dur": 1.0
+     }
+    },
+    {
+     "el": "char",
+     "who": "rahul",
+     "x": 880,
+     "y": 1990,
+     "s": 0.75,
+     "mood": "shock",
+     "enter": {
+      "from": "bottom",
+      "at": {
+       "line": "l00",
+       "word": "जबकि",
+       "offset": 0.0
+      }
+     }
+    },
+    {
+     "el": "caption",
+     "text": "₹5,000 GAYAB!",
+     "at": {
+      "line": "l00",
+      "word": "गायब",
+      "offset": 0.0
+     },
+     "y": 1440,
+     "size": 96,
+     "style": "red",
+     "rot": -0.04
+    },
+    {
+     "el": "caption",
+     "text": "PAISA AAYA HI\nNAHI THA!",
+     "at": {
+      "line": "l00",
+      "word": "पैसा कभी",
+      "offset": 0.0
+     },
+     "y": 260,
+     "size": 84,
+     "style": "gold",
+     "rot": 0.03
+    }
+   ]
+  },
+  {
+   "lines": [
+    "l01",
+    "l02",
+    "l03"
+   ],
+   "bg": "day",
+   "cam": {
+    "from": [
+     540,
+     1100,
+     1.0
+    ],
+    "to": [
+     540,
+     980,
+     1.32
+    ]
+   },
+   "elements": [
+    {
+     "el": "char",
+     "who": "rahul",
+     "x": 540,
+     "y": 1500,
+     "s": 1.25,
+     "mood": [
+      [
+       0,
+       "shock"
+      ],
+      [
+       {
+        "line": "l03"
+       },
+       "neutral"
+      ]
+     ]
+    },
+    {
+     "el": "fx",
+     "kind": "qmarks",
+     "x": 540,
+     "y": 800,
+     "at": 0.15
+    },
+    {
+     "el": "caption",
+     "text": "KAISE?",
+     "at": {
+      "line": "l01"
+     },
+     "y": 300,
+     "size": 150,
+     "style": "plain_gold"
+    },
+    {
+     "el": "caption",
+     "text": "Aur bachein kaise?",
+     "at": {
+      "line": "l02",
+      "word": "उसके",
+      "offset": 0.0
+     },
+     "y": 450,
+     "size": 60
+    },
+    {
+     "el": "caption",
+     "text": "AAIYE SAMJHATA HOON",
+     "at": {
+      "line": "l03"
+     },
+     "y": 1600,
+     "size": 70,
+     "style": "gold"
+    },
+    {
+     "el": "rewind",
+     "dur": 0.45
+    }
+   ]
+  },
+  {
+   "lines": [
+    "l04"
+   ],
+   "bg": "room",
+   "music": "tense",
+   "cam": {
+    "from": [
+     480,
+     1000,
+     1.12
+    ],
+    "to": [
+     600,
+     1000,
+     1.12
+    ]
+   },
+   "elements": [
+    {
+     "el": "clock",
+     "x": 700,
+     "y": 560,
+     "r": 110,
+     "style": "wall",
+     "time": "10:00"
+    },
+    {
+     "el": "char",
+     "who": "rahul",
+     "x": 620,
+     "y": 1500,
+     "s": 1.15,
+     "mood": "neutral",
+     "pose": "phone",
+     "look": -0.5
+    },
+    {
+     "el": "caption",
+     "text": "RAAT 10 BAJE",
+     "at": 0,
+     "y": 260,
+     "size": 110
+    }
+   ]
+  },
+  {
+   "lines": [
+    "l05",
+    "l06"
+   ],
+   "bg": "dusk",
+   "cam": {
+    "from": [
+     540,
+     960,
+     1.0
+    ],
+    "to": [
+     540,
+     960,
+     1.05
+    ]
+   },
+   "elements": [
+    {
+     "el": "phone",
+     "x": 540,
+     "y": 930,
+     "s": 1.3,
+     "screen": {
+      "kind": "lock",
+      "time": "10:02",
+      "day": "Tuesday",
+      "notif": {
+       "sender": "AX-BNKSMS",
+       "text": "Your A/c XX4821 is\ncredited with\nRs 5,000.00",
+       "at": {
+        "line": "l06"
+       }
+      }
+     }
+    },
+    {
+     "el": "caption",
+     "text": "MESSAGE AAYA...",
+     "at": 0.2,
+     "y": 250,
+     "size": 72
+    },
+    {
+     "el": "caption",
+     "text": "\"₹5,000 CREDITED\"",
+     "at": {
+      "line": "l06",
+      "word": "क्रेडिट",
+      "offset": 0.0
+     },
+     "y": 1600,
+     "size": 80,
+     "style": "gold",
+     "rot": -0.03
+    }
+   ]
+  },
+  {
+   "lines": [
+    "l07",
+    "l08"
+   ],
+   "bg": "room",
+   "cam": {
+    "keys": [
+     [
+      0,
+      [
+       560,
+       1060,
+       1.15
+      ]
+     ],
+     [
+      {
+       "line": "l08",
+       "offset": -0.15
+      },
+      [
+       560,
+       1060,
+       1.15
+      ]
+     ],
+     [
+      {
+       "line": "l08"
+      },
+      [
+       560,
+       960,
+       1.45
+      ]
+     ]
+    ]
+   },
+   "shake": [
+    {
+     "line": "l08",
+     "offset": -0.1
+    }
+   ],
+   "elements": [
+    {
+     "el": "char",
+     "who": "rahul",
+     "x": 560,
+     "y": 1500,
+     "s": 1.15,
+     "pose": "phone",
+     "mood": [
+      [
+       0,
+       "neutral"
+      ],
+      [
+       {
+        "line": "l08",
+        "offset": -0.15
+       },
+       "worried"
+      ]
+     ],
+     "props": {
+      "ring": {
+       "line": "l08",
+       "offset": -0.15
+      }
+     }
+    },
+    {
+     "el": "caption",
+     "text": "INCOMING CALL...",
+     "at": {
+      "line": "l08",
+      "offset": -0.15
+     },
+     "y": 300,
+     "size": 84,
+     "style": "red",
+     "rot": 0.03
+    },
+    {
+     "el": "caption",
+     "text": "2 MINUTE BAAD",
+     "at": 0,
+     "y": 440,
+     "size": 64
+    }
+   ]
+  },
+  {
+   "lines": [
+    "l09"
+   ],
+   "split": {
+    "top": {
+     "bg": "dusk",
+     "elements": [
+      {
+       "el": "char",
+       "who": "scammer",
+       "x": 470,
+       "y": 950,
+       "s": 1.12
+      }
+     ]
+    },
+    "bottom": {
+     "bg": "room",
+     "cam": {
+      "from": [
+       540,
+       728,
+       1.35
+      ],
+      "to": [
+       580,
+       728,
+       1.35
+      ]
+     },
+     "elements": [
+      {
+       "el": "char",
+       "who": "rahul",
+       "x": 640,
+       "y": 1500,
+       "s": 1.15,
+       "mood": "worried",
+       "pose": "phone",
+       "seed": 0.4
+      }
+     ]
+    }
+   },
+   "elements": [
+    {
+     "el": "caption",
+     "text": "\"GALTI SE!\"",
+     "at": {
+      "line": "l09",
+      "word": "गलती",
+      "offset": 0.0
+     },
+     "y": 965,
+     "size": 92,
+     "style": "gold",
+     "rot": -0.05
+    },
+    {
+     "el": "caption",
+     "text": "Beti ki fees ke paise the...",
+     "at": {
+      "line": "l09",
+      "word": "बेटी",
+      "offset": 0.0
+     },
+     "y": 170,
+     "size": 56
+    },
+    {
+     "el": "caption",
+     "text": "PLEASE WAPAS KAR DO!",
+     "at": {
+      "line": "l09",
+      "word": "प्लीज़",
+      "offset": 0.0
+     },
+     "y": 1600,
+     "size": 70,
+     "style": "red",
+     "rot": 0.03
+    }
+   ]
+  },
+  {
+   "lines": [
+    "l10",
+    "l11"
+   ],
+   "bg": "room",
+   "cam": {
+    "from": [
+     500,
+     1050,
+     1.15
+    ],
+    "to": [
+     500,
+     1050,
+     1.15
+    ]
+   },
+   "elements": [
+    {
+     "el": "char",
+     "who": "rahul",
+     "x": 420,
+     "y": 1500,
+     "s": 1.15,
+     "pose": "phone",
+     "props": {
+      "halo": {
+       "line": "l10",
+       "offset": 0.2
+      }
+     }
+    },
+    {
+     "el": "doc",
+     "x": 760,
+     "y": 700,
+     "w": 400,
+     "h": 320,
+     "rot": 0.0,
+     "body": "₹5,000 SENT"
+    },
+    {
+     "el": "caption",
+     "text": "ACCHA LADKA",
+     "at": {
+      "line": "l10"
+     },
+     "y": 260,
+     "size": 96,
+     "style": "plain_gold"
+    }
+   ]
+  },
+  {
+   "lines": [
+    "l12"
+   ],
+   "bg": [
+    [
+     0,
+     "dusk"
+    ],
+    [
+     {
+      "line": "l12",
+      "word": "नकली",
+      "offset": 0.0
+     },
+     "alert"
+    ]
+   ],
+   "shake": [
+    {
+     "line": "l12",
+     "word": "नकली",
+     "offset": 0.0
+    }
+   ],
+   "elements": [
+    {
+     "el": "doc",
+     "x": 540,
+     "y": 820,
+     "header": "AX-BNKSMS",
+     "body": "Your A/c XX4821 is credited\nwith Rs 5,000.00",
+     "stamp": {
+      "text": "FAKE!",
+      "at": {
+       "line": "l12",
+       "word": "नकली",
+       "offset": 0.0
+      }
+     }
+    },
+    {
+     "el": "char",
+     "who": "rahul",
+     "x": 540,
+     "y": 2040,
+     "s": 1.1,
+     "mood": "cry",
+     "enter": {
+      "from": "bottom",
+      "at": {
+       "line": "l12",
+       "word": "नकली",
+       "offset": 0.3
+      }
+     }
+    },
+    {
+     "el": "caption",
+     "text": "BANK KA NAHI THA...",
+     "at": {
+      "line": "l12",
+      "word": "बैंक",
+      "offset": 0.0
+     },
+     "y": 300,
+     "size": 76
+    },
+    {
+     "el": "flash",
+     "at": {
+      "line": "l12",
+      "word": "नकली",
+      "offset": 0.0
+     }
+    }
+   ]
+  },
+  {
+   "lines": [
+    "l13",
+    "l14"
+   ],
+   "bg": "mint",
+   "music": "bright",
+   "cam": {
+    "from": [
+     540,
+     960,
+     1.0
+    ],
+    "to": [
+     540,
+     960,
+     1.04
+    ]
+   },
+   "elements": [
+    {
+     "el": "phone",
+     "x": 620,
+     "y": 1180,
+     "s": 0.95,
+     "screen": {
+      "kind": "app",
+      "rows": [
+       [
+        "Balance",
+        "₹12,480"
+       ]
+      ],
+      "note": "No new credit",
+      "check_at": {
+       "line": "l14",
+       "end": true
+      }
+     }
+    },
+    {
+     "el": "char",
+     "who": "nyaya",
+     "x": 200,
+     "y": 1620,
+     "s": 0.62,
+     "pose": "point",
+     "mood": "smile"
+    },
+    {
+     "el": "rule",
+     "num": 1,
+     "line1": "SMS nahi,",
+     "line2": "BANK APP CHECK KARO",
+     "at": {
+      "line": "l13"
+     },
+     "at1": {
+      "line": "l14"
+     }
+    }
+   ]
+  },
+  {
+   "lines": [
+    "l15",
+    "l16",
+    "l17"
+   ],
+   "bg": "pink",
+   "shake": [
+    {
+     "line": "l17"
+    }
+   ],
+   "elements": [
+    {
+     "el": "phone",
+     "x": 620,
+     "y": 1150,
+     "s": 0.95,
+     "screen": {
+      "kind": "pin",
+      "x_at": {
+       "line": "l17"
+      }
+     }
+    },
+    {
+     "el": "char",
+     "who": "nyaya",
+     "x": 200,
+     "y": 1620,
+     "s": 0.62,
+     "pose": "point",
+     "mood": [
+      [
+       0,
+       "smile"
+      ],
+      [
+       {
+        "line": "l17"
+       },
+       "serious"
+      ]
+     ]
+    },
+    {
+     "el": "rule",
+     "num": 2,
+     "line1": "Paise LENE ke liye",
+     "line2": "PIN NAHI LAGTA",
+     "at": {
+      "line": "l15"
+     },
+     "at1": {
+      "line": "l16"
+     }
+    },
+    {
+     "el": "caption",
+     "text": "PIN MAANGA = PAISA JA RAHA HAI!",
+     "at": {
+      "line": "l17",
+      "offset": 0.3
+     },
+     "y": 1660,
+     "size": 54,
+     "style": "red",
+     "rot": -0.02
+    }
+   ]
+  },
+  {
+   "lines": [
+    "l18",
+    "l19",
+    "l20"
+   ],
+   "bg": "lemon",
+   "elements": [
+    {
+     "el": "char",
+     "who": "rahul",
+     "x": 330,
+     "y": 1560,
+     "s": 1.0,
+     "mood": "confident",
+     "pose": "phone"
+    },
+    {
+     "el": "icon",
+     "kind": "bank",
+     "x": 800,
+     "y": 1180,
+     "at": {
+      "line": "l20",
+      "offset": 0.2
+     },
+     "label": "BANK"
+    },
+    {
+     "el": "bubble",
+     "x": 520,
+     "y": 860,
+     "text": "Bank se baat karo!",
+     "at": {
+      "line": "l20",
+      "offset": 0.1
+     },
+     "tail": [
+      -60,
+      120
+     ]
+    },
+    {
+     "el": "rule",
+     "num": 3,
+     "line1": "KHUD MAT LAUTAO",
+     "line2": "BANK SE REVERSE KARWAO",
+     "at": {
+      "line": "l18"
+     },
+     "at1": {
+      "line": "l19"
+     },
+     "at2": {
+      "line": "l20"
+     }
+    }
+   ]
+  },
+  {
+   "lines": [
+    "l21"
+   ],
+   "bg": "alert",
+   "music": "urgent",
+   "alarm": true,
+   "elements": [
+    {
+     "el": "char",
+     "who": "rahul",
+     "x": 540,
+     "y": 1500,
+     "s": 1.2,
+     "mood": "cry",
+     "until": {
+      "line": "l21",
+      "word": "तुरंत",
+      "offset": 0.0
+     }
+    },
+    {
+     "el": "caption",
+     "text": "DHOKHA HO GAYA?",
+     "at": 0.15,
+     "y": 300,
+     "size": 100,
+     "style": "red",
+     "rot": -0.03,
+     "until": {
+      "line": "l21",
+      "word": "तुरंत",
+      "offset": 0.0
+     }
+    },
+    {
+     "el": "tint",
+     "color": [
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "el": "bignum",
+     "text": "1930",
+     "x": 540,
+     "y": 820,
+     "at": {
+      "line": "l21",
+      "word": "तुरंत",
+      "offset": 0.0
+     }
+    },
+    {
+     "el": "caption",
+     "text": "TURANT CALL KARO",
+     "at": {
+      "line": "l21",
+      "word": "कॉल",
+      "offset": 0.0
+     },
+     "y": 1140,
+     "size": 74,
+     "style": "red"
+    },
+    {
+     "el": "char",
+     "who": "nyaya",
+     "x": 860,
+     "y": 1840,
+     "s": 0.55,
+     "pose": "point",
+     "flip": true,
+     "mood": "serious",
+     "enter": {
+      "from": "right",
+      "at": {
+       "line": "l21",
+       "word": "तुरंत",
+       "offset": 0.0
+      }
+     }
+    }
+   ]
+  },
+  {
+   "lines": [
+    "l22"
+   ],
+   "bg": [
+    [
+     0,
+     "mint"
+    ],
+    [
+     {
+      "line": "l22",
+      "word": "पहला",
+      "offset": 0.0
+     },
+     "lemon"
+    ]
+   ],
+   "elements": [
+    {
+     "el": "browser",
+     "url": "cybercrime.gov.in",
+     "sub": "Report Cyber Crime",
+     "at": 0,
+     "until": {
+      "line": "l22",
+      "word": "पहला",
+      "offset": 0.0
+     }
+    },
+    {
+     "el": "caption",
+     "text": "YA ONLINE SHIKAYAT",
+     "at": 0.1,
+     "y": 300,
+     "size": 80,
+     "style": "gold",
+     "until": {
+      "line": "l22",
+      "word": "पहला",
+      "offset": 0.0
+     }
+    },
+    {
+     "el": "clock",
+     "x": 540,
+     "y": 880,
+     "r": 300,
+     "at": {
+      "line": "l22",
+      "word": "पहला",
+      "offset": 0.0
+     }
+    },
+    {
+     "el": "caption",
+     "text": "GOLDEN HOUR",
+     "at": {
+      "line": "l22",
+      "word": "पहला",
+      "offset": 0.0
+     },
+     "y": 300,
+     "size": 120,
+     "style": "plain_gold"
+    },
+    {
+     "el": "caption",
+     "text": "Pehla ghanta sabse keemti!",
+     "at": {
+      "line": "l22",
+      "word": "कीमती",
+      "offset": 0.0
+     },
+     "y": 1350,
+     "size": 64,
+     "style": "red"
+    }
+   ]
+  },
+  {
+   "lines": [
+    "l23"
+   ],
+   "bg": "day",
+   "music": "happy",
+   "cam": {
+    "from": [
+     540,
+     1080,
+     1.1
+    ],
+    "to": [
+     540,
+     1080,
+     1.1
+    ]
+   },
+   "elements": [
+    {
+     "el": "char",
+     "who": "rahul",
+     "x": 540,
+     "y": 1500,
+     "s": 1.25,
+     "mood": "happy",
+     "pose": "cheer",
+     "hop": 60
+    },
+    {
+     "el": "fx",
+     "kind": "sparkles",
+     "x": 540,
+     "y": 960
+    },
+    {
+     "el": "fx",
+     "kind": "hearts",
+     "x": 540,
+     "y": 900
+    },
+    {
+     "el": "bubble",
+     "x": 540,
+     "y": 330,
+     "text": "Ab main message nahi,\nbank app dekhta hoon!",
+     "size": 50,
+     "at": 0.05,
+     "tail": [
+      0,
+      150
+     ],
+     "space": "screen"
+    }
+   ]
+  },
+  {
+   "lines": [
+    "l24",
+    "l25",
+    "l26"
+   ],
+   "bg": "navy",
+   "elements": [
+    {
+     "el": "endcard",
+     "cues": [
+      {
+       "line": "l24"
+      },
+      {
+       "line": "l25"
+      },
+      {
+       "line": "l26",
+       "word": "आपके",
+       "offset": 0.0
+      }
+     ]
+    },
+    {
+     "el": "char",
+     "who": "nyaya",
+     "x": 300,
+     "y": 1840,
+     "s": 0.5,
+     "pose": "wave",
+     "mood": "smile",
+     "space": "screen"
+    },
+    {
+     "el": "char",
+     "who": "rahul",
+     "x": 790,
+     "y": 1840,
+     "s": 0.5,
+     "pose": "thumbs",
+     "mood": "happy",
+     "hop": 20,
+     "space": "screen"
+    }
+   ]
+  }
+ ],
+ "cover": {
+  "bg": "peach",
+  "tag": "UPI SCAM ALERT",
+  "title1": "PAISA AAYA HI",
+  "title2": "NAHI THA!",
+  "ep": "EP 2",
+  "elements": [
+   {
+    "el": "char",
+    "who": "rahul",
+    "x": 540,
+    "y": 1600,
+    "s": 1.3,
+    "mood": "cry",
+    "space": "screen"
+   },
+   {
+    "el": "phone",
+    "x": 165,
+    "y": 1230,
+    "s": 0.6,
+    "space": "screen",
+    "screen": {
+     "kind": "balance",
+     "from": 5000,
+     "to": 0,
+     "change": 0
+    }
+   },
+   {
+    "el": "doc",
+    "x": 905,
+    "y": 1240,
+    "w": 300,
+    "h": 220,
+    "rot": 0.12,
+    "body": "₹5,000\nCREDITED",
+    "stamp": {
+     "text": "FAKE",
+     "at": 0,
+     "size": 70,
+     "crack": false
+    },
+    "space": "screen"
+   }
+  ]
+ }
+}

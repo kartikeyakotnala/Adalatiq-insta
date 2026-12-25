@@ -1,2 +1,9 @@
 __pycache__/
 *.pyc
+# story-reel build outputs (the finished reel/cover are copied into queue/<post>/)
+story/episodes/*/beats/
+story/episodes/*/check/
+story/episodes/*/video.mp4
+story/episodes/*/bed.wav
+story/episodes/*/voice_tight.wav
+story/episodes/*/reel.mp4

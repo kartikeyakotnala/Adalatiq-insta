@@ -5,9 +5,29 @@ For a one-off post made in a chat: research and fact-check it as in WEEKLY_BUILD
 
 Posting is on request. Nothing posts on a timer.
 
-**Shorthand:** when the owner says **"mpu"**, it means "make a post and upload": post the next
-fact-checked item from `queue/` (count=1). Check its row in the latest `reports/week-*.md` first.
-If GitHub leaves the run queued for over 20 minutes, the run skips itself; send a fresh request.
+**Shorthand "MPU" (make, post, upload).** When the owner says **MPU**, make and publish, in one go and without
+asking anything: the next fact-checked carousel from `queue/` **plus a story reel on the same topic**. The owner
+does not approve anything; the fact-checks and `engine.py check` are the gates.
+
+1. Attach the repo if needed, `git pull`. Take the first folder in `queue/` (if the queue is empty, research and
+   fact-check one new topic as in WEEKLY_BUILD.md and render its carousel first). Check its row in the latest
+   `reports/week-*.md`.
+2. Write `story/episodes/<post-id>/script.json` from that post's `post.json` only (see STORY.md): Rahul's story,
+   Nyaya narrating (female), 3 rules, end card, cover. Also write `reel_caption.txt`: a short curious/relatable
+   hook line (e.g. "Har ghar mein ek Rahul hota hai 😭 … tag karo"), "Reel poori dekho 🙏", the key helpline/portal
+   from the post, the AI/not-legal-advice disclaimer, "Like & follow @adalatiq…", the adalatiq.com line and the fixed
+   hashtags from WEEKLY_BUILD.md.
+3. Independent check: spawn an agent that has not seen your drafting; give it `post.json`, its sources and the new
+   script lines + captions + reel caption. Every claim must match post.json/its sources; cut anything else.
+4. Commit + push the script, then voice it:
+   `gh api -X POST repos/kartikeyakotnala/Adalatiq-insta/actions/workflows/story-voice.yml/dispatches -f ref=main -f 'inputs[episode]=story/episodes/<post-id>'`
+   Wait for the run to finish (about 1–2 min), then `git pull`.
+5. Build: `python3 story/engine.py tighten <ep>`, then `stills <ep>` and look at `check/sheet.jpg`; fix layout in
+   script.json and re-check; then `render <ep>`, `cover <ep>`, `check <ep>` (must print "ok": true).
+6. Copy `reel.mp4`, `cover.jpg`, `reel_caption.txt` and `script.json` (renamed `story.json`) into the queue folder,
+   commit, push, and publish that one folder (count=1). The job posts the carousel, then the story reel with its cover.
+7. Report both Instagram links. If the reel could not be made after two tries (e.g. the ElevenLabs secret is
+   missing or out of credits), post the carousel alone and say why.
 
 **For Claude (when the owner asks to post):**
 1. Attach the repo `kartikeyakotnala/Adalatiq-insta` if needed (add_repo).

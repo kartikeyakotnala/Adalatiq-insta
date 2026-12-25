@@ -4,13 +4,19 @@ on:
   workflow_dispatch:
     inputs:
       mode:
-        description: "check = test the token only; batch = post the next N queued carousels now"
+        description: "check = test the token only; batch = post the next N queued carousels now; reel = post only the story reel of FOLDER"
         type: choice
-        options: [check, batch]
+        options: [check, batch, reel]
         default: batch
       count:
         description: "How many carousels to post (batch mode)"
         default: "2"
+      folder:
+        description: "Queue folder name (reel mode)"
+        default: ""
+      carousel_link:
+        description: "Permalink of the already-live carousel (reel mode, for the record)"
+        default: ""
 
 permissions:
   contents: write
@@ -33,6 +39,8 @@ jobs:
           IG_TOKEN: ${{ secrets.IG_TOKEN }}
           MODE: ${{ github.event.inputs.mode }}
           COUNT: ${{ github.event.inputs.count }}
+          FOLDER: ${{ github.event.inputs.folder }}
+          CAROUSEL_LINK: ${{ github.event.inputs.carousel_link }}
           IG_USER_ID: "17841415534433698"   # @adalatiq (not secret)
           POST_REELS: "false"   # paused until the background music is approved; set to "true" to resume
         run: python3 scripts/publish.py

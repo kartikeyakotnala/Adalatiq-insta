@@ -118,6 +118,22 @@ def wait_ready(container_id, tries=30, soft=False):
     sys.exit(msg)
 
 
+def publish_container(ig_id, container, soft=False):
+    """media_publish, but if Instagram errors, check whether the container was published anyway (it often is)."""
+    try:
+        return api("POST", f"{ig_id}/media_publish", soft=True, creation_id=container)["id"]
+    except ApiError as err:
+        print(f"media_publish reported: {err}. Checking whether it went live anyway...")
+        for _ in range(6):
+            time.sleep(10)
+            st = api("GET", container, soft=True, fields="status_code").get("status_code")
+            if st == "PUBLISHED":
+                mid = api("GET", f"{ig_id}/media", soft=True, fields="id", limit=1)["data"][0]["id"]
+                print("It was published."); return mid
+        if soft: raise
+        sys.exit(str(err))
+
+
 def publish_reel(ig_id, base, caption, cover=False):
     """Post reel.mp4 as a Reel (also shown in the feed). Returns (media_id, permalink); raises ApiError on failure.
     cover=True uses cover.jpg from the same folder as the Reels-tab cover."""
@@ -125,7 +141,7 @@ def publish_reel(ig_id, base, caption, cover=False):
     c = api("POST", f"{ig_id}/media", soft=True, media_type="REELS", video_url=f"{base}/reel.mp4",
             caption=caption, share_to_feed="true", **extra)["id"]
     wait_ready(c, tries=72, soft=True)          # videos take longer to process (up to ~6 min)
-    media_id = api("POST", f"{ig_id}/media_publish", soft=True, creation_id=c)["id"]
+    media_id = publish_container(ig_id, c, soft=True)
     return media_id, api("GET", media_id, soft=True, fields="permalink").get("permalink")
 
 
@@ -148,7 +164,7 @@ def publish(ig_id, folder):
             children.append(c)
         carousel = api("POST", f"{ig_id}/media", media_type="CAROUSEL", children=",".join(children), caption=caption)["id"]
         wait_ready(carousel)
-    media_id = api("POST", f"{ig_id}/media_publish", creation_id=carousel)["id"]
+    media_id = publish_container(ig_id, carousel)
     link = api("GET", media_id, fields="permalink").get("permalink")
     print(f"Published {folder.name}: {link}")
     result = {"media_id": media_id, "permalink": link, "published_at": datetime.now(IST).isoformat()}
@@ -207,6 +223,21 @@ def main():
             print(f"Recent: {m.get('timestamp')} {m.get('media_product_type')} {m.get('permalink')} | {(m.get('caption') or '')[:60]!r}")
         queued = sorted(p.name for p in QUEUE.iterdir() if p.is_dir())
         print(f"Queued posts: {len(queued)}" + ("".join(f"\n  - {q}" for q in queued)))
+        return
+    if mode == "reel":            # post only the story reel of a folder whose carousel is already live
+        folder = QUEUE / os.environ["FOLDER"]
+        repo = os.environ["GITHUB_REPOSITORY"]
+        sha = subprocess.check_output(["git", "rev-parse", "HEAD"], cwd=ROOT, text=True).strip()
+        base = f"https://raw.githubusercontent.com/{repo}/{sha}/queue/{urllib.parse.quote(folder.name)}"
+        cap = (folder / "reel_caption.txt").read_text(encoding="utf-8")
+        reel_id, reel_link = publish_reel(ig_id, base, cap, cover=(folder / "cover.jpg").exists())
+        print(f"Published reel {folder.name}: {reel_link}")
+        result = {"permalink": os.environ.get("CAROUSEL_LINK", ""), "reel_id": reel_id, "reel_permalink": reel_link,
+                  "published_at": datetime.now(IST).isoformat()}
+        target = DONE / folder.name
+        shutil.move(str(folder), str(target))
+        (target / "result.json").write_text(json.dumps(result, indent=2))
+        (target / "reel.mp4").unlink(missing_ok=True)
         return
     if mode == "batch":
         if run_is_stale():

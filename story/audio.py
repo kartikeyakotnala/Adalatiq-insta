@@ -125,6 +125,9 @@ def element_sfx(M, ep, k, e):
         elif kind == "app" and "check_at" in sc: ding(M, cue(sc["check_at"]), 88, 0.22)
         elif kind == "text":
             for ln in sc.get("lines", []): popfx(M, cue(ln.get("at", 0)), 0.2, 700)
+    elif el == "coin":
+        t0 = cue(e.get("at", 0)); kalimba(M, M.sfx, 96, t0, 0.18); kalimba(M, M.sfx, 103, t0 + 0.06, 0.14)
+        if e.get("stamp"): impact(M, cue(e["stamp"]["at"]), 0.5)
     elif el == "doc" and e.get("stamp"):
         t0 = cue(e["stamp"]["at"]); impact(M, t0, 0.6); glass(M, t0)
     elif el == "fx":

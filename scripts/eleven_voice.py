@@ -54,6 +54,8 @@ def pick_library_voice(who, spec, taken):
         if v.get("use_case") in want: s += 3 - want.index(v["use_case"]) * 0.5
         if v.get("category") in ("professional", "high_quality"): s += 1.5
         if (v.get("language") or "").lower() == "hi": s += 2
+        acc = (v.get("accent") or "").lower()
+        if acc and not any(a in acc for a in ("standard", "indian", "hindi", "north", "delhi", "mumbai", "neutral")): s -= 10   # e.g. a Peruvian "grandpa"
         if v.get("live_moderation_enabled"): s -= 5
         if v.get("notice_period"): s -= 0.5
         text = " ".join(str(v.get(k) or "") for k in ("name", "descriptive", "description", "use_case")).lower()
@@ -92,6 +94,9 @@ def voice_ids(cast):
             lock[who] = {"voice_id": vid, "library_id": lib_id, "library_name": lib_name, "source": "library"}
             taken.add(lib_id)
         else:
+            if FORCE_DESIGN and tier() in ("free", "unknown"):
+                sys.exit("This ElevenLabs plan can't use Voice Library voices or create voices through the API "
+                         "(both need a paid plan). Upgrade to Starter, or generate the audio in the ElevenLabs website and upload it.")
             print(f"Designing a new voice for {who} ({spec['name']})")
             prev = call("POST", "/v1/text-to-voice/design", {"voice_description": spec["design"], "model_id": "eleven_multilingual_ttv_v2",
                                                              "auto_generate_text": True})["previews"]

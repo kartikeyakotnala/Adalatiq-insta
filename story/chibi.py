@@ -161,7 +161,8 @@ def c_scammer(c, x, y, talk=0.0, t=0.0):
     blob(c, x + 120, y - 380, 24, 24, (210, 170, 140), s=5, lw=6)
 
 
-def c_sharma(c, x, y, mood="smug"):
+def c_sharma(c, x, y, mood="smug", talk=0.0, chai=True, blink=False):
+    """Sharma ji (landlord / shopkeeper). moods: smug, shock, nervous, happy."""
     for sx in (-1, 1):
         shape(c, wP([(x + sx * 34 - 20, y - 90), (x + sx * 34 + 20, y - 90), (x + sx * 34 + 18, y - 24), (x + sx * 34 - 18, y - 24)], s=sx), KUR, INK, 6)
         blob(c, x + sx * 40, y - 18, 34, 16, (170, 120, 90), s=sx, lw=6)
@@ -169,13 +170,25 @@ def c_sharma(c, x, y, mood="smug"):
     for sx in (-1, 1):
         shape(c, wP([(x + sx * 150, y - 210), (x + sx * 128, y - 120), (x + sx * 50, y - 70), (x + sx * 46, y - 300), (x + sx * 110, y - 290)], s=sx * 2), VEST, INK, 6)
     for i in range(3): blob(c, x, y - 270 + i * 55, 9, 9, (255, 214, 90), s=i, lw=3)
-    # chai arm
-    shape(c, LINE([(x - 130, y - 250), (x - 190, y - 210)]), None, INK, 40); shape(c, LINE([(x - 130, y - 250), (x - 190, y - 210)]), None, KUR, 28)
-    shape(c, wP([(x - 236, y - 290), (x - 176, y - 290), (x - 184, y - 216), (x - 228, y - 216)], s=3), (215, 150, 100), INK, 5)
-    blob(c, x - 200, y - 214, 24, 24, SKS, s=2, lw=6)
-    for i in range(2): shape(c, PA([("M", x - 220 + i * 26, y - 304), ("C", x - 236 + i * 26, y - 334, x - 200 + i * 26, y - 352, x - 216 + i * 26, y - 382)]), None, (190, 190, 200), 6)
-    shape(c, LINE([(x + 130, y - 250), (x + 120, y - 160)]), None, INK, 40); shape(c, LINE([(x + 130, y - 250), (x + 120, y - 160)]), None, KUR, 28)
-    blob(c, x + 118, y - 150, 24, 24, SKS, s=4, lw=6)
+    if mood == "shock":       # both hands up
+        for sx in (-1, 1):
+            shape(c, LINE([(x + sx * 130, y - 250), (x + sx * 200, y - 380)]), None, INK, 40); shape(c, LINE([(x + sx * 130, y - 250), (x + sx * 200, y - 380)]), None, KUR, 28)
+            blob(c, x + sx * 204, y - 392, 24, 24, SKS, s=sx + 3, lw=6)
+    else:
+        if chai:
+            shape(c, LINE([(x - 130, y - 250), (x - 190, y - 210)]), None, INK, 40); shape(c, LINE([(x - 130, y - 250), (x - 190, y - 210)]), None, KUR, 28)
+            shape(c, wP([(x - 236, y - 290), (x - 176, y - 290), (x - 184, y - 216), (x - 228, y - 216)], s=3), (215, 150, 100), INK, 5)
+            blob(c, x - 200, y - 214, 24, 24, SKS, s=2, lw=6)
+            for i in range(2): shape(c, PA([("M", x - 220 + i * 26, y - 304), ("C", x - 236 + i * 26, y - 334, x - 200 + i * 26, y - 352, x - 216 + i * 26, y - 382)]), None, (190, 190, 200), 6)
+        else:
+            shape(c, LINE([(x - 130, y - 250), (x - 120, y - 160)]), None, INK, 40); shape(c, LINE([(x - 130, y - 250), (x - 120, y - 160)]), None, KUR, 28)
+            blob(c, x - 118, y - 150, 24, 24, SKS, s=5, lw=6)
+        if mood == "nervous":   # scratching head
+            shape(c, LINE([(x + 130, y - 250), (x + 190, y - 400), (x + 140, y - 560)]), None, INK, 40)
+            shape(c, LINE([(x + 130, y - 250), (x + 190, y - 400), (x + 140, y - 560)]), None, KUR, 28)
+        else:
+            shape(c, LINE([(x + 130, y - 250), (x + 120, y - 160)]), None, INK, 40); shape(c, LINE([(x + 130, y - 250), (x + 120, y - 160)]), None, KUR, 28)
+            blob(c, x + 118, y - 150, 24, 24, SKS, s=4, lw=6)
     hx, hy = x, y - 450
     for sx in (-1, 1): blob(c, hx + sx * 150, hy + 22, 20, 28, SKS, s=sx, lw=6)
     blob(c, hx, hy, 154, 142, SKS, s=1.7)
@@ -183,19 +196,37 @@ def c_sharma(c, x, y, mood="smug"):
     for dx in (-18, 0, 18): shape(c, PA([("M", hx + dx, hy - 140), ("C", hx + dx - 18, hy - 186, hx + dx + 28, hy - 196, hx + dx + 8, hy - 220)]), None, INK, 5)
     for sx in (-1, 1):
         blob(c, hx + sx * 134, hy - 18, 26, 40, (236, 236, 242), s=sx * 3, lw=5)
-        shape(c, wE(hx + sx * 56, hy + 16, 42, 40, s=sx), (255, 255, 255, 120), INK, 7)
-        if mood == "smug":
-            shape(c, LINE([(hx + sx * 56 - 24, hy + 16), (hx + sx * 56 + 24, hy + 16)]), None, INK, 8)
-            shape(c, ARC(hx + sx * 56, hy + 16, 22, 10, 170), None, INK, 6)
-        shape(c, LINE([(hx + sx * 26, hy - 44 - (12 if sx > 0 else 0)), (hx + sx * 86, hy - 54 - (24 if sx > 0 else 0))]), None, (200, 200, 210), 12)
+        ex, ey = hx + sx * 56, hy + 16
+        shape(c, wE(ex, ey, 42, 40, s=sx), (255, 255, 255, 120), INK, 7)
+        if blink or mood == "smug":
+            shape(c, LINE([(ex - 24, ey), (ex + 24, ey)]), None, INK, 8)
+            if mood == "smug": shape(c, ARC(ex, ey, 22, 10, 170), None, INK, 6)
+        elif mood == "happy":
+            shape(c, ARC(ex, ey + 8, 20, 200, 340), None, INK, 8)
+        else:
+            r = 7 if mood == "shock" else 10
+            shape(c, E(ex, ey, 18, 20), (255, 255, 255)); shape(c, E(ex + (-3 if mood == "nervous" else 0), ey + 2, r), INK)
+        lift = {"shock": 26, "nervous": 10}.get(mood, 0)
+        shape(c, LINE([(hx + sx * 26, hy - 44 - lift - (12 if sx > 0 and mood == "smug" else 0)), (hx + sx * 86, hy - 54 - lift - (24 if sx > 0 and mood == "smug" else 0))]), None, (200, 200, 210), 12)
         shape(c, wE(hx + sx * 112, hy + 66, 24, 13, s=sx), (255, 150, 160, 150))
     shape(c, LINE([(hx - 12, hy + 16), (hx + 12, hy + 16)]), None, INK, 7)
     blob(c, hx, hy + 62, 22, 18, (226, 170, 132), s=2, lw=4)
     for sx in (-1, 1):
         shape(c, wP([(hx, hy + 82), (hx + sx * 50, hy + 70), (hx + sx * 100, hy + 86), (hx + sx * 118, hy + 62), (hx + sx * 116, hy + 104), (hx + sx * 60, hy + 116), (hx, hy + 104)], s=sx * 2), (246, 246, 250), INK, 5)
-    shape(c, PA([("M", hx - 18, hy + 124), ("C", hx + 8, hy + 134, hx + 36, hy + 126, hx + 46, hy + 108)]), None, INK, 7)
-    for (dx, dy, r) in ((-190, -150, 22), (196, -110, 18), (170, -210, 12)): sparkle(c, hx + dx, hy + dy, r)
-
+    if talk > 0:
+        shape(c, wE(hx, hy + 128, 24, 6 + 16 * talk, s=2), (150, 50, 50), INK, 5)
+    elif mood == "shock":
+        shape(c, wE(hx, hy + 132, 20, 24, s=2), (150, 50, 50), INK, 5)
+    elif mood == "nervous":
+        shape(c, wP([(hx - 40, hy + 124), (hx + 40, hy + 124), (hx + 36, hy + 146), (hx - 36, hy + 146)], s=3), (255, 255, 255), INK, 5)
+        shape(c, LINE([(hx - 38, hy + 135), (hx + 38, hy + 135)]), None, INK, 3)
+        for i, (dx, dy) in enumerate(((-140, -90), (150, -60))): drop(c, hx + dx, hy + dy, 14)
+    else:
+        shape(c, PA([("M", hx - 18, hy + 124), ("C", hx + 8, hy + 134, hx + 36, hy + 126, hx + 46, hy + 108)]), None, INK, 7)
+    if mood == "nervous":
+        blob(c, x + 140, y - 574, 24, 24, SKS, s=6, lw=6)
+    if mood in ("smug", "happy"):
+        for (dx, dy, r) in ((-190, -150, 22), (196, -110, 18), (170, -210, 12)): sparkle(c, hx + dx, hy + dy, r)
 
 
 # ---------------- Nyaya (AdalatIQ guide) — chibi version of mascot/nyaya.py v2 ----------------

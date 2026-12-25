@@ -212,6 +212,28 @@ def bg_office():
     shape(c, C.wE(140, 1380, 60, 120, s=1), (110, 180, 120), INK, 5); shape(c, C.wP([(100, 1440), (180, 1440), (170, 1500), (110, 1500)], s=2), (200, 120, 90), INK, 5)
     grain(s); return s
 
+def bg_shop():
+    s, c = surface()
+    shape(c, RR(0, 0, W, H, 0), ("lin", 0, 0, 0, H, [(0, (255, 226, 180)), (1, (255, 240, 214))]))
+    shape(c, C.wP([(-20, 160), (W + 20, 160), (W + 20, 250), (-20, 250)], s=1), (232, 82, 58), INK, 7)
+    for i in range(9): shape(c, C.wP([(i * 130 - 10, 250), (i * 130 + 55, 250), (i * 130 + 22, 310)], s=i), (232, 82, 58) if i % 2 else (255, 255, 255), INK, 4)
+    rng = np.random.default_rng(4)
+    for row, y0 in enumerate((420, 640, 860)):
+        shape(c, C.wP([(40, y0 + 150), (1040, y0 + 150), (1040, y0 + 172), (40, y0 + 172)], s=row), (170, 120, 80), INK, 5)
+        x = 70
+        while x < 1000:
+            w = rng.uniform(60, 110); h = rng.uniform(80, 140); col = tuple(int(v) for v in rng.choice([(255, 196, 214), (190, 230, 255), (255, 232, 160), (196, 236, 196), (255, 210, 170)]))
+            if rng.random() < 0.5:
+                shape(c, C.wP([(x, y0 + 150 - h), (x + w, y0 + 150 - h), (x + w, y0 + 150), (x, y0 + 150)], s=x), col, INK, 4)
+                shape(c, RR(x + 10, y0 + 150 - h * 0.6, x + w - 10, y0 + 150 - h * 0.35, 4), (255, 255, 255, 200))
+            else:
+                shape(c, C.wE(x + w / 2, y0 + 150 - h / 2, w / 2, h / 2, s=x), (255, 255, 255, 170), INK, 4)
+                shape(c, C.wE(x + w / 2, y0 + 150 - h / 3, w / 2.6, h / 4, s=x + 1), col)
+                shape(c, RR(x + w * 0.25, y0 + 150 - h - 14, x + w * 0.75, y0 + 150 - h + 6, 6), (232, 82, 58), INK, 3)
+            x += w + 18
+    shape(c, C.wP([(0, 1500), (W, 1500), (W, H), (0, H)], s=4), (196, 170, 140), INK, 5)
+    grain(s); return s
+
 def bg_flat(c1, c2, doodle, seed):
     s, c = surface()
     shape(c, RR(0, 0, W, H, 0), ("lin", 0, 0, 0, H, [(0, c1), (1, c2)]))
@@ -224,7 +246,7 @@ def bg_flat(c1, c2, doodle, seed):
     grain(s); return s
 
 _BG = {}
-BG_MAKERS = {"day": lambda: bg_colony(False), "night": lambda: bg_colony(True), "room": bg_room, "office": bg_office,
+BG_MAKERS = {"day": lambda: bg_colony(False), "night": lambda: bg_colony(True), "room": bg_room, "office": bg_office, "shop": bg_shop,
              "peach": lambda: bg_flat((255, 214, 196), (255, 236, 222), (255, 255, 255, 90), 1),
              "mint": lambda: bg_flat((196, 238, 222), (226, 248, 238), (255, 255, 255, 110), 2),
              "pink": lambda: bg_flat((255, 206, 222), (255, 232, 240), (255, 255, 255, 110), 3),
@@ -355,7 +377,7 @@ def bubble(c, x, y, txt, size, k, tail):
     c.restore(); draw_spr(c, spr, x, y, k)
 
 # ====================================================================== elements
-WORLD_ELS = {"char", "phone", "doc", "icon", "bubble", "fx", "clock", "cash", "bignum", "browser"}
+WORLD_ELS = {"counter", "coin", "char", "phone", "doc", "icon", "bubble", "fx", "clock", "cash", "bignum", "browser"}
 
 def tl_value(v, t, cue, default):
     """A value or a timeline [[cue, value], ...] -> value at local time t."""
@@ -392,7 +414,7 @@ def el_char(c, e, t, ctx):
     elif e["who"] == "scammer":
         kw = dict(talk=talk, t=t)
     elif e["who"] == "sharma":
-        kw = dict(mood=mood)
+        kw = dict(mood=mood, talk=talk, chai=e.get("chai", True), blink=blinking(t, e.get("seed", 2.2)))
     c.save(); c.translate(x, y); c.scale(-s if e.get("flip") else s, s); fn(c, 0, 0, **kw); c.restore()
 
 def el_phone(c, e, t, ctx):
@@ -499,6 +521,36 @@ def el_browser(c, e, t, ctx):
     draw_spr(c, sprite(url[:n] if n else " ", 54, NAVY), x, y - 50)
     if e.get("sub"): draw_spr(c, sprite(e["sub"], 46, (110, 110, 125), PM), x, y + 120, pop(t, t0 + 2.0))
 
+def el_counter(c, e, t, ctx):
+    """Shop counter in front of a shopkeeper: {x, y (top), w}."""
+    x, y, w = e.get("x", 760), e.get("y", 1230), e.get("w", 640)
+    shape(c, C.wP([(x - w / 2, y), (x + w / 2, y), (x + w / 2, y + 420), (x - w / 2, y + 420)], s=2), (196, 132, 86), INK, 8)
+    shape(c, C.wP([(x - w / 2 - 20, y - 24), (x + w / 2 + 20, y - 24), (x + w / 2 + 20, y + 10), (x - w / 2 - 20, y + 10)], s=3), (150, 96, 60), INK, 7)
+    for i in range(3): shape(c, LINE([(x - w / 2 + 40, y + 110 + i * 100), (x + w / 2 - 40, y + 110 + i * 100)]), None, (170, 112, 72), 6)
+    if e.get("sign"):
+        draw_spr(c, sprite(e["sign"], 46, WHITE, PB, 6), x, y + 80)
+
+def el_coin(c, e, t, ctx):
+    """₹10 bimetal coin: {x, y, r, at, spin (s), label, symbol (bool), stamp {text, at}}."""
+    cue = ctx["cue"]; k = pop(t, cue(e.get("at", 0)))
+    if k <= 0.01: return
+    x, y, r = e.get("x", 540), e.get("y", 880), e.get("r", 220) * k
+    sx = abs(math.cos(max(0.0, e.get("spin", 0) - t) * 7)) if t < e.get("spin", 0) else 1.0
+    sx = max(0.12, sx)
+    c.save(); c.translate(x, y); c.scale(sx, 1.0)
+    shape(c, C.wE(0, 0, r, r, s=1), (236, 196, 90), INK, 8)
+    shape(c, C.wE(0, 0, r * 0.68, r * 0.68, s=2), (214, 214, 222), INK, 6)
+    for i in range(24):
+        a = i / 24 * 2 * math.pi; shape(c, LINE([(r * 0.82 * math.cos(a), r * 0.82 * math.sin(a)), (r * 0.92 * math.cos(a), r * 0.92 * math.sin(a))]), None, (190, 150, 60), 4)
+    c.restore()
+    if sx > 0.5:
+        draw_spr(c, sprite(e.get("label", "10"), int(r * 0.55) or 1, (90, 90, 100)), x, y + r * 0.06, sx * k / max(k, 0.01))
+        if e.get("symbol", True): draw_spr(c, sprite("₹", int(r * 0.3) or 1, (90, 90, 100)), x, y - r * 0.42, sx)
+    st = e.get("stamp")
+    if st and t >= cue(st["at"]):
+        ks = pop(t, cue(st["at"]), 0.25)
+        say(c, st["text"], x, y, st.get("size", 110), ks * (1.6 - 0.6 * clamp(ks)), st.get("style", "red"), rot=-0.14, pad=(40, 18))
+
 def el_caption(c, e, t, ctx):
     cue = ctx["cue"]; k = pop(t, cue(e.get("at", 0)))
     if "until" in e: k *= 1 - prog(t, cue(e["until"]), 0.15)
@@ -550,7 +602,7 @@ def el_rewind(c, e, t, ctx):
 def el_tint(c, e, t, ctx):
     shape(c, RR(-600, -600, W + 600, H + 600, 0), tuple(e.get("color", (10, 20, 60, 120))))
 
-ELS = {"char": el_char, "phone": el_phone, "doc": el_doc, "icon": el_icon, "bubble": el_bubble, "fx": el_fx, "clock": el_clock,
+ELS = {"counter": el_counter, "coin": el_coin, "char": el_char, "phone": el_phone, "doc": el_doc, "icon": el_icon, "bubble": el_bubble, "fx": el_fx, "clock": el_clock,
        "cash": el_cash, "bignum": el_bignum, "browser": el_browser, "caption": el_caption, "rule": el_rule, "endcard": el_endcard,
        "flash": el_flash, "rewind": el_rewind, "tint": el_tint}
 

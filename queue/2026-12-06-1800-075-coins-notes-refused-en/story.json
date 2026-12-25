@@ -1,0 +1,849 @@
+{
+ "id": "075-coins-notes-refused",
+ "title": "Sikka band ho gaya?",
+ "status": "verified",
+ "source_post": "queue/2026-12-09-0930-075-coins-notes-refused-en/post.json",
+ "lines": [
+  {
+   "id": "l01",
+   "speaker": "narrator",
+   "text": "[dramatic, fast] दस रुपये का सिक्का... और दुकानदार बोला — ये नहीं चलेगा!"
+  },
+  {
+   "id": "l02",
+   "speaker": "sharma",
+   "text": "[smug, slow] ये सिक्का बंद हो गया है, बेटा। नोट दो, नोट।"
+  },
+  {
+   "id": "l03",
+   "speaker": "rahul",
+   "text": "[confused] बंद? पर ये तो बिल्कुल ठीक है!"
+  },
+  {
+   "id": "l04",
+   "speaker": "narrator",
+   "text": "[curious] क्या सच में दस का सिक्का बंद हो गया? आइए, समझाता हूँ।"
+  },
+  {
+   "id": "l05",
+   "speaker": "narrator",
+   "text": "[clear, confident] पहली बात — दस रुपये के सारे सिक्के वैलिड हैं। रुपये के निशान वाले भी, और बिना निशान वाले भी।"
+  },
+  {
+   "id": "l06",
+   "speaker": "narrator",
+   "text": "[warm] आरबीआई ने खुद कहा है — लोग बिना झिझक सिक्के लें।"
+  },
+  {
+   "id": "l07",
+   "speaker": "narrator",
+   "text": "[clear] दूसरी बात — एक रुपये और उससे बड़े सिक्के, एक हज़ार रुपये तक के पेमेंट के लिए लीगल टेंडर हैं।"
+  },
+  {
+   "id": "l08",
+   "speaker": "narrator",
+   "text": "[firm] तीसरी बात — बैंक, सिक्के लेने से मना नहीं कर सकता।"
+  },
+  {
+   "id": "l09",
+   "speaker": "narrator",
+   "text": "[helpful] बैंक मना करे, तो पहले बैंक में शिकायत करो। तीस दिन में जवाब न मिले, तो आरबीआई ओम्बड्समैन — सीएमएस डॉट आरबीआई डॉट ओआरजी डॉट इन।"
+  },
+  {
+   "id": "l10",
+   "speaker": "rahul",
+   "text": "[confident, cheeky] अंकल, आरबीआई कहता है — दस के सारे सिक्के वैलिड हैं!"
+  },
+  {
+   "id": "l11",
+   "speaker": "sharma",
+   "text": "[nervous laugh] अरे... हेहे... लाओ बेटा, सिक्का ही दे दो।"
+  },
+  {
+   "id": "l12",
+   "speaker": "narrator",
+   "text": "[uplifting, punchy] ऐसे ही अपने हक़ जानने के लिए — AdalatIQ डॉट कॉम। फ्री, किसी भी भाषा में।"
+  },
+  {
+   "id": "l13",
+   "speaker": "narrator",
+   "text": "[friendly] आपके साथ भी ऐसा हुआ है? कमेंट में बताइए!"
+  }
+ ],
+ "beats": [
+  {
+   "lines": [
+    "l01"
+   ],
+   "bg": "shop",
+   "music": "playful",
+   "cam": {
+    "from": [
+     540,
+     960,
+     1.0
+    ],
+    "to": [
+     540,
+     900,
+     1.08
+    ]
+   },
+   "shake": [
+    {
+     "line": "l01",
+     "word": "नहीं चलेगा",
+     "offset": 0.0
+    }
+   ],
+   "elements": [
+    {
+     "el": "coin",
+     "x": 540,
+     "y": 900,
+     "r": 260,
+     "at": 0,
+     "stamp": {
+      "text": "NAHI CHALEGA!",
+      "at": {
+       "line": "l01",
+       "word": "नहीं चलेगा",
+       "offset": 0.0
+      },
+      "size": 110
+     },
+     "spin_at": [
+      {
+       "line": "l01",
+       "word": "सिक्का",
+       "offset": 0.0
+      }
+     ]
+    },
+    {
+     "el": "caption",
+     "text": "₹10 KA SIKKA...",
+     "at": 0.2,
+     "y": 330,
+     "size": 96,
+     "style": "plain_gold"
+    }
+   ]
+  },
+  {
+   "lines": [
+    "l02",
+    "l03"
+   ],
+   "bg": "shop",
+   "cam": {
+    "keys": [
+     [
+      0,
+      [
+       620,
+       1060,
+       1.12
+      ]
+     ],
+     [
+      {
+       "line": "l03",
+       "offset": -0.2
+      },
+      [
+       620,
+       1060,
+       1.12
+      ]
+     ],
+     [
+      {
+       "line": "l03"
+      },
+      [
+       470,
+       1060,
+       1.15
+      ]
+     ]
+    ]
+   },
+   "elements": [
+    {
+     "el": "char",
+     "who": "sharma",
+     "x": 760,
+     "y": 1330,
+     "s": 1.0,
+     "mood": "smug",
+     "chai": false
+    },
+    {
+     "el": "counter",
+     "x": 760,
+     "y": 1210,
+     "w": 620,
+     "sign": "SHARMA KIRANA"
+    },
+    {
+     "el": "char",
+     "who": "rahul",
+     "x": 290,
+     "y": 1560,
+     "s": 1.05,
+     "mood": [
+      [
+       0,
+       "neutral"
+      ],
+      [
+       {
+        "line": "l03"
+       },
+       "shock"
+      ]
+     ]
+    },
+    {
+     "el": "caption",
+     "text": "\"SIKKA BAND HO GAYA!\"",
+     "at": {
+      "line": "l02",
+      "word": "बंद",
+      "offset": 0.0
+     },
+     "y": 330,
+     "size": 80,
+     "style": "red",
+     "rot": -0.03,
+     "until": {
+      "line": "l03"
+     }
+    },
+    {
+     "el": "caption",
+     "text": "BAND?!",
+     "at": {
+      "line": "l03"
+     },
+     "y": 330,
+     "size": 110,
+     "style": "plain_gold"
+    }
+   ]
+  },
+  {
+   "lines": [
+    "l04"
+   ],
+   "bg": "day",
+   "cam": {
+    "from": [
+     540,
+     1100,
+     1.0
+    ],
+    "to": [
+     540,
+     980,
+     1.3
+    ]
+   },
+   "elements": [
+    {
+     "el": "char",
+     "who": "rahul",
+     "x": 540,
+     "y": 1500,
+     "s": 1.25,
+     "mood": "shock"
+    },
+    {
+     "el": "fx",
+     "kind": "qmarks",
+     "x": 540,
+     "y": 800,
+     "at": 0.15
+    },
+    {
+     "el": "caption",
+     "text": "KYA SACH MEIN?",
+     "at": 0.1,
+     "y": 300,
+     "size": 110,
+     "style": "plain_gold"
+    },
+    {
+     "el": "caption",
+     "text": "AAIYE SAMJHATA HOON",
+     "at": {
+      "line": "l04",
+      "word": "आइए",
+      "offset": 0.0
+     },
+     "y": 1600,
+     "size": 70,
+     "style": "gold"
+    },
+    {
+     "el": "rewind",
+     "dur": 0.45
+    }
+   ]
+  },
+  {
+   "lines": [
+    "l05",
+    "l06"
+   ],
+   "bg": "mint",
+   "music": "bright",
+   "cam": {
+    "from": [
+     540,
+     960,
+     1.0
+    ],
+    "to": [
+     540,
+     960,
+     1.04
+    ]
+   },
+   "elements": [
+    {
+     "el": "coin",
+     "x": 380,
+     "y": 1000,
+     "r": 160,
+     "at": {
+      "line": "l05",
+      "word": "रुपये के निशान",
+      "offset": 0.0
+     },
+     "symbol": true,
+     "spin_at": [
+      {
+       "line": "l05",
+       "word": "सारे सिक्के",
+       "offset": 0.0
+      }
+     ]
+    },
+    {
+     "el": "coin",
+     "x": 720,
+     "y": 1000,
+     "r": 160,
+     "at": {
+      "line": "l05",
+      "word": "बिना निशान",
+      "offset": 0.0
+     },
+     "symbol": false,
+     "spin_at": [
+      {
+       "line": "l05",
+       "word": "सारे सिक्के",
+       "offset": 0.0
+      }
+     ]
+    },
+    {
+     "el": "rule",
+     "num": 1,
+     "line1": "Sab ₹10 ke sikke",
+     "line2": "VALID HAIN",
+     "at": {
+      "line": "l05"
+     },
+     "at1": {
+      "line": "l05",
+      "word": "सारे",
+      "offset": 0.0
+     }
+    },
+    {
+     "el": "caption",
+     "text": "₹ wala bhi, bina ₹ wala bhi",
+     "at": {
+      "line": "l05",
+      "word": "बिना निशान",
+      "offset": 0.0
+     },
+     "y": 1260,
+     "size": 54
+    },
+    {
+     "el": "caption",
+     "text": "RBI: BINA JHIJHAK LO!",
+     "at": {
+      "line": "l06"
+     },
+     "y": 1390,
+     "size": 64,
+     "style": "navy",
+     "rot": -0.02
+    },
+    {
+     "el": "char",
+     "who": "rahul",
+     "x": 900,
+     "y": 1800,
+     "s": 0.55,
+     "mood": [
+      [
+       0,
+       "neutral"
+      ],
+      [
+       {
+        "line": "l06"
+       },
+       "happy"
+      ]
+     ],
+     "pose": [
+      [
+       0,
+       "idle"
+      ],
+      [
+       {
+        "line": "l06"
+       },
+       "thumbs"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "lines": [
+    "l07"
+   ],
+   "bg": "lemon",
+   "elements": [
+    {
+     "el": "bignum",
+     "text": "₹1,000",
+     "x": 560,
+     "y": 900,
+     "size": 200,
+     "at": {
+      "line": "l07",
+      "word": "एक हज़ार",
+      "offset": 0.0
+     }
+    },
+    {
+     "el": "coin",
+     "x": 300,
+     "y": 1300,
+     "r": 90,
+     "at": {
+      "line": "l07",
+      "word": "एक रुपये",
+      "offset": 0.0
+     },
+     "label": "1",
+     "spin_at": [
+      {
+       "line": "l07",
+       "word": "सिक्के",
+       "offset": 0.0
+      }
+     ]
+    },
+    {
+     "el": "coin",
+     "x": 520,
+     "y": 1330,
+     "r": 100,
+     "at": {
+      "line": "l07",
+      "word": "एक रुपये",
+      "offset": 0.2
+     },
+     "label": "5",
+     "spin_at": [
+      {
+       "line": "l07",
+       "word": "सिक्के",
+       "offset": 0.0
+      }
+     ]
+    },
+    {
+     "el": "coin",
+     "x": 760,
+     "y": 1300,
+     "r": 110,
+     "at": {
+      "line": "l07",
+      "word": "एक रुपये",
+      "offset": 0.4
+     },
+     "label": "10",
+     "spin_at": [
+      {
+       "line": "l07",
+       "word": "सिक्के",
+       "offset": 0.0
+      }
+     ]
+    },
+    {
+     "el": "rule",
+     "num": 2,
+     "line1": "₹1 aur usse bade sikke",
+     "line2": "₹1,000 TAK LEGAL TENDER",
+     "at": {
+      "line": "l07"
+     },
+     "at1": {
+      "line": "l07",
+      "word": "एक हज़ार",
+      "offset": 0.0
+     }
+    },
+    {
+     "el": "char",
+     "who": "rahul",
+     "x": 900,
+     "y": 1800,
+     "s": 0.55,
+     "mood": "shock",
+     "look": -0.5
+    }
+   ]
+  },
+  {
+   "lines": [
+    "l08"
+   ],
+   "bg": "sky",
+   "elements": [
+    {
+     "el": "icon",
+     "kind": "bank",
+     "x": 560,
+     "y": 1050,
+     "s": 1.6,
+     "at": 0.2,
+     "label": "BANK"
+    },
+    {
+     "el": "coin",
+     "x": 330,
+     "y": 1350,
+     "r": 100,
+     "at": {
+      "line": "l08",
+      "word": "सिक्के",
+      "offset": 0.0
+     },
+     "spin_at": [
+      {
+       "line": "l08",
+       "word": "सिक्के",
+       "offset": 0.0
+      }
+     ]
+    },
+    {
+     "el": "rule",
+     "num": 3,
+     "line1": "BANK SIKKE LENE SE",
+     "line2": "MANA NAHI KAR SAKTA",
+     "at": {
+      "line": "l08"
+     },
+     "at1": {
+      "line": "l08",
+      "word": "बैंक",
+      "offset": 0.0
+     }
+    },
+    {
+     "el": "char",
+     "who": "rahul",
+     "x": 880,
+     "y": 1780,
+     "s": 0.55,
+     "mood": "confident"
+    }
+   ]
+  },
+  {
+   "lines": [
+    "l09"
+   ],
+   "bg": "mint",
+   "elements": [
+    {
+     "el": "caption",
+     "text": "1. BANK NE MANA KIYA? SHIKAYAT",
+     "at": {
+      "line": "l09"
+     },
+     "y": 300,
+     "size": 62,
+     "style": "gold"
+    },
+    {
+     "el": "caption",
+     "text": "2. 30 DIN MEIN JAWAB NAHI?",
+     "at": {
+      "line": "l09",
+      "word": "तीस दिन",
+      "offset": 0.0
+     },
+     "y": 420,
+     "size": 62,
+     "style": "white"
+    },
+    {
+     "el": "browser",
+     "url": "cms.rbi.org.in",
+     "sub": "RBI Ombudsman",
+     "at": {
+      "line": "l09",
+      "word": "आरबीआई ओम्बड्समैन",
+      "offset": 0.0
+     },
+     "y": 1000
+    },
+    {
+     "el": "caption",
+     "text": "RBI OMBUDSMAN",
+     "at": {
+      "line": "l09",
+      "word": "आरबीआई ओम्बड्समैन",
+      "offset": 0.0
+     },
+     "y": 1460,
+     "size": 80,
+     "style": "navy"
+    }
+   ]
+  },
+  {
+   "lines": [
+    "l10",
+    "l11"
+   ],
+   "bg": "shop",
+   "music": "happy",
+   "cam": {
+    "keys": [
+     [
+      0,
+      [
+       470,
+       1060,
+       1.12
+      ]
+     ],
+     [
+      {
+       "line": "l11",
+       "offset": -0.2
+      },
+      [
+       470,
+       1060,
+       1.12
+      ]
+     ],
+     [
+      {
+       "line": "l11"
+      },
+      [
+       560,
+       1020,
+       1.15
+      ]
+     ]
+    ]
+   },
+   "elements": [
+    {
+     "el": "char",
+     "who": "sharma",
+     "x": 760,
+     "y": 1330,
+     "s": 1.0,
+     "chai": false,
+     "mood": [
+      [
+       0,
+       "smug"
+      ],
+      [
+       {
+        "line": "l10",
+        "word": "आरबीआई",
+        "offset": 0.0
+       },
+       "shock"
+      ],
+      [
+       {
+        "line": "l11"
+       },
+       "nervous"
+      ]
+     ]
+    },
+    {
+     "el": "counter",
+     "x": 760,
+     "y": 1210,
+     "w": 620,
+     "sign": "SHARMA KIRANA"
+    },
+    {
+     "el": "char",
+     "who": "rahul",
+     "x": 290,
+     "y": 1560,
+     "s": 1.05,
+     "mood": "confident",
+     "pose": "thumbs"
+    },
+    {
+     "el": "coin",
+     "x": 560,
+     "y": 1120,
+     "r": 70,
+     "at": {
+      "line": "l11",
+      "offset": 0.6
+     },
+     "spin_at": [
+      {
+       "line": "l11",
+       "word": "सिक्का",
+       "offset": 0.0
+      }
+     ]
+    },
+    {
+     "el": "caption",
+     "text": "RBI KEHTA HAI!",
+     "at": {
+      "line": "l10",
+      "word": "आरबीआई",
+      "offset": 0.0
+     },
+     "y": 330,
+     "size": 96,
+     "style": "gold",
+     "rot": -0.03,
+     "until": {
+      "line": "l11"
+     }
+    },
+    {
+     "el": "caption",
+     "text": "SIKKA CHALEGA!",
+     "at": {
+      "line": "l11",
+      "word": "सिक्का",
+      "offset": 0.0
+     },
+     "y": 330,
+     "size": 110,
+     "style": "plain_gold"
+    }
+   ]
+  },
+  {
+   "lines": [
+    "l12",
+    "l13"
+   ],
+   "bg": "navy",
+   "elements": [
+    {
+     "el": "endcard",
+     "cues": [
+      {
+       "line": "l12"
+      },
+      {
+       "line": "l12",
+       "word": "AdalatIQ",
+       "offset": 0.0
+      },
+      {
+       "line": "l13"
+      }
+     ],
+     "ask": "Aapke saath bhi hua?"
+    },
+    {
+     "el": "char",
+     "who": "rahul",
+     "x": 540,
+     "y": 1840,
+     "s": 0.5,
+     "pose": "thumbs",
+     "mood": "happy",
+     "hop": 20,
+     "space": "screen"
+    }
+   ]
+  }
+ ],
+ "cover": {
+  "bg": "shop",
+  "tag": "₹10 COIN ALERT",
+  "title1": "SIKKA BAND",
+  "title2": "HO GAYA?",
+  "ep": "EP 3",
+  "elements": [
+   {
+    "el": "char",
+    "who": "rahul",
+    "x": 330,
+    "y": 1600,
+    "s": 1.05,
+    "mood": "shock",
+    "space": "screen"
+   },
+   {
+    "el": "char",
+    "who": "sharma",
+    "x": 790,
+    "y": 1600,
+    "s": 0.95,
+    "mood": "smug",
+    "chai": false,
+    "space": "screen"
+   },
+   {
+    "el": "coin",
+    "x": 560,
+    "y": 900,
+    "r": 150,
+    "space": "screen",
+    "stamp": {
+     "text": "VALID!",
+     "at": 0,
+     "size": 90,
+     "style": "gold"
+    }
+   }
+  ]
+ },
+ "verification": {
+  "report": "story/episodes/075-coins-notes-refused/factcheck.md",
+  "checked": "2026-12-25",
+  "fixes": "l09 now says 'बैंक मना करे' (Ombudsman covers banks only); लोकपाल -> ओम्बड्समैन; l13 बताइए; narrator changed to male voice-over (समझाती -> समझाता), no factual wording changed"
+ },
+ "speed": 1.2
+}

@@ -578,7 +578,8 @@ def el_browser(c, e, t, ctx):
     c.restore()
     url = e["url"]; n = int(len(url) * prog(t, t0 + 0.2, 1.6))
     draw_spr(c, sprite(url[:n] if n else " ", 54, NAVY), x, y - 50)
-    if e.get("sub"): draw_spr(c, sprite(e["sub"], 46, (110, 110, 125), PM), x, y + 120, pop(t, t0 + 2.0))
+    if e.get("sub"):
+        ss = sprite(e["sub"], 46, (110, 110, 125), PM); draw_spr(c, ss, x, y + 120, pop(t, t0 + 2.0) * min(1, 800 / ss[1]))
 
 def el_counter(c, e, t, ctx):
     """Shop counter in front of a shopkeeper: {x, y (top), w}."""

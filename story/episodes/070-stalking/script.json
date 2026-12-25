@@ -180,9 +180,9 @@
     },
     {
      "el": "phone",
-     "x": 770,
-     "y": 930,
-     "s": 0.82,
+     "x": 740,
+     "y": 900,
+     "s": 1.0,
      "shake": [
       {
        "line": "l02",
@@ -336,6 +336,11 @@
      },
      "at1": {
       "line": "l04",
+      "word": "पीछा",
+      "offset": 0.0
+     },
+     "at2": {
+      "line": "l04",
       "word": "स्टॉकिंग",
       "offset": 0.0
      }
@@ -347,8 +352,8 @@
       "line": "l04"
      },
      "y": 580,
-     "size": 44,
-     "style": "small"
+     "size": 48,
+     "style": "navy"
     },
     {
      "el": "char",
@@ -521,8 +526,7 @@
      "x": 540,
      "y": 1050,
      "s": 1.6,
-     "at": 0.2,
-     "label": "POLICE"
+     "at": 0.2
     }
    ]
   },
@@ -804,7 +808,9 @@
        "line": "l13"
       }
      ],
-     "ask": "Jise zaroorat hai, use bhejo"
+     "ask": "Kisi ko zaroorat hai?",
+     "cta": "SHARE KARO!",
+     "share": "Like & follow @adalatiq"
     },
     {
      "el": "char",

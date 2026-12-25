@@ -26,8 +26,18 @@ def call(method, path, body=None, timeout=300):
         raise RuntimeError(f"ElevenLabs {method} {path}: HTTP {e.code} {e.read().decode(errors='replace')[:400]}")
 
 
+_TIER = []
+def tier():
+    if not _TIER:
+        try: _TIER.append(call("GET", "/v1/user/subscription").get("tier", "unknown"))
+        except RuntimeError: _TIER.append("unknown")
+    return _TIER[0]
+
+
 def pick_library_voice(who, spec, taken):
     """Best Hindi voice in the ElevenLabs Voice Library for this character (None if the library is unavailable)."""
+    if tier() == "free":
+        print("ElevenLabs free plan: library voices can't be used through the API, so voices will be designed."); return None
     q = {"language": spec.get("language", "hi"), "gender": spec.get("gender", ""), "age": spec.get("age", ""), "page_size": 100}
     try:
         found = call("GET", "/v1/shared-voices?" + urllib.parse.urlencode({k: v for k, v in q.items() if v}))["voices"]
@@ -45,6 +55,9 @@ def pick_library_voice(who, spec, taken):
         if (v.get("language") or "").lower() == "hi": s += 2
         if v.get("live_moderation_enabled"): s -= 5
         if v.get("notice_period"): s -= 0.5
+        text = " ".join(str(v.get(k) or "") for k in ("name", "descriptive", "description", "use_case")).lower()
+        s += 2.5 * sum(w in text for w in spec.get("prefer", []))
+        s -= 8 * sum(w in text for w in spec.get("avoid", []))
         s += min(3.0, (v.get("usage_character_count_1y") or 0) / 2e7)
         s += min(1.0, (v.get("cloned_by_count") or 0) / 2e4)
         return s

@@ -12,7 +12,25 @@
       "conversational",
       "social_media"
     ],
-    "sample": "[warm] नमस्ते! मैं न्याया हूँ, AdalatIQ से। आज मैं आपको बताती हूँ आपके हक़ के बारे में।"
+    "sample": "[warm] नमस्ते! मैं न्याया हूँ, AdalatIQ से। आज मैं आपको बताती हूँ आपके हक़ के बारे में।",
+    "prefer": [
+      "warm",
+      "friendly",
+      "narrat",
+      "explainer",
+      "storytell",
+      "clear",
+      "confident",
+      "educational"
+    ],
+    "avoid": [
+      "customer care",
+      "agent",
+      "ivr",
+      "angry",
+      "seductive",
+      "whisper"
+    ]
   },
   "rahul": {
     "name": "Rahul",
@@ -25,7 +43,26 @@
       "characters_animation",
       "social_media"
     ],
-    "sample": "[nervous] अरे यार, मेरे अकाउंट से पैसे कट गए! अब मैं क्या करूँ?"
+    "sample": "[nervous] अरे यार, मेरे अकाउंट से पैसे कट गए! अब मैं क्या करूँ?",
+    "prefer": [
+      "casual",
+      "friendly",
+      "conversational",
+      "cheerful",
+      "relatable",
+      "everyday",
+      "natural",
+      "youth"
+    ],
+    "avoid": [
+      "angry",
+      "intense",
+      "deep",
+      "mythology",
+      "news",
+      "devotional",
+      "trailer"
+    ]
   },
   "scammer": {
     "name": "Scammer",
@@ -34,10 +71,28 @@
     "gender": "male",
     "age": "middle_aged",
     "use_cases": [
+      "conversational",
       "characters_animation",
-      "conversational"
+      "social_media"
     ],
-    "sample": "[pleading, fake-sweet] भैया, गलती से आपके नंबर पर पैसे चले गए... प्लीज़ वापस कर दो ना!"
+    "sample": "[pleading, fake-sweet] भैया, गलती से आपके नंबर पर पैसे चले गए... प्लीज़ वापस कर दो ना!",
+    "prefer": [
+      "smooth",
+      "persuasive",
+      "sales",
+      "polite",
+      "telecaller",
+      "fast",
+      "charming"
+    ],
+    "avoid": [
+      "mythology",
+      "devotional",
+      "deep",
+      "news",
+      "trailer",
+      "documentary"
+    ]
   },
   "sharma": {
     "name": "Sharma ji",
@@ -50,6 +105,22 @@
       "conversational",
       "narrative_story"
     ],
-    "sample": "[smug, slow] डिपॉज़िट? कौन सा डिपॉज़िट, बेटा? हेहे।"
+    "sample": "[smug, slow] डिपॉज़िट? कौन सा डिपॉज़िट, बेटा? हेहे।",
+    "prefer": [
+      "uncle",
+      "elder",
+      "grandpa",
+      "wise",
+      "husky",
+      "character",
+      "funny",
+      "expressive"
+    ],
+    "avoid": [
+      "news",
+      "devotional",
+      "documentary",
+      "trailer"
+    ]
   }
 }

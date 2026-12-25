@@ -6,7 +6,7 @@
  "lines": [
   {
    "id": "l01",
-   "speaker": "nyaya",
+   "speaker": "narrator",
    "text": "[dramatic, fast] दस रुपये का सिक्का... और दुकानदार बोला — ये नहीं चलेगा!"
   },
   {
@@ -21,32 +21,32 @@
   },
   {
    "id": "l04",
-   "speaker": "nyaya",
-   "text": "[curious] क्या सच में दस का सिक्का बंद हो गया? आइए, समझाती हूँ।"
+   "speaker": "narrator",
+   "text": "[curious] क्या सच में दस का सिक्का बंद हो गया? आइए, समझाता हूँ।"
   },
   {
    "id": "l05",
-   "speaker": "nyaya",
+   "speaker": "narrator",
    "text": "[clear, confident] पहली बात — दस रुपये के सारे सिक्के वैलिड हैं। रुपये के निशान वाले भी, और बिना निशान वाले भी।"
   },
   {
    "id": "l06",
-   "speaker": "nyaya",
+   "speaker": "narrator",
    "text": "[warm] आरबीआई ने खुद कहा है — लोग बिना झिझक सिक्के लें।"
   },
   {
    "id": "l07",
-   "speaker": "nyaya",
+   "speaker": "narrator",
    "text": "[clear] दूसरी बात — एक रुपये और उससे बड़े सिक्के, एक हज़ार रुपये तक के पेमेंट के लिए लीगल टेंडर हैं।"
   },
   {
    "id": "l08",
-   "speaker": "nyaya",
+   "speaker": "narrator",
    "text": "[firm] तीसरी बात — बैंक, सिक्के लेने से मना नहीं कर सकता।"
   },
   {
    "id": "l09",
-   "speaker": "nyaya",
+   "speaker": "narrator",
    "text": "[helpful] बैंक मना करे, तो पहले बैंक में शिकायत करो। तीस दिन में जवाब न मिले, तो आरबीआई ओम्बड्समैन — सीएमएस डॉट आरबीआई डॉट ओआरजी डॉट इन।"
   },
   {
@@ -61,12 +61,12 @@
   },
   {
    "id": "l12",
-   "speaker": "nyaya",
+   "speaker": "narrator",
    "text": "[uplifting, punchy] ऐसे ही अपने हक़ जानने के लिए — AdalatIQ डॉट कॉम। फ्री, किसी भी भाषा में।"
   },
   {
    "id": "l13",
-   "speaker": "nyaya",
+   "speaker": "narrator",
    "text": "[friendly] आपके साथ भी ऐसा हुआ है? कमेंट में बताइए!"
   }
  ],
@@ -270,7 +270,7 @@
     },
     {
      "el": "caption",
-     "text": "AAIYE SAMJHATI HOON",
+     "text": "AAIYE SAMJHATA HOON",
      "at": {
       "line": "l04",
       "word": "आइए",
@@ -331,16 +331,6 @@
      "symbol": false
     },
     {
-     "el": "char",
-     "who": "nyaya",
-     "x": 880,
-     "y": 1760,
-     "s": 0.55,
-     "pose": "point",
-     "mood": "smile",
-     "flip": true
-    },
-    {
      "el": "rule",
      "num": 1,
      "line1": "Sab ₹10 ke sikke",
@@ -375,6 +365,37 @@
      "size": 64,
      "style": "navy",
      "rot": -0.02
+    },
+    {
+     "el": "char",
+     "who": "rahul",
+     "x": 900,
+     "y": 1800,
+     "s": 0.55,
+     "mood": [
+      [
+       0,
+       "neutral"
+      ],
+      [
+       {
+        "line": "l06"
+       },
+       "happy"
+      ]
+     ],
+     "pose": [
+      [
+       0,
+       "idle"
+      ],
+      [
+       {
+        "line": "l06"
+       },
+       "thumbs"
+      ]
+     ]
     }
    ]
   },
@@ -433,16 +454,6 @@
      "label": "10"
     },
     {
-     "el": "char",
-     "who": "nyaya",
-     "x": 900,
-     "y": 1720,
-     "s": 0.55,
-     "pose": "point",
-     "flip": true,
-     "mood": "smile"
-    },
-    {
      "el": "rule",
      "num": 2,
      "line1": "₹1 aur usse bade sikke",
@@ -455,6 +466,15 @@
       "word": "एक हज़ार",
       "offset": 0.0
      }
+    },
+    {
+     "el": "char",
+     "who": "rahul",
+     "x": 900,
+     "y": 1800,
+     "s": 0.55,
+     "mood": "shock",
+     "look": -0.5
     }
    ]
   },
@@ -485,16 +505,6 @@
      }
     },
     {
-     "el": "char",
-     "who": "nyaya",
-     "x": 860,
-     "y": 1720,
-     "s": 0.6,
-     "pose": "hips",
-     "mood": "serious",
-     "flip": true
-    },
-    {
      "el": "rule",
      "num": 3,
      "line1": "BANK SIKKE LENE SE",
@@ -507,6 +517,14 @@
       "word": "बैंक",
       "offset": 0.0
      }
+    },
+    {
+     "el": "char",
+     "who": "rahul",
+     "x": 880,
+     "y": 1780,
+     "s": 0.55,
+     "mood": "confident"
     }
    ]
   },
@@ -714,18 +732,8 @@
     },
     {
      "el": "char",
-     "who": "nyaya",
-     "x": 300,
-     "y": 1840,
-     "s": 0.5,
-     "pose": "wave",
-     "mood": "smile",
-     "space": "screen"
-    },
-    {
-     "el": "char",
      "who": "rahul",
-     "x": 790,
+     "x": 540,
      "y": 1840,
      "s": 0.5,
      "pose": "thumbs",
@@ -780,7 +788,7 @@
  "verification": {
   "report": "story/episodes/075-coins-notes-refused/factcheck.md",
   "checked": "2026-12-25",
-  "fixes": "l09 now says 'बैंक मना करे' (Ombudsman covers banks only); लोकपाल -> ओम्बड्समैन; l13 बताइए"
+  "fixes": "l09 now says 'बैंक मना करे' (Ombudsman covers banks only); लोकपाल -> ओम्बड्समैन; l13 बताइए; narrator changed to male voice-over (समझाती -> समझाता), no factual wording changed"
  },
- "speed": 1.08
+ "speed": 1.2
 }

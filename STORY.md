@@ -40,7 +40,7 @@ Copy `story/examples/ep02-galti-se-paise.json`. Keys:
   or a new one defined under `"voices": {"<who>": {"name": "...", "design": "<voice prompt>"}}`.
   Text is **Hindi in Devanagari** (ElevenLabs pronounces it far better than Roman Hinglish), emotion tags in
   `[brackets]`, numbers spelled out digit by digit (वन-नाइन-थ्री-ज़ीरो). One sentence or phrase per line, so cues are precise.
-  **Nyaya is female**: write her lines in feminine Hindi ("आइए समझाती हूँ", "मैं बताती हूँ").
+  **The narrator is male** (speaker `narrator`, voice-over, not drawn): masculine Hindi ("आइए समझाता हूँ"). Nyaya appears only in carousels.
 - `beats`: one per scene (hard cut between beats, 1.2–7 s each). Each beat lists the `lines` it covers (in order,
   every line exactly once), a background `bg` (day, night, room, office, peach, mint, pink, lemon, alert, dusk, navy, sky;
   or a timeline `[[cue, "bg"], ...]`), optional `cam` (`{"from": [cx, cy, zoom], "to": [...]}` or `{"keys": [[cue, [cx,cy,z]], ...]}`),
@@ -66,6 +66,6 @@ Copy `story/examples/ep02-galti-se-paise.json`. Keys:
 ## Story rules
 - Hook format: 0–4 s shock result with a ₹/number → "...aaiye samjhati hoon" → rewind the story → 3 numbered rules
   (Nyaya on screen, rule cards) → Rahul's one-line lesson → AdalatIQ end card + comment prompt.
-- ~140 spoken words (55–65 s). Mostly Nyaya; other characters get 1–2 short lines.
+- ~140 spoken words; audio is played at 1.2x (script "speed", default 1.2) so reels land at 55–65 s. Mostly the narrator; other characters get 1–2 short lines.
 - Every legal claim must come from the carousel's fact-checked `post.json` (government sources). Nothing new.
 - Captions are Hinglish in Roman letters; the end card carries "Legal awareness, not legal advice."

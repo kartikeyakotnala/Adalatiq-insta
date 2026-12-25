@@ -100,10 +100,19 @@ def tighten(ep):
         out.append(x); cur += len(x) / SR; prev = l["speaker"]
     tail = 1.4; out.append(np.zeros(int(tail * SR), np.float32))
     v = np.concatenate(out)
-    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-f", "f32le", "-ar", str(SR), "-ac", "1", "-i", "-", str(ep.dir / "voice_tight.wav")],
+    speed = float(ep.script.get("speed", 1.2))      # default 1.2x (pitch unchanged); reels feel slow at 1.0
+    af = ["-af", f"atempo={speed}"] if abs(speed - 1) > 1e-3 else []
+    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-f", "f32le", "-ar", str(SR), "-ac", "1", "-i", "-", *af, str(ep.dir / "voice_tight.wav")],
                    input=v.tobytes(), check=True)
-    (ep.dir / "timeline.json").write_text(json.dumps({"total": cur + tail, "lines": lines}, ensure_ascii=False, indent=1))
-    return cur + tail
+    if af:
+        tail_s = tail
+        for l in lines:
+            l["start"] /= speed; l["end"] /= speed; l["char_times"] = [t / speed for t in l["char_times"]]
+        total = (cur) / speed + tail_s
+    else:
+        total = cur + tail
+    (ep.dir / "timeline.json").write_text(json.dumps({"total": total, "lines": lines}, ensure_ascii=False, indent=1))
+    return total
 
 # ====================================================================== text sprites
 _spr = {}
@@ -613,7 +622,7 @@ def shake_off(t, t0, dur=0.35, amp=16):
     return 0.0, 0.0
 
 def cam_at(spec, t, d, cue):
-    if not spec: return (540, 960, 1.0)
+    if not spec: return (540, 960, 1.0 + 0.06 * eio(t / d if d else 1))   # slow push when a beat sets no camera
     if "keys" in spec:
         keys = [(cue(k), tuple(v)) for k, v in spec["keys"]]
         if t <= keys[0][0]: return keys[0][1]
@@ -625,6 +634,18 @@ def cam_at(spec, t, d, cue):
     a = spec.get("from", (540, 960, 1.0)); b = spec.get("to", a); x = eio(t / d if d else 1)
     return tuple(a[i] + (b[i] - a[i]) * x for i in range(3))
 
+def punch(layer, t, cue):
+    """Small zoom bump each time a key caption/card/number/stamp lands (keeps the eye busy)."""
+    b = 0.0
+    for e in layer.get("elements", []):
+        if e["el"] in ("caption", "rule", "bignum"): tc = e.get("at1", e.get("at", 0))
+        elif e["el"] in ("doc", "coin") and e.get("stamp"): tc = e["stamp"]["at"]
+        else: continue
+        try: dt = t - cue(tc)
+        except Exception: continue
+        if 0 <= dt < 0.4: b = max(b, math.sin(dt / 0.4 * math.pi) * (1 - dt / 0.4))
+    return 1 + 0.05 * b
+
 def draw_layer(c, layer, t, ctx, clip=None):
     cue = ctx["cue"]
     if clip: c.save(); c.rectangle(*clip); c.clip()
@@ -632,7 +653,8 @@ def draw_layer(c, layer, t, ctx, clip=None):
     sh = (0.0, 0.0)
     for s_ in layer.get("shake", []):
         dx, dy = shake_off(t, cue(s_), 0.4, 18); sh = (sh[0] + dx, sh[1] + dy)
-    world_begin(c, bg, cam_at(layer.get("cam"), t, ctx["d"], cue), sh)
+    cx, cy, z = cam_at(layer.get("cam"), t, ctx["d"], cue)
+    world_begin(c, bg, (cx, cy, z * punch(layer, t, cue)), sh)
     screen = []
     for e in layer.get("elements", []):
         if "until" in e and e["el"] not in ("caption", "bubble") and t > cue(e["until"]): continue
@@ -648,6 +670,9 @@ def render_beat_frame(c, ep, k, t):
     b = ep.script["beats"][k]; d = ep.bend[k] - ep.bstart[k]
     ctx = {"ep": ep, "k": k, "b0": ep.bstart[k], "d": d, "cue": lambda x, k=k: ep.cue(x, k)}
     C.BOIL[0] = math.floor((ep.bstart[k] + t) * 8) * 1.7
+    if k > 0 and t < 0.22:          # punch-in on every cut
+        sc = 1 + 0.12 * (1 - eo(t / 0.22))
+        c.translate(W / 2, H / 2); c.scale(sc, sc); c.translate(-W / 2, -H / 2)
     if "split" in b:
         draw_layer(c, b["split"]["top"], t, ctx, clip=(0, 0, W, 960))
         draw_layer(c, b["split"]["bottom"], t, ctx, clip=(0, 960, W, 960))

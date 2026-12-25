@@ -64,3 +64,6 @@ OVERALL: FAIL
 - On-screen step 1 caption now reads "1. BANK NE MANA KIYA? SHIKAYAT" to match l09.
 - "किसी भी भाषा में" (any language) is the owner's own description of AdalatIQ.
 No other wording changed. Status set to verified.
+
+## Later edit (owner request)
+- Narrator changed from Nyaya (female) to a male voice-over: l04 "समझाती हूँ" → "समझाता हूँ". No factual wording changed.

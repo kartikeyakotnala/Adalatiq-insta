@@ -13,7 +13,7 @@ does not approve anything; the fact-checks and `engine.py check` are the gates.
    fact-check one new topic as in WEEKLY_BUILD.md and render its carousel first). Check its row in the latest
    `reports/week-*.md`.
 2. Write `story/episodes/<post-id>/script.json` from that post's `post.json` only (see STORY.md): Rahul's story,
-   Nyaya narrating (female), 3 rules, end card, cover. Also write `reel_caption.txt`: a short curious/relatable
+   male narrator voice-over, 3 rules, end card, cover. Also write `reel_caption.txt`: a short curious/relatable
    hook line (e.g. "Har ghar mein ek Rahul hota hai 😭 … tag karo"), "Reel poori dekho 🙏", the key helpline/portal
    from the post, the AI/not-legal-advice disclaimer, "Like & follow @adalatiq…", the adalatiq.com line and the fixed
    hashtags from WEEKLY_BUILD.md.

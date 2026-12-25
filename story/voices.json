@@ -122,5 +122,39 @@
       "documentary",
       "trailer"
     ]
+  },
+  "narrator": {
+    "name": "Narrator",
+    "language": "hi",
+    "gender": "male",
+    "age": "young",
+    "use_cases": [
+      "narrative_story",
+      "social_media",
+      "informative_educational",
+      "conversational"
+    ],
+    "prefer": [
+      "hinglish narrator",
+      "hindi narrator",
+      "narrator",
+      "confident",
+      "storytell",
+      "explainer",
+      "energetic",
+      "engaging"
+    ],
+    "avoid": [
+      "mythology",
+      "devotional",
+      "documentary",
+      "trailer",
+      "angry",
+      "whisper",
+      "meditation",
+      "calm"
+    ],
+    "design": "A confident, energetic young Indian man narrating a fast Instagram explainer reel in Hindi and Hinglish, clear and engaging, neutral North Indian accent, close-mic studio quality.",
+    "sample": "[energetic] दस रुपये का सिक्का... और दुकानदार बोला — ये नहीं चलेगा! आइए, समझाता हूँ।"
   }
 }

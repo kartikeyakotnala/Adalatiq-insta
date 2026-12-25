@@ -806,7 +806,7 @@ def cover(ep):
         shape(c, PL([(cx, cy), (cx + 1600 * math.cos(a0), cy + 1600 * math.sin(a0)), (cx + 1600 * math.cos(a1), cy + 1600 * math.sin(a1))]), (255, 255, 255, 70))
     shape(c, E(cx, cy, 430), ("rad", cx, cy, 460, [(0, (255, 240, 225, 200)), (1, (255, 240, 225, 0))]))
     C.BOIL[0] = 0.0
-    fake_ep = type("X", (), {})(); fake_ep.speaking = lambda who, t: False
+    fake_ep = type("X", (), {})(); fake_ep.speaking = lambda who, t: False; fake_ep.mouth = lambda who, t: 0.0
     ctx = {"ep": fake_ep, "k": 0, "b0": 0, "d": 99, "cue": lambda x: 0.0}
     for e in cv.get("elements", []): ELS[e["el"]](c, e, 50.0, ctx)
     say(c, cv["tag"], 540, 330, 58, 1.0, "red", rot=-0.02)

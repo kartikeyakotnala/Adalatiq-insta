@@ -27,6 +27,7 @@ def call(method, path, body=None, timeout=300):
 
 
 _TIER = []
+FORCE_DESIGN = []
 def tier():
     if not _TIER:
         try: _TIER.append(call("GET", "/v1/user/subscription").get("tier", "unknown"))
@@ -36,7 +37,7 @@ def tier():
 
 def pick_library_voice(who, spec, taken):
     """Best Hindi voice in the ElevenLabs Voice Library for this character (None if the library is unavailable)."""
-    if tier() == "free":
+    if FORCE_DESIGN or tier() == "free":
         print("ElevenLabs free plan: library voices can't be used through the API, so voices will be designed."); return None
     q = {"language": spec.get("language", "hi"), "gender": spec.get("gender", ""), "age": spec.get("age", ""), "page_size": 100}
     try:
@@ -73,13 +74,18 @@ def pick_library_voice(who, spec, taken):
 def voice_ids(cast):
     lock_p = ROOT / "story/voices.lock.json"
     lock = json.loads(lock_p.read_text()) if lock_p.exists() else {}
-    have = {v["voice_id"] for v in call("GET", "/v1/voices").get("voices", [])}
+    mine = call("GET", "/v1/voices").get("voices", [])
+    have = {v["voice_id"] for v in mine}
+    own = {v["name"].strip().lower(): v["voice_id"] for v in mine if v.get("category") in ("generated", "cloned")}
     taken = {x.get("library_id") for x in lock.values() if isinstance(x, dict)}
     out = {}
     for who, spec in cast.items():
         entry = lock.get(who)
-        if isinstance(entry, dict) and entry.get("voice_id") in have:
+        if isinstance(entry, dict) and entry.get("voice_id") in have and not (FORCE_DESIGN and entry.get("source") == "library"):
             out[who] = entry["voice_id"]; continue
+        if FORCE_DESIGN and spec["name"].lower() in own:
+            out[who] = own[spec["name"].lower()]; lock[who] = {"voice_id": out[who], "source": "account"}
+            lock_p.write_text(json.dumps(lock, indent=2, ensure_ascii=False)); print(f"{who}: using your own voice '{spec['name']}'"); continue
         pick = pick_library_voice(who, spec, taken)
         if pick:
             vid, lib_id, lib_name = pick
@@ -141,7 +147,8 @@ def main(ep_dir):
     if ep_dir == "--cast":
         return cast_samples()
     if ep_dir == "--list":       # account overview, uses no credits
-        sub = call("GET", "/v1/user/subscription")
+        try: sub = call("GET", "/v1/user/subscription")
+        except RuntimeError as e: sub = {}; print(f"(plan details not readable: {str(e)[:120]})")
         print(f"Plan: {sub.get('tier')} | credits used {sub.get('character_count')} of {sub.get('character_limit')} | "
               f"custom voices {sub.get('voice_slots_used', '?')} of {sub.get('voice_limit')} | resets {sub.get('next_character_count_reset_unix')}")
         for v in call("GET", "/v1/voices").get("voices", []):
@@ -165,7 +172,11 @@ def main(ep_dir):
         try:
             r = dialogue(inputs, model)
         except RuntimeError as e:
-            if model != "eleven_v3" and ("model" in str(e).lower() or "422" in str(e)):
+            if "paid_plan_required" in str(e) and not FORCE_DESIGN:
+                print("Library voices need a paid ElevenLabs plan; switching to designed voices.")
+                FORCE_DESIGN.append(1); ids = voice_ids({w: cast[w] for w in speakers})
+                inputs = [{"text": l["text"], "voice_id": ids[l["speaker"]]} for l in group]; r = dialogue(inputs, model)
+            elif model != "eleven_v3" and ("model" in str(e).lower() or "422" in str(e)):
                 print(f"{model} refused ({e}); retrying with eleven_v3"); model = "eleven_v3"; r = dialogue(inputs, model)
             else: raise
         part = ep / f"voice_part{n}.mp3"; part.write_bytes(base64.b64decode(r["audio_base64"])); parts.append(part)

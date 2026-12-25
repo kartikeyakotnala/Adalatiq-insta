@@ -1,7 +1,7 @@
 # Story reels (chibi style)
 
 A story reel is a 55–70 s vertical cartoon that tells one everyday legal problem as a story:
-**Rahul** (the everyman hero) gets into trouble, **Nyaya** (AdalatIQ's guide, female narrator) explains three rules,
+**Rahul** (the everyman hero) gets into trouble, a **male narrator** (voice-over) explains three rules,
 and it ends on the AdalatIQ card. Built by `story/engine.py` from a `script.json`; voiced by ElevenLabs through the
 `Story reel voice` GitHub Action; posted together with the carousel by `Publish to Instagram`.
 
@@ -36,7 +36,7 @@ ElevenLabs) and run the job with `--cast`, which also saves a sample of every ch
 
 ## Writing script.json
 Copy `story/examples/ep02-galti-se-paise.json`. Keys:
-- `lines`: `{id, speaker, text}` in speaking order. Speakers: `nyaya` (narrator), `rahul`, `scammer`, `sharma`,
+- `lines`: `{id, speaker, text}` in speaking order. Speakers: `narrator` (male voice-over), `rahul`, `scammer`, `sharma`,
   or a new one defined under `"voices": {"<who>": {"name": "...", "design": "<voice prompt>"}}`.
   Text is **Hindi in Devanagari** (ElevenLabs pronounces it far better than Roman Hinglish), emotion tags in
   `[brackets]`, numbers spelled out digit by digit (वन-नाइन-थ्री-ज़ीरो). One sentence or phrase per line, so cues are precise.

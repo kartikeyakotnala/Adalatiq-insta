@@ -1,0 +1,747 @@
+{
+ "id": "071-cognizable",
+ "title": "Police ne kaha: jaanch nahi kar sakte",
+ "status": "verified",
+ "source_post": "queue/2026-12-07-0930-071-cognizable-offence-en/post.json",
+ "lines": [
+  {
+   "id": "l01",
+   "speaker": "narrator",
+   "text": "[dramatic] राहुल थाने पहुँचा... और पुलिस ने कहा — हम जाँच नहीं कर सकते!"
+  },
+  {
+   "id": "l02",
+   "speaker": "rahul",
+   "text": "[confused, frustrated] वो बोले, ये नॉन-कॉग्निज़ेबल मामला है... मजिस्ट्रेट के ऑर्डर के बिना जाँच नहीं होगी। ये क्या होता है यार?"
+  },
+  {
+   "id": "l03",
+   "speaker": "narrator",
+   "text": "[confident, friendly] घबराओ मत, राहुल। अपराध दो तरह के होते हैं — कॉग्निज़ेबल और नॉन-कॉग्निज़ेबल।"
+  },
+  {
+   "id": "l04",
+   "speaker": "narrator",
+   "text": "[clear] पहला — कॉग्निज़ेबल, यानी संज्ञेय अपराध। इसमें पुलिस बिना वारंट गिरफ़्तार कर सकती है।"
+  },
+  {
+   "id": "l05",
+   "speaker": "narrator",
+   "text": "[clear] और थाना प्रभारी, अपने थाने के इलाके के ऐसे मामलों की जाँच, मजिस्ट्रेट के ऑर्डर के बिना कर सकते हैं।"
+  },
+  {
+   "id": "l06",
+   "speaker": "narrator",
+   "text": "[clear] दूसरा — नॉन-कॉग्निज़ेबल, यानी असंज्ञेय। इसमें पुलिस बिना वारंट गिरफ़्तार नहीं कर सकती।"
+  },
+  {
+   "id": "l07",
+   "speaker": "narrator",
+   "text": "[explaining] पुलिस आपकी जानकारी का सार रजिस्टर में दर्ज करेगी, और आपको मजिस्ट्रेट के पास जाने को कहेगी।"
+  },
+  {
+   "id": "l08",
+   "speaker": "narrator",
+   "text": "[firm] मजिस्ट्रेट के ऑर्डर के बिना, पुलिस ऐसे मामले की जाँच नहीं कर सकती। और ऑर्डर मिलने पर भी, बिना वारंट गिरफ़्तारी नहीं।"
+  },
+  {
+   "id": "l09",
+   "speaker": "rahul",
+   "text": "[hopeful] तो मेरा अगला कदम?"
+  },
+  {
+   "id": "l10",
+   "speaker": "narrator",
+   "text": "[helpful] मजिस्ट्रेट! आप मजिस्ट्रेट से शिकायत कर सकते हैं — बोलकर या लिखकर — चाहे आरोपी पता हो या न हो।"
+  },
+  {
+   "id": "l11",
+   "speaker": "narrator",
+   "text": "[punchy] और याद रखो — एक केस में दो या ज़्यादा अपराध हों, और उनमें से एक भी कॉग्निज़ेबल हो, तो पूरा केस कॉग्निज़ेबल माना जाएगा।"
+  },
+  {
+   "id": "l12",
+   "speaker": "rahul",
+   "text": "[happy, relieved] अब समझ आया! सीधे मजिस्ट्रेट।"
+  },
+  {
+   "id": "l13",
+   "speaker": "narrator",
+   "text": "[uplifting, punchy] ऐसे ही अपने हक़ जानने के लिए — AdalatIQ डॉट कॉम। फ्री, किसी भी भाषा में।"
+  },
+  {
+   "id": "l14",
+   "speaker": "narrator",
+   "text": "[warm] फ़ॉलो करो — अगला एपिसोड जल्द।"
+  }
+ ],
+ "beats": [
+  {
+   "lines": [
+    "l01"
+   ],
+   "bg": "sky",
+   "music": "tense",
+   "cam": {
+    "from": [
+     540,
+     1000,
+     1.0
+    ],
+    "to": [
+     540,
+     980,
+     1.1
+    ]
+   },
+   "elements": [
+    {
+     "el": "icon",
+     "kind": "police",
+     "x": 760,
+     "y": 1000,
+     "s": 1.5,
+     "at": 0.0
+    },
+    {
+     "el": "char",
+     "who": "rahul",
+     "x": 320,
+     "y": 1600,
+     "s": 1.0,
+     "mood": [
+      [
+       0,
+       "neutral"
+      ],
+      [
+       {
+        "line": "l01",
+        "word": "नहीं",
+        "offset": 0.0
+       },
+       "shock"
+      ]
+     ]
+    },
+    {
+     "el": "caption",
+     "text": "THANE MEIN...",
+     "at": 0.1,
+     "y": 330,
+     "size": 96,
+     "style": "plain_gold"
+    },
+    {
+     "el": "caption",
+     "text": "\"JAANCH NAHI KAR SAKTE!\"",
+     "at": {
+      "line": "l01",
+      "word": "जाँच",
+      "offset": 0.0
+     },
+     "y": 470,
+     "size": 76,
+     "style": "red",
+     "rot": -0.02
+    }
+   ]
+  },
+  {
+   "lines": [
+    "l02"
+   ],
+   "bg": "office",
+   "cam": {
+    "from": [
+     540,
+     1000,
+     1.0
+    ],
+    "to": [
+     540,
+     1040,
+     1.08
+    ]
+   },
+   "elements": [
+    {
+     "el": "char",
+     "who": "rahul",
+     "x": 540,
+     "y": 1650,
+     "s": 1.1,
+     "mood": "worried"
+    },
+    {
+     "el": "fx",
+     "kind": "qmarks",
+     "x": 540,
+     "y": 1000,
+     "at": {
+      "line": "l02",
+      "word": "क्या",
+      "offset": 0.0
+     }
+    },
+    {
+     "el": "caption",
+     "text": "NON-COGNIZABLE??",
+     "at": {
+      "line": "l02",
+      "word": "नॉन-कॉग्निज़ेबल",
+      "offset": 0.0
+     },
+     "y": 330,
+     "size": 90,
+     "style": "gold"
+    },
+    {
+     "el": "caption",
+     "text": "MAGISTRATE KA ORDER?",
+     "at": {
+      "line": "l02",
+      "word": "मजिस्ट्रेट",
+      "offset": 0.0
+     },
+     "y": 470,
+     "size": 72,
+     "style": "navy"
+    }
+   ]
+  },
+  {
+   "lines": [
+    "l03"
+   ],
+   "bg": "peach",
+   "music": "calm",
+   "elements": [
+    {
+     "el": "caption",
+     "text": "APRADH: 2 TARAH KE",
+     "at": {
+      "line": "l03",
+      "word": "दो तरह",
+      "offset": 0.0
+     },
+     "y": 330,
+     "size": 84,
+     "style": "plain"
+    },
+    {
+     "el": "bignum",
+     "text": "2",
+     "x": 540,
+     "y": 880,
+     "size": 260,
+     "at": {
+      "line": "l03",
+      "word": "दो तरह",
+      "offset": 0.0
+     }
+    },
+    {
+     "el": "caption",
+     "text": "COGNIZABLE",
+     "at": {
+      "line": "l03",
+      "word": "कॉग्निज़ेबल",
+      "offset": 0.0
+     },
+     "y": 1350,
+     "size": 84,
+     "style": "navy"
+    },
+    {
+     "el": "caption",
+     "text": "NON-COGNIZABLE",
+     "at": {
+      "line": "l03",
+      "word": "नॉन-कॉग्निज़ेबल",
+      "offset": 0.0
+     },
+     "y": 1500,
+     "size": 84,
+     "style": "red"
+    }
+   ]
+  },
+  {
+   "lines": [
+    "l04"
+   ],
+   "bg": "mint",
+   "elements": [
+    {
+     "el": "rule",
+     "num": 1,
+     "line1": "COGNIZABLE (SANGYEY)",
+     "line2": "BINA WARRANT ARREST",
+     "at": {
+      "line": "l04"
+     },
+     "at1": {
+      "line": "l04",
+      "word": "संज्ञेय",
+      "offset": 0.0
+     },
+     "at2": {
+      "line": "l04",
+      "word": "बिना वारंट",
+      "offset": 0.0
+     }
+    },
+    {
+     "el": "caption",
+     "text": "BNSS 2023 · Sec 2(1)(g)",
+     "at": {
+      "line": "l04"
+     },
+     "y": 580,
+     "size": 44,
+     "style": "navy"
+    },
+    {
+     "el": "icon",
+     "kind": "police",
+     "x": 540,
+     "y": 1150,
+     "s": 1.4,
+     "at": 0.2
+    }
+   ]
+  },
+  {
+   "lines": [
+    "l05"
+   ],
+   "bg": "mint",
+   "elements": [
+    {
+     "el": "caption",
+     "text": "SEEDHE JAANCH",
+     "at": 0.1,
+     "y": 330,
+     "size": 96,
+     "style": "gold"
+    },
+    {
+     "el": "icon",
+     "kind": "police",
+     "x": 540,
+     "y": 980,
+     "s": 1.3,
+     "at": 0.0
+    },
+    {
+     "el": "caption",
+     "text": "MAGISTRATE ORDER ZAROORI NAHI",
+     "at": {
+      "line": "l05",
+      "word": "बिना",
+      "offset": 0.0
+     },
+     "y": 1450,
+     "size": 66,
+     "style": "navy"
+    }
+   ]
+  },
+  {
+   "lines": [
+    "l06"
+   ],
+   "bg": "lemon",
+   "elements": [
+    {
+     "el": "rule",
+     "num": 2,
+     "line1": "NON-COGNIZABLE (ASANGYEY)",
+     "line2": "BINA WARRANT ARREST NAHI",
+     "at": {
+      "line": "l06"
+     },
+     "at1": {
+      "line": "l06",
+      "word": "असंज्ञेय",
+      "offset": 0.0
+     },
+     "at2": {
+      "line": "l06",
+      "word": "गिरफ़्तार",
+      "offset": 0.0
+     }
+    },
+    {
+     "el": "caption",
+     "text": "BNSS 2023 · Sec 2(1)(o)",
+     "at": {
+      "line": "l06"
+     },
+     "y": 580,
+     "size": 44,
+     "style": "navy"
+    },
+    {
+     "el": "icon",
+     "kind": "police",
+     "x": 540,
+     "y": 1150,
+     "s": 1.4,
+     "at": 0.2
+    }
+   ]
+  },
+  {
+   "lines": [
+    "l07",
+    "l08"
+   ],
+   "bg": "sky",
+   "elements": [
+    {
+     "el": "icon",
+     "kind": "document",
+     "x": 320,
+     "y": 950,
+     "s": 1.3,
+     "at": {
+      "line": "l07",
+      "word": "रजिस्टर",
+      "offset": 0.0
+     }
+    },
+    {
+     "el": "icon",
+     "kind": "court",
+     "x": 760,
+     "y": 950,
+     "s": 1.3,
+     "at": {
+      "line": "l07",
+      "word": "मजिस्ट्रेट",
+      "offset": 0.0
+     }
+    },
+    {
+     "el": "caption",
+     "text": "REGISTER MEIN DARJ",
+     "at": {
+      "line": "l07",
+      "word": "रजिस्टर",
+      "offset": 0.0
+     },
+     "y": 330,
+     "size": 84,
+     "style": "gold",
+     "until": {
+      "line": "l08"
+     }
+    },
+    {
+     "el": "caption",
+     "text": "MAGISTRATE KE PAAS JAANE KO KAHENGE",
+     "at": {
+      "line": "l07",
+      "word": "कहेगी",
+      "offset": 0.0
+     },
+     "y": 470,
+     "size": 66,
+     "style": "navy",
+     "until": {
+      "line": "l08"
+     }
+    },
+    {
+     "el": "caption",
+     "text": "ORDER KE BINA JAANCH NAHI",
+     "at": {
+      "line": "l08"
+     },
+     "y": 330,
+     "size": 80,
+     "style": "red"
+    },
+    {
+     "el": "caption",
+     "text": "ARREST KE LIYE WARRANT ZAROORI",
+     "at": {
+      "line": "l08",
+      "word": "ऑर्डर मिलने",
+      "offset": 0.0
+     },
+     "y": 1400,
+     "size": 64,
+     "style": "navy"
+    }
+   ]
+  },
+  {
+   "lines": [
+    "l09",
+    "l10"
+   ],
+   "bg": "day",
+   "music": "bright",
+   "elements": [
+    {
+     "el": "char",
+     "who": "rahul",
+     "x": 300,
+     "y": 1620,
+     "s": 1.0,
+     "mood": [
+      [
+       0,
+       "worried"
+      ],
+      [
+       {
+        "line": "l10"
+       },
+       "happy"
+      ]
+     ]
+    },
+    {
+     "el": "icon",
+     "kind": "court",
+     "x": 770,
+     "y": 1080,
+     "s": 1.5,
+     "at": {
+      "line": "l10"
+     }
+    },
+    {
+     "el": "caption",
+     "text": "AGLA KADAM?",
+     "at": {
+      "line": "l09"
+     },
+     "y": 330,
+     "size": 96,
+     "style": "plain_gold",
+     "until": {
+      "line": "l10"
+     }
+    },
+    {
+     "el": "rule",
+     "num": 3,
+     "line1": "AGLA KADAM: MAGISTRATE",
+     "line2": "SHIKAYAT BOLKAR YA LIKHKAR",
+     "at": {
+      "line": "l10"
+     },
+     "at1": {
+      "line": "l10",
+      "word": "मजिस्ट्रेट",
+      "offset": 0.0
+     },
+     "at2": {
+      "line": "l10",
+      "word": "लिखकर",
+      "offset": 0.0
+     }
+    },
+    {
+     "el": "caption",
+     "text": "AAROPI PATA HO YA NA HO",
+     "at": {
+      "line": "l10",
+      "word": "चाहे",
+      "offset": 0.0
+     },
+     "y": 600,
+     "size": 60,
+     "style": "navy"
+    }
+   ]
+  },
+  {
+   "lines": [
+    "l11"
+   ],
+   "bg": "peach",
+   "elements": [
+    {
+     "el": "caption",
+     "text": "EK CASE, 2 YA ZYADA APRADH?",
+     "at": 0.1,
+     "y": 330,
+     "size": 84,
+     "style": "plain"
+    },
+    {
+     "el": "icon",
+     "kind": "document",
+     "x": 290,
+     "y": 960,
+     "s": 1.0,
+     "at": {
+      "line": "l11",
+      "word": "दो या",
+      "offset": 0.0
+     }
+    },
+    {
+     "el": "icon",
+     "kind": "document",
+     "x": 540,
+     "y": 960,
+     "s": 1.0,
+     "at": {
+      "line": "l11",
+      "word": "दो या",
+      "offset": 0.15
+     }
+    },
+    {
+     "el": "icon",
+     "kind": "document",
+     "x": 790,
+     "y": 960,
+     "s": 1.0,
+     "at": {
+      "line": "l11",
+      "word": "दो या",
+      "offset": 0.3
+     }
+    },
+    {
+     "el": "caption",
+     "text": "1 BHI COGNIZABLE = POORA CASE COGNIZABLE",
+     "at": {
+      "line": "l11",
+      "word": "पूरा",
+      "offset": 0.0
+     },
+     "y": 1400,
+     "size": 64,
+     "style": "gold"
+    },
+    {
+     "el": "fx",
+     "kind": "sparkles",
+     "x": 540,
+     "y": 960,
+     "at": {
+      "line": "l11",
+      "word": "पूरा",
+      "offset": 0.0
+     }
+    }
+   ]
+  },
+  {
+   "lines": [
+    "l12"
+   ],
+   "bg": "day",
+   "elements": [
+    {
+     "el": "char",
+     "who": "rahul",
+     "x": 540,
+     "y": 1650,
+     "s": 1.15,
+     "mood": "happy",
+     "pose": "thumbs"
+    },
+    {
+     "el": "caption",
+     "text": "SEEDHE MAGISTRATE!",
+     "at": 0.1,
+     "y": 330,
+     "size": 96,
+     "style": "plain_gold"
+    },
+    {
+     "el": "fx",
+     "kind": "sparkles",
+     "x": 540,
+     "y": 1000,
+     "at": 0.2
+    }
+   ]
+  },
+  {
+   "lines": [
+    "l13",
+    "l14"
+   ],
+   "bg": "navy",
+   "elements": [
+    {
+     "el": "endcard",
+     "cues": [
+      {
+       "line": "l13"
+      },
+      {
+       "line": "l13",
+       "word": "AdalatIQ",
+       "offset": 0.0
+      },
+      {
+       "line": "l14"
+      }
+     ],
+     "ask": "Agla episode jald!",
+     "cta": "FOLLOW KARO!",
+     "share": "Like & share @adalatiq"
+    },
+    {
+     "el": "char",
+     "who": "rahul",
+     "x": 540,
+     "y": 1840,
+     "s": 0.5,
+     "mood": "happy",
+     "pose": "thumbs",
+     "space": "screen"
+    }
+   ]
+  }
+ ],
+ "series": {
+  "name": "AdalatIQ Awareness Series",
+  "ep": 1,
+  "after": "l01"
+ },
+ "cover": {
+  "bg": "sky",
+  "tag": "KNOW YOUR RIGHTS",
+  "title1": "POLICE NE KAHA",
+  "title2": "JAANCH NAHI?",
+  "elements": [
+   {
+    "el": "char",
+    "who": "rahul",
+    "x": 330,
+    "y": 1600,
+    "s": 1.0,
+    "mood": "shock",
+    "space": "screen"
+   },
+   {
+    "el": "icon",
+    "kind": "police",
+    "x": 780,
+    "y": 1250,
+    "s": 1.4,
+    "at": 0,
+    "space": "screen"
+   }
+  ]
+ },
+ "speed": 1.2,
+ "verification": {
+  "report": "story/episodes/071-cognizable/factcheck.md",
+  "checked": "2026-12-26",
+  "fixes": "All 10 required fixes applied verbatim; optional l05 'अपने थाने के इलाके' also applied."
+ }
+}

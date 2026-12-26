@@ -1,0 +1,685 @@
+{
+ "id": "072-chargesheet",
+ "title": "FIR ke baad koi khabar nahi?",
+ "status": "verified",
+ "source_post": "queue/2026-12-07-1830-072-chargesheet-en/post.json",
+ "lines": [
+  {
+   "id": "l01",
+   "speaker": "narrator",
+   "text": "[dramatic] राहुल की बाइक चोरी हुई। एफ़आईआर हो गई... पर महीनों से कोई ख़बर नहीं!"
+  },
+  {
+   "id": "l02",
+   "speaker": "rahul",
+   "text": "[frustrated] पुलिस केस आख़िर पूरा कब करेगी? और ये चार्जशीट क्या होती है?"
+  },
+  {
+   "id": "l03",
+   "speaker": "narrator",
+   "text": "[friendly, clear] समझो राहुल। जाँच पूरी होने पर, थाना प्रभारी मजिस्ट्रेट को एक रिपोर्ट भेजते हैं — अदालतें इसे चार्जशीट या फ़ाइनल रिपोर्ट कहती हैं।"
+  },
+  {
+   "id": "l04",
+   "speaker": "narrator",
+   "text": "[clear] इसमें कई बातें होती हैं, जैसे — पक्षों के नाम, कौन-कौन लोग मामले के तथ्य जानते लगते हैं, और क्या कोई अपराध हुआ लगता है — अगर हाँ, तो किसने किया।"
+  },
+  {
+   "id": "l05",
+   "speaker": "rahul",
+   "text": "[curious] पर इसकी कोई डेडलाइन है?"
+  },
+  {
+   "id": "l06",
+   "speaker": "narrator",
+   "text": "[clear] आम नियम — जाँच बिना ग़ैरज़रूरी देरी के पूरी होनी चाहिए। आरोपी हिरासत में हो, तो साठ या नब्बे दिन की हिरासत-सीमा होती है — ये हिरासत की सीमा है, जाँच की डेडलाइन नहीं।"
+  },
+  {
+   "id": "l07",
+   "speaker": "narrator",
+   "text": "[serious] और रेप से जुड़े अपराधों, और कुछ पॉक्सो अपराधों में — जाँच, जानकारी दर्ज होने के दो महीने के अंदर पूरी होनी चाहिए।"
+  },
+  {
+   "id": "l08",
+   "speaker": "narrator",
+   "text": "[reassuring] अब काम की बात — नब्बे दिन के अंदर, पुलिस को जाँच की प्रगति, सूचना देने वाले यानी एफ़आईआर कराने वाले, या पीड़ित को बतानी होगी — किसी भी तरीक़े से, इलेक्ट्रॉनिक भी।"
+  },
+  {
+   "id": "l09",
+   "speaker": "rahul",
+   "text": "[surprised, happy] मतलब अपडेट मिलना मेरा हक़ है!"
+  },
+  {
+   "id": "l10",
+   "speaker": "narrator",
+   "text": "[uplifting, punchy] ऐसे ही अपने हक़ जानने के लिए — AdalatIQ डॉट कॉम। फ्री, किसी भी भाषा में।"
+  },
+  {
+   "id": "l11",
+   "speaker": "narrator",
+   "text": "[warm] फ़ॉलो करो — अगला एपिसोड जल्द।"
+  }
+ ],
+ "beats": [
+  {
+   "lines": [
+    "l01"
+   ],
+   "bg": "day",
+   "music": "tense",
+   "cam": {
+    "from": [
+     540,
+     1000,
+     1.0
+    ],
+    "to": [
+     540,
+     980,
+     1.1
+    ]
+   },
+   "elements": [
+    {
+     "el": "icon",
+     "kind": "police",
+     "x": 770,
+     "y": 1050,
+     "s": 1.3,
+     "at": {
+      "line": "l01",
+      "word": "एफ़आईआर",
+      "offset": 0.0
+     }
+    },
+    {
+     "el": "char",
+     "who": "rahul",
+     "x": 320,
+     "y": 1600,
+     "s": 1.0,
+     "mood": [
+      [
+       0,
+       "shock"
+      ],
+      [
+       {
+        "line": "l01",
+        "word": "महीनों",
+        "offset": 0.0
+       },
+       "worried"
+      ]
+     ]
+    },
+    {
+     "el": "caption",
+     "text": "BIKE CHORI!",
+     "at": {
+      "line": "l01",
+      "word": "चोरी",
+      "offset": 0.0
+     },
+     "y": 330,
+     "size": 100,
+     "style": "red",
+     "rot": -0.03
+    },
+    {
+     "el": "caption",
+     "text": "FIR HO GAYI...",
+     "at": {
+      "line": "l01",
+      "word": "एफ़आईआर",
+      "offset": 0.0
+     },
+     "y": 470,
+     "size": 76,
+     "style": "navy"
+    },
+    {
+     "el": "caption",
+     "text": "PAR KOI KHABAR NAHI",
+     "at": {
+      "line": "l01",
+      "word": "महीनों",
+      "offset": 0.0
+     },
+     "y": 600,
+     "size": 66,
+     "style": "gold"
+    }
+   ]
+  },
+  {
+   "lines": [
+    "l02"
+   ],
+   "bg": "office",
+   "cam": {
+    "from": [
+     540,
+     1000,
+     1.0
+    ],
+    "to": [
+     540,
+     1040,
+     1.08
+    ]
+   },
+   "elements": [
+    {
+     "el": "char",
+     "who": "rahul",
+     "x": 540,
+     "y": 1650,
+     "s": 1.1,
+     "mood": "worried"
+    },
+    {
+     "el": "fx",
+     "kind": "qmarks",
+     "x": 540,
+     "y": 1000,
+     "at": {
+      "line": "l02",
+      "word": "चार्जशीट",
+      "offset": 0.0
+     }
+    },
+    {
+     "el": "caption",
+     "text": "CASE POORA KAB?",
+     "at": 0.1,
+     "y": 330,
+     "size": 90,
+     "style": "gold"
+    },
+    {
+     "el": "caption",
+     "text": "CHARGESHEET KYA HAI?",
+     "at": {
+      "line": "l02",
+      "word": "चार्जशीट",
+      "offset": 0.0
+     },
+     "y": 470,
+     "size": 72,
+     "style": "navy"
+    }
+   ]
+  },
+  {
+   "lines": [
+    "l03"
+   ],
+   "bg": "peach",
+   "music": "calm",
+   "elements": [
+    {
+     "el": "icon",
+     "kind": "police",
+     "x": 270,
+     "y": 1000,
+     "s": 1.1,
+     "at": 0.0
+    },
+    {
+     "el": "icon",
+     "kind": "document",
+     "x": 540,
+     "y": 1000,
+     "s": 0.7,
+     "at": {
+      "line": "l03",
+      "word": "रिपोर्ट",
+      "offset": 0.0
+     }
+    },
+    {
+     "el": "icon",
+     "kind": "court",
+     "x": 810,
+     "y": 1000,
+     "s": 1.1,
+     "at": {
+      "line": "l03",
+      "word": "मजिस्ट्रेट",
+      "offset": 0.0
+     }
+    },
+    {
+     "el": "caption",
+     "text": "JAANCH POORI = REPORT",
+     "at": {
+      "line": "l03",
+      "word": "जाँच",
+      "offset": 0.0
+     },
+     "y": 330,
+     "size": 84,
+     "style": "gold"
+    },
+    {
+     "el": "caption",
+     "text": "CHARGESHEET / FINAL REPORT",
+     "at": {
+      "line": "l03",
+      "word": "चार्जशीट",
+      "offset": 0.0
+     },
+     "y": 1400,
+     "size": 72,
+     "style": "navy"
+    }
+   ]
+  },
+  {
+   "lines": [
+    "l04"
+   ],
+   "bg": "mint",
+   "elements": [
+    {
+     "el": "icon",
+     "kind": "document",
+     "x": 540,
+     "y": 1000,
+     "s": 1.5,
+     "at": 0.0
+    },
+    {
+     "el": "caption",
+     "text": "PAKSHON KE NAAM",
+     "at": {
+      "line": "l04",
+      "word": "पक्षों",
+      "offset": 0.0
+     },
+     "y": 330,
+     "size": 76,
+     "style": "navy"
+    },
+    {
+     "el": "caption",
+     "text": "MAAMLA JAANNE WALE",
+     "at": {
+      "line": "l04",
+      "word": "कौन-कौन",
+      "offset": 0.0
+     },
+     "y": 460,
+     "size": 76,
+     "style": "navy"
+    },
+    {
+     "el": "caption",
+     "text": "APRADH HUA? KISNE KIYA?",
+     "at": {
+      "line": "l04",
+      "word": "अपराध",
+      "offset": 0.0
+     },
+     "y": 1420,
+     "size": 80,
+     "style": "red"
+    },
+    {
+     "el": "caption",
+     "text": "BNSS 2023 · Sec 193(3)",
+     "at": 0.2,
+     "y": 1580,
+     "size": 44,
+     "style": "navy"
+    }
+   ]
+  },
+  {
+   "lines": [
+    "l05",
+    "l06"
+   ],
+   "bg": "lemon",
+   "elements": [
+    {
+     "el": "char",
+     "who": "rahul",
+     "x": 540,
+     "y": 1650,
+     "s": 0.95,
+     "mood": [
+      [
+       0,
+       "worried"
+      ],
+      [
+       {
+        "line": "l06"
+       },
+       "neutral"
+      ]
+     ]
+    },
+    {
+     "el": "caption",
+     "text": "DEADLINE?",
+     "at": {
+      "line": "l05"
+     },
+     "y": 330,
+     "size": 110,
+     "style": "plain_gold",
+     "until": {
+      "line": "l06"
+     }
+    },
+    {
+     "el": "rule",
+     "num": 1,
+     "line1": "AAM NIYAM",
+     "line2": "GAIR-ZAROORI DERI NAHI",
+     "at": {
+      "line": "l06"
+     },
+     "at1": {
+      "line": "l06",
+      "word": "आम नियम",
+      "offset": 0.0
+     },
+     "at2": {
+      "line": "l06",
+      "word": "देरी",
+      "offset": 0.0
+     }
+    },
+    {
+     "el": "caption",
+     "text": "AAROPI HIRASAT MEIN?",
+     "at": {
+      "line": "l06",
+      "word": "हिरासत",
+      "offset": 0
+     },
+     "y": 620,
+     "size": 66,
+     "style": "navy"
+    },
+    {
+     "el": "caption",
+     "text": "60/90 DIN = HIRASAT-SEEMA",
+     "at": {
+      "line": "l06",
+      "word": "साठ",
+      "offset": 0
+     },
+     "y": 750,
+     "size": 66,
+     "style": "gold"
+    },
+    {
+     "el": "caption",
+     "text": "JAANCH KI DEADLINE NAHI",
+     "at": {
+      "line": "l06",
+      "word": "डेडलाइन",
+      "offset": 0
+     },
+     "y": 880,
+     "size": 62,
+     "style": "red"
+    }
+   ]
+  },
+  {
+   "lines": [
+    "l07"
+   ],
+   "bg": "navy",
+   "elements": [
+    {
+     "el": "bignum",
+     "text": "2 MAHINE",
+     "x": 540,
+     "y": 900,
+     "size": 180,
+     "at": {
+      "line": "l07",
+      "word": "दो महीने",
+      "offset": 0.0
+     }
+    },
+    {
+     "el": "caption",
+     "text": "JAANKARI DARJ HONE SE",
+     "at": {
+      "line": "l07",
+      "word": "जानकारी",
+      "offset": 0.0
+     },
+     "y": 1350,
+     "size": 72,
+     "style": "gold"
+    },
+    {
+     "el": "caption",
+     "text": "BNSS 2023 · Sec 193(2)",
+     "at": 0.2,
+     "y": 1520,
+     "size": 44,
+     "style": "small"
+    },
+    {
+     "el": "caption",
+     "text": "RAPE SE JUDE APRADH",
+     "at": 0.1,
+     "y": 300,
+     "size": 76,
+     "style": "plain"
+    },
+    {
+     "el": "caption",
+     "text": "+ KUCH POCSO APRADH",
+     "at": 0.4,
+     "y": 420,
+     "size": 76,
+     "style": "plain"
+    }
+   ]
+  },
+  {
+   "lines": [
+    "l08"
+   ],
+   "bg": "sky",
+   "music": "bright",
+   "elements": [
+    {
+     "el": "rule",
+     "num": 2,
+     "line1": "90 DIN MEIN UPDATE",
+     "line2": "POLICE KI ZIMMEDARI",
+     "at": {
+      "line": "l08"
+     },
+     "at1": {
+      "line": "l08",
+      "word": "नब्बे",
+      "offset": 0.0
+     },
+     "at2": {
+      "line": "l08",
+      "word": "बतानी",
+      "offset": 0.0
+     }
+    },
+    {
+     "el": "phone",
+     "x": 700,
+     "y": 1050,
+     "s": 1.0,
+     "screen": {
+      "kind": "text",
+      "title": "Police Station",
+      "lines": [
+       {
+        "text": "Aapke case ka update:",
+        "at": {
+         "line": "l08",
+         "word": "प्रगति",
+         "offset": 0.0
+        }
+       },
+       {
+        "text": "Jaanch jaari hai",
+        "at": {
+         "line": "l08",
+         "word": "प्रगति",
+         "offset": 0.5
+        }
+       },
+       {
+        "text": "Shukriya!",
+        "me": true,
+        "at": {
+         "line": "l08",
+         "word": "इलेक्ट्रॉनिक",
+         "offset": 0.0
+        }
+       }
+      ]
+     }
+    },
+    {
+     "el": "char",
+     "who": "rahul",
+     "x": 220,
+     "y": 1660,
+     "s": 0.75,
+     "mood": [
+      [
+       0,
+       "neutral"
+      ],
+      [
+       {
+        "line": "l08",
+        "word": "प्रगति",
+        "offset": 0.0
+       },
+       "happy"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "lines": [
+    "l09"
+   ],
+   "bg": "day",
+   "elements": [
+    {
+     "el": "char",
+     "who": "rahul",
+     "x": 540,
+     "y": 1650,
+     "s": 1.15,
+     "mood": "happy",
+     "pose": "thumbs"
+    },
+    {
+     "el": "caption",
+     "text": "UPDATE = MERA HAQ!",
+     "at": 0.1,
+     "y": 330,
+     "size": 96,
+     "style": "gold"
+    },
+    {
+     "el": "fx",
+     "kind": "sparkles",
+     "x": 540,
+     "y": 1000,
+     "at": 0.2
+    }
+   ]
+  },
+  {
+   "lines": [
+    "l10",
+    "l11"
+   ],
+   "bg": "navy",
+   "elements": [
+    {
+     "el": "endcard",
+     "cues": [
+      {
+       "line": "l10"
+      },
+      {
+       "line": "l10",
+       "word": "AdalatIQ",
+       "offset": 0.0
+      },
+      {
+       "line": "l11"
+      }
+     ],
+     "ask": "Agla episode jald!",
+     "cta": "FOLLOW KARO!",
+     "share": "Like & share @adalatiq"
+    },
+    {
+     "el": "char",
+     "who": "rahul",
+     "x": 540,
+     "y": 1840,
+     "s": 0.5,
+     "mood": "happy",
+     "pose": "thumbs",
+     "space": "screen"
+    }
+   ]
+  }
+ ],
+ "series": {
+  "name": "AdalatIQ Awareness Series",
+  "ep": 2,
+  "after": "l01"
+ },
+ "cover": {
+  "bg": "day",
+  "tag": "KNOW YOUR RIGHTS",
+  "title1": "FIR KE BAAD",
+  "title2": "KOI KHABAR NAHI?",
+  "elements": [
+   {
+    "el": "char",
+    "who": "rahul",
+    "x": 330,
+    "y": 1600,
+    "s": 1.0,
+    "mood": "worried",
+    "space": "screen"
+   },
+   {
+    "el": "icon",
+    "kind": "police",
+    "x": 780,
+    "y": 1250,
+    "s": 1.4,
+    "at": 0,
+    "space": "screen"
+   }
+  ]
+ },
+ "speed": 1.2,
+ "verification": {
+  "report": "story/episodes/072-chargesheet/factcheck.md",
+  "checked": "2026-12-26",
+  "fixes": "All required fixes (l03, l04, l06, l08, two on-screen texts, caption ✅1-✅5) applied verbatim."
+ }
+}

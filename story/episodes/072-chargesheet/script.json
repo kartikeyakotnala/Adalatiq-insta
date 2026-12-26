@@ -396,15 +396,39 @@
     },
     {
      "el": "caption",
-     "text": "AAROPI HIRASAT MEIN? 60/90 DIN KI HIRASAT-SEEMA",
+     "text": "AAROPI HIRASAT MEIN?",
      "at": {
       "line": "l06",
       "word": "हिरासत",
-      "offset": 0.0
+      "offset": 0
      },
      "y": 620,
-     "size": 56,
+     "size": 66,
      "style": "navy"
+    },
+    {
+     "el": "caption",
+     "text": "60/90 DIN = HIRASAT-SEEMA",
+     "at": {
+      "line": "l06",
+      "word": "साठ",
+      "offset": 0
+     },
+     "y": 750,
+     "size": 66,
+     "style": "gold"
+    },
+    {
+     "el": "caption",
+     "text": "JAANCH KI DEADLINE NAHI",
+     "at": {
+      "line": "l06",
+      "word": "डेडलाइन",
+      "offset": 0
+     },
+     "y": 880,
+     "size": 62,
+     "style": "red"
     }
    ]
   },
@@ -414,14 +438,6 @@
    ],
    "bg": "navy",
    "elements": [
-    {
-     "el": "caption",
-     "text": "RAPE SE JUDE + KUCH POCSO APRADH",
-     "at": 0.1,
-     "y": 330,
-     "size": 64,
-     "style": "plain"
-    },
     {
      "el": "bignum",
      "text": "2 MAHINE",
@@ -453,6 +469,22 @@
      "y": 1520,
      "size": 44,
      "style": "small"
+    },
+    {
+     "el": "caption",
+     "text": "RAPE SE JUDE APRADH",
+     "at": 0.1,
+     "y": 300,
+     "size": 76,
+     "style": "plain"
+    },
+    {
+     "el": "caption",
+     "text": "+ KUCH POCSO APRADH",
+     "at": 0.4,
+     "y": 420,
+     "size": 76,
+     "style": "plain"
     }
    ]
   },
@@ -484,9 +516,9 @@
     },
     {
      "el": "phone",
-     "x": 720,
-     "y": 1000,
-     "s": 0.85,
+     "x": 700,
+     "y": 1050,
+     "s": 1.0,
      "screen": {
       "kind": "text",
       "title": "Police Station",
@@ -522,7 +554,7 @@
     {
      "el": "char",
      "who": "rahul",
-     "x": 250,
+     "x": 220,
      "y": 1660,
      "s": 0.75,
      "mood": [

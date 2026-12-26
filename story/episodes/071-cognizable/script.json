@@ -227,7 +227,7 @@
      },
      "y": 330,
      "size": 84,
-     "style": "plain"
+     "style": "gold"
     },
     {
      "el": "bignum",
@@ -573,7 +573,7 @@
      "at": 0.1,
      "y": 330,
      "size": 84,
-     "style": "plain"
+     "style": "gold"
     },
     {
      "el": "icon",
@@ -612,18 +612,6 @@
      }
     },
     {
-     "el": "caption",
-     "text": "1 BHI COGNIZABLE = POORA CASE COGNIZABLE",
-     "at": {
-      "line": "l11",
-      "word": "पूरा",
-      "offset": 0.0
-     },
-     "y": 1400,
-     "size": 64,
-     "style": "gold"
-    },
-    {
      "el": "fx",
      "kind": "sparkles",
      "x": 540,
@@ -633,6 +621,31 @@
       "word": "पूरा",
       "offset": 0.0
      }
+    },
+    {
+     "el": "caption",
+     "text": "1 BHI COGNIZABLE HO TO...",
+     "at": {
+      "line": "l11",
+      "word": "एक भी",
+      "offset": 0
+     },
+     "y": 1250,
+     "size": 72,
+     "style": "navy"
+    },
+    {
+     "el": "caption",
+     "text": "POORA CASE COGNIZABLE!",
+     "at": {
+      "line": "l11",
+      "word": "पूरा",
+      "offset": 0
+     },
+     "y": 1420,
+     "size": 84,
+     "style": "red",
+     "rot": -0.02
     }
    ]
   },

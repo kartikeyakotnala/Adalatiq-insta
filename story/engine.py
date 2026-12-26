@@ -403,6 +403,7 @@ def screen_draw(c, sc, t, cue):
             y += bh + 24
 
 ICONS = {}
+time_now = [0.0]   # absolute reel time, for blinking bits
 def icon(c, kind, x, y, k, label=None):
     if k <= 0.01: return
     c.save(); c.translate(x, y); c.scale(k, k)
@@ -411,6 +412,15 @@ def icon(c, kind, x, y, k, label=None):
         shape(c, C.wP([(-130, -40), (0, -120), (130, -40)], s=1), roof, INK, 6)
         for i in range(4): shape(c, C.wP([(-100 + i * 60, -30), (-76 + i * 60, -30), (-76 + i * 60, 90), (-100 + i * 60, 90)], s=i), WHITE, INK, 5)
         shape(c, C.wP([(-140, 90), (140, 90), (140, 120), (-140, 120)], s=5), roof, INK, 6)
+        if kind == "police":   # siren light + star badge so it never reads as a court
+            on = (math.floor(time_now[0] * 4) % 2) == 0
+            shape(c, RR(-34, -168, 34, -118, 14), (255, 255, 255), INK, 5)
+            shape(c, RR(-30, -164, 0, -122, 10), (232, 60, 60) if on else (150, 60, 60))
+            shape(c, RR(0, -164, 30, -122, 10), (60, 110, 240) if not on else (50, 70, 140))
+            if on: shape(c, E(-15, -143, 46), (255, 80, 80, 50))
+            else: shape(c, E(15, -143, 46), (80, 130, 255, 50))
+            pts = [(0 + (30 if i % 2 == 0 else 13) * math.sin(i * math.pi / 5), -62 - (30 if i % 2 == 0 else 13) * math.cos(i * math.pi / 5)) for i in range(10)]
+            shape(c, PL(pts), GOLD, INK, 4)
     elif kind == "shop":
         shape(c, C.wP([(-130, -20), (130, -20), (130, 120), (-130, 120)], s=1), (255, 236, 200), INK, 6)
         for i in range(5): shape(c, C.wP([(-130 + i * 52, -80), (-78 + i * 52, -80), (-78 + i * 52, -20), (-130 + i * 52, -20)], s=i), (232, 82, 58) if i % 2 else WHITE, INK, 5)
@@ -749,7 +759,7 @@ def draw_layer(c, layer, t, ctx, clip=None):
 def render_beat_frame(c, ep, k, t):
     b = ep.script["beats"][k]; d = ep.bend[k] - ep.bstart[k]
     ctx = {"ep": ep, "k": k, "b0": ep.bstart[k], "d": d, "cue": lambda x, k=k: ep.cue(x, k)}
-    C.BOIL[0] = math.floor((ep.bstart[k] + t) * 8) * 1.7
+    C.BOIL[0] = math.floor((ep.bstart[k] + t) * 8) * 1.7; time_now[0] = ep.bstart[k] + t
     if k > 0 and t < 0.4:           # gentle eased zoom-in on every cut
         sc = 1 + 0.06 * (1 - eio(t / 0.4))
         c.translate(W / 2, H / 2); c.scale(sc, sc); c.translate(-W / 2, -H / 2)

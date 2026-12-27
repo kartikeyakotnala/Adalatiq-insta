@@ -1,0 +1,626 @@
+{
+ "id": "073-default-bail",
+ "title": "Chargesheet nahi aayi? Default bail",
+ "status": "verified",
+ "source_post": "queue/2026-12-08-0930-073-default-bail-en/post.json",
+ "lines": [
+  {
+   "id": "l01",
+   "speaker": "narrator",
+   "text": "[dramatic] शर्मा जी का बेटा महीनों से हिरासत में है... और चार्जशीट अब तक नहीं आई!"
+  },
+  {
+   "id": "l02",
+   "speaker": "sharma",
+   "text": "[worried, nervous] वकील साहब ने 'डिफ़ॉल्ट बेल' बोला... ये क्या होता है भाई?"
+  },
+  {
+   "id": "l03",
+   "speaker": "narrator",
+   "text": "[friendly, clear] सुनिए शर्मा जी। हिरासत की क़ानूनी सीमा पूरी हो जाए, और चार्जशीट दाख़िल न हो — तो आरोपी को बेल पर छोड़ा जाएगा, अगर वो बेल बॉन्ड भरने को तैयार हो, और भर दे। अदालतें इसे डिफ़ॉल्ट बेल कहती हैं।"
+  },
+  {
+   "id": "l04",
+   "speaker": "narrator",
+   "text": "[clear] सीमाएँ दो हैं — नब्बे दिन, अगर अपराध में मौत, उम्रक़ैद, या दस साल या उससे ज़्यादा की क़ैद की सज़ा हो सकती हो। बाक़ी सभी अपराधों में — साठ दिन।"
+  },
+  {
+   "id": "l05",
+   "speaker": "narrator",
+   "text": "[firm] सुप्रीम कोर्ट के मुताबिक़, शर्तें पूरी होने पर ये अनुच्छेद इक्कीस के तहत मौलिक अधिकार है। इसके लिए कोई और वजह दिखाने की ज़रूरत नहीं।"
+  },
+  {
+   "id": "l06",
+   "speaker": "sharma",
+   "text": "[urgent] तो अर्ज़ी कब देनी है?"
+  },
+  {
+   "id": "l07",
+   "speaker": "narrator",
+   "text": "[urgent, clear] सीमा पूरी होते ही — चार्जशीट आने से पहले! अर्ज़ी का लिखित होना भी ज़रूरी नहीं। अगर दावा किए बिना चार्जशीट आ गई — तो ये हक़ ख़त्म।"
+  },
+  {
+   "id": "l08",
+   "speaker": "narrator",
+   "text": "[clear] लेकिन ध्यान रहे — बेल बॉन्ड भरना ही होगा; जब तक नहीं भरा जाता, आरोपी हिरासत में ही रहेगा। और कुछ ख़ास क़ानूनों में सीमा अलग होती है — जैसे यूएपीए में ये अवधि एक सौ अस्सी दिन तक बढ़ाई जा सकती है।"
+  },
+  {
+   "id": "l09",
+   "speaker": "sharma",
+   "text": "[relieved, determined] अब तुरंत वकील साहब से बात करता हूँ — सीमा पूरी हो गई हो, तो चार्जशीट से पहले अर्ज़ी!"
+  },
+  {
+   "id": "l10",
+   "speaker": "narrator",
+   "text": "[uplifting, punchy] ऐसे ही अपने हक़ जानने के लिए — AdalatIQ डॉट कॉम। फ्री, किसी भी भाषा में।"
+  },
+  {
+   "id": "l11",
+   "speaker": "narrator",
+   "text": "[warm] फ़ॉलो करो — अगला एपिसोड जल्द।"
+  }
+ ],
+ "beats": [
+  {
+   "lines": [
+    "l01"
+   ],
+   "bg": "room",
+   "music": "tense",
+   "cam": {
+    "from": [
+     540,
+     1000,
+     1.0
+    ],
+    "to": [
+     540,
+     980,
+     1.1
+    ]
+   },
+   "elements": [
+    {
+     "el": "char",
+     "who": "sharma",
+     "x": 330,
+     "y": 1600,
+     "s": 1.0,
+     "mood": "nervous",
+     "chai": false
+    },
+    {
+     "el": "clock",
+     "style": "wall",
+     "x": 790,
+     "y": 820,
+     "r": 170,
+     "time": "11:50"
+    },
+    {
+     "el": "caption",
+     "text": "MAHINON SE HIRASAT...",
+     "at": {
+      "line": "l01",
+      "word": "महीनों",
+      "offset": 0.0
+     },
+     "y": 330,
+     "size": 84,
+     "style": "plain_gold"
+    },
+    {
+     "el": "caption",
+     "text": "CHARGESHEET NAHI AAYI!",
+     "at": {
+      "line": "l01",
+      "word": "चार्जशीट",
+      "offset": 0.0
+     },
+     "y": 470,
+     "size": 76,
+     "style": "red",
+     "rot": -0.02
+    }
+   ]
+  },
+  {
+   "lines": [
+    "l02"
+   ],
+   "bg": "room",
+   "cam": {
+    "from": [
+     540,
+     1000,
+     1.0
+    ],
+    "to": [
+     540,
+     1040,
+     1.08
+    ]
+   },
+   "elements": [
+    {
+     "el": "char",
+     "who": "sharma",
+     "x": 540,
+     "y": 1650,
+     "s": 1.1,
+     "mood": "nervous",
+     "chai": false
+    },
+    {
+     "el": "fx",
+     "kind": "qmarks",
+     "x": 540,
+     "y": 1000,
+     "at": {
+      "line": "l02",
+      "word": "क्या",
+      "offset": 0.0
+     }
+    },
+    {
+     "el": "caption",
+     "text": "\"DEFAULT BAIL\"??",
+     "at": {
+      "line": "l02",
+      "word": "डिफ़ॉल्ट",
+      "offset": 0.0
+     },
+     "y": 330,
+     "size": 96,
+     "style": "gold"
+    }
+   ]
+  },
+  {
+   "lines": [
+    "l03"
+   ],
+   "bg": "peach",
+   "music": "calm",
+   "elements": [
+    {
+     "el": "clock",
+     "style": "sweep",
+     "x": 540,
+     "y": 900,
+     "r": 260,
+     "at": {
+      "line": "l03",
+      "word": "सीमा",
+      "offset": 0.0
+     }
+    },
+    {
+     "el": "caption",
+     "text": "SEEMA POORI + CHARGESHEET NAHI",
+     "at": {
+      "line": "l03",
+      "word": "चार्जशीट",
+      "offset": 0.0
+     },
+     "y": 330,
+     "size": 70,
+     "style": "navy"
+    },
+    {
+     "el": "caption",
+     "text": "= BAIL PAR RIHAAI KA HAQ",
+     "at": {
+      "line": "l03",
+      "word": "बेल",
+      "offset": 0.0
+     },
+     "y": 1300,
+     "size": 84,
+     "style": "gold"
+    },
+    {
+     "el": "caption",
+     "text": "BAIL BOND BHARNE PAR",
+     "at": {
+      "line": "l03",
+      "word": "तैयार",
+      "offset": 0.0
+     },
+     "y": 1430,
+     "size": 60,
+     "style": "navy"
+    },
+    {
+     "el": "caption",
+     "text": "DEFAULT BAIL",
+     "at": {
+      "line": "l03",
+      "word": "अदालतें",
+      "offset": 0.0
+     },
+     "y": 1570,
+     "size": 84,
+     "style": "red",
+     "rot": -0.02
+    },
+    {
+     "el": "caption",
+     "text": "BNSS 2023 · Sec 187(3)",
+     "at": 0.2,
+     "y": 470,
+     "size": 44,
+     "style": "navy"
+    }
+   ]
+  },
+  {
+   "lines": [
+    "l04"
+   ],
+   "bg": "lemon",
+   "elements": [
+    {
+     "el": "caption",
+     "text": "DO SEEMAYEIN",
+     "at": 0.1,
+     "y": 330,
+     "size": 96,
+     "style": "gold"
+    },
+    {
+     "el": "bignum",
+     "text": "90 DIN",
+     "x": 540,
+     "y": 760,
+     "size": 170,
+     "at": {
+      "line": "l04",
+      "word": "नब्बे",
+      "offset": 0.0
+     }
+    },
+    {
+     "el": "caption",
+     "text": "MAUT / UMRAQAID / 10+ SAAL",
+     "at": {
+      "line": "l04",
+      "word": "मौत",
+      "offset": 0.0
+     },
+     "y": 1000,
+     "size": 62,
+     "style": "navy"
+    },
+    {
+     "el": "bignum",
+     "text": "60 DIN",
+     "x": 540,
+     "y": 1280,
+     "size": 170,
+     "at": {
+      "line": "l04",
+      "word": "बाक़ी",
+      "offset": 0.0
+     }
+    },
+    {
+     "el": "caption",
+     "text": "BAAKI SABHI APRADH",
+     "at": {
+      "line": "l04",
+      "word": "बाक़ी",
+      "offset": 0.0
+     },
+     "y": 1520,
+     "size": 62,
+     "style": "navy"
+    }
+   ]
+  },
+  {
+   "lines": [
+    "l05"
+   ],
+   "bg": "navy",
+   "elements": [
+    {
+     "el": "icon",
+     "kind": "court",
+     "x": 540,
+     "y": 900,
+     "s": 1.6,
+     "at": 0.1
+    },
+    {
+     "el": "caption",
+     "text": "SUPREME COURT",
+     "at": 0.1,
+     "y": 330,
+     "size": 84,
+     "style": "plain_gold"
+    },
+    {
+     "el": "caption",
+     "text": "ART. 21: MAULIK ADHIKAR",
+     "at": {
+      "line": "l05",
+      "word": "अनुच्छेद",
+      "offset": 0.0
+     },
+     "y": 1250,
+     "size": 76,
+     "style": "gold"
+    },
+    {
+     "el": "caption",
+     "text": "KOI AUR VAJAH ZAROORI NAHI",
+     "at": {
+      "line": "l05",
+      "word": "वजह",
+      "offset": 0.0
+     },
+     "y": 1400,
+     "size": 64,
+     "style": "white"
+    },
+    {
+     "el": "caption",
+     "text": "Bikramjit Singh v. State of Punjab, 2020",
+     "at": 0.3,
+     "y": 460,
+     "size": 40,
+     "style": "small"
+    }
+   ]
+  },
+  {
+   "lines": [
+    "l06",
+    "l07"
+   ],
+   "bg": "alert",
+   "music": "urgent",
+   "elements": [
+    {
+     "el": "char",
+     "who": "sharma",
+     "x": 540,
+     "y": 1680,
+     "s": 0.85,
+     "mood": [
+      [
+       0,
+       "nervous"
+      ],
+      [
+       {
+        "line": "l07"
+       },
+       "shock"
+      ]
+     ],
+     "chai": false,
+     "until": {
+      "line": "l07"
+     }
+    },
+    {
+     "el": "caption",
+     "text": "ARZI KAB?",
+     "at": {
+      "line": "l06"
+     },
+     "y": 330,
+     "size": 110,
+     "style": "plain",
+     "until": {
+      "line": "l07"
+     }
+    },
+    {
+     "el": "rule",
+     "num": 1,
+     "line1": "CHARGESHEET SE PEHLE",
+     "line2": "ARZI DO (LIKHIT ZAROORI NAHI)",
+     "at": {
+      "line": "l07"
+     },
+     "at1": {
+      "line": "l07",
+      "word": "पहले",
+      "offset": 0.0
+     },
+     "at2": {
+      "line": "l07",
+      "word": "लिखित",
+      "offset": 0.0
+     }
+    },
+    {
+     "el": "icon",
+     "kind": "document",
+     "x": 540,
+     "y": 980,
+     "s": 1.2,
+     "at": {
+      "line": "l07"
+     }
+    },
+    {
+     "el": "caption",
+     "text": "BINA DAAWA CHARGESHEET AAYI? HAQ KHATAM",
+     "at": {
+      "line": "l07",
+      "word": "दावा",
+      "offset": 0.0
+     },
+     "y": 1400,
+     "size": 70,
+     "style": "red"
+    }
+   ]
+  },
+  {
+   "lines": [
+    "l08"
+   ],
+   "bg": "sky",
+   "music": "calm",
+   "elements": [
+    {
+     "el": "rule",
+     "num": 2,
+     "line1": "BAIL BOND BHARNA HOGA",
+     "line2": "NAHI BHARA TO HIRASAT JAARI",
+     "at": {
+      "line": "l08"
+     },
+     "at1": {
+      "line": "l08",
+      "word": "बेल",
+      "offset": 0.0
+     },
+     "at2": {
+      "line": "l08",
+      "word": "हिरासत",
+      "offset": 0.0
+     }
+    },
+    {
+     "el": "caption",
+     "text": "UAPA MEIN BADH SAKTI HAI",
+     "at": {
+      "line": "l08",
+      "word": "ख़ास",
+      "offset": 0.0
+     },
+     "y": 900,
+     "size": 76,
+     "style": "navy"
+    },
+    {
+     "el": "bignum",
+     "text": "180 DIN TAK",
+     "x": 540,
+     "y": 1200,
+     "size": 140,
+     "at": {
+      "line": "l08",
+      "word": "एक सौ अस्सी",
+      "offset": 0.0
+     }
+    }
+   ]
+  },
+  {
+   "lines": [
+    "l09"
+   ],
+   "bg": "room",
+   "music": "bright",
+   "elements": [
+    {
+     "el": "char",
+     "who": "sharma",
+     "x": 540,
+     "y": 1650,
+     "s": 1.15,
+     "mood": "happy",
+     "chai": false
+    },
+    {
+     "el": "caption",
+     "text": "SEEMA POORI? TURANT ARZI!",
+     "at": 0.1,
+     "y": 330,
+     "size": 96,
+     "style": "gold"
+    },
+    {
+     "el": "fx",
+     "kind": "sparkles",
+     "x": 540,
+     "y": 1000,
+     "at": 0.2
+    }
+   ]
+  },
+  {
+   "lines": [
+    "l10",
+    "l11"
+   ],
+   "bg": "navy",
+   "elements": [
+    {
+     "el": "endcard",
+     "cues": [
+      {
+       "line": "l10"
+      },
+      {
+       "line": "l10",
+       "word": "AdalatIQ",
+       "offset": 0.0
+      },
+      {
+       "line": "l11"
+      }
+     ],
+     "ask": "Agla episode jald!",
+     "cta": "FOLLOW KARO!",
+     "share": "Like & share @adalatiq"
+    },
+    {
+     "el": "char",
+     "who": "rahul",
+     "x": 540,
+     "y": 1840,
+     "s": 0.5,
+     "mood": "happy",
+     "pose": "thumbs",
+     "space": "screen"
+    }
+   ]
+  }
+ ],
+ "series": {
+  "name": "AdalatIQ Awareness Series",
+  "ep": 3,
+  "after": "l01"
+ },
+ "cover": {
+  "bg": "room",
+  "tag": "KNOW YOUR RIGHTS",
+  "title1": "CHARGESHEET",
+  "title2": "NAHI AAYI?",
+  "elements": [
+   {
+    "el": "char",
+    "who": "sharma",
+    "x": 330,
+    "y": 1600,
+    "s": 1.0,
+    "mood": "nervous",
+    "chai": false,
+    "space": "screen"
+   },
+   {
+    "el": "clock",
+    "style": "wall",
+    "x": 790,
+    "y": 1150,
+    "r": 170,
+    "time": "11:50",
+    "space": "screen"
+   }
+  ]
+ },
+ "speed": 1.2,
+ "verification": {
+  "report": "story/episodes/073-default-bail/factcheck.md",
+  "checked": "2026-12-27",
+  "fixes": "All required fixes (l03, l04, l07, l08, l09, 8 on-screen texts, caption ✅1, ✅2, ✅6, ✅7) applied verbatim."
+ }
+}

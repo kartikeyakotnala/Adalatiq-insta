@@ -355,17 +355,19 @@
        [
         "Driving Licence",
         "Issued"
-       ],
-       [
-        "Vehicle RC",
-        "Issued"
        ]
       ],
       "check_at": {
        "line": "l04",
        "word": "मान्य",
        "offset": 0.0
-      }
+      },
+      "note": "Vehicle RC · Issued"
+     },
+     "from": {
+      "line": "l04",
+      "word": "डिजीलॉकर",
+      "offset": 0
      }
     },
     {

@@ -57,3 +57,18 @@ Every MPU reel is an episode of the **AdalatIQ Awareness Series**.
   `tighten` leaves a ~1 s silent gap after the hook; the renderer plays the series card there (wipe in, "EPISODE N" badge, wipe out) with its own whoosh + chime. The cover badge shows "EP N" automatically (leave `cover.ep` out).
 - The card is on screen only: the narrator does not say the episode number.
 - In the publish commit, bump `next_ep` in story/series.json by 1. Never reuse a number.
+
+## Mass-appeal rule (from 2026-12-27, owner feedback)
+Reels must feel like the coin episode: an everyday situation most people face, one simple answer.
+
+**Picking the topic.** MPU does NOT take the next queue folder in date order. It takes the first topic in
+`story/reel_priority.txt` that is still in queue/ and posts that topic's carousel + reel together (publish with mode=reel-folder
+with `-f inputs[mode]=batch -f inputs[folder]=<queue folder name>`: batch mode with FOLDER posts just that topic). Technical topics (PIL, power of attorney, caveat, HUF, plea bargaining, certified copy,
+summons, etc.) are not made into reels; they stay as carousel-only posts for later.
+
+**Writing the script.**
+- One relatable situation, told through Rahul (or Priya/Sharma ji) with a funny or emotional moment. Hook = the situation, not the law.
+- At most 3 takeaways, in plain bol-chaal Hindi. No section numbers, case names or legal terms in the voice. If a term is unavoidable, say it once in simple words.
+- End with one clear "ab kya karein" action (helpline number, app, portal, or who to complain to).
+- Target 40–50 seconds. Sources go in the reel caption (and small on-screen refs at most), never in the voice.
+- Accuracy rules don't change: everything still comes from post.json and passes the independent fact-check.

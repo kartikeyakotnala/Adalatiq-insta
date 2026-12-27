@@ -243,7 +243,12 @@ def main():
         if run_is_stale():
             return
         count = int(os.environ.get("COUNT") or 4)
-        folders = pick_batch(count)
+        if os.environ.get("FOLDER"):   # MPU: post one chosen topic (all its languages), not the next in date order
+            t = topic_of(QUEUE / os.environ["FOLDER"])
+            folders = sorted((p for p in QUEUE.iterdir() if p.is_dir() and topic_of(p) == t),
+                             key=lambda g: (g.name.rsplit("-", 1)[1] != "en", g.name))
+        else:
+            folders = pick_batch(count)
         if not folders:
             print("The queue is empty. Nothing to post.")
             return

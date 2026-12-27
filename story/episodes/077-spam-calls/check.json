@@ -1,0 +1,15 @@
+{
+  "ok": true,
+  "problems": [],
+  "warnings": [
+    "beat 2: caption \"KUCH NAHI CHAHIYE!\" shrunk to fit",
+    "beat 3: caption \"PROMO CALLS + SMS BLOCK\" shrunk to fit",
+    "beat 4: caption \"UNREGISTERED SPAMMER?\" shrunk to fit",
+    "beat 5: caption \"PEHLI BAAR: 15 DIN OUTGOING BAND\" shrunk to fit",
+    "beat 5: caption \"DOBARA: 1 SAAL CONNECTION CUT!\" shrunk to fit",
+    "beat 6: caption \"FRAUD CALL? (KYC WAGERAH)\" shrunk to fit",
+    "beat 6: caption \"PAISE GAYE? TURANT 1930\" shrunk to fit",
+    "voice/bed check skipped: name 'M' is not defined"
+  ],
+  "duration": 49.79
+}

@@ -144,26 +144,48 @@ language codes, e.g. `- [x] Question — 003 (en, ta)`.
 - [x] My children have taken my property and abandoned me. What can I do? — 068 (en)
 - [ ] What is the legal age of marriage in India? — drafted as 069 on 2026-11-29, not used: repeats most of 066 (child marriage); redrafted as 085 on 2026-12-06 (reserve, not used)
 - [x] Is stalking a crime? — 070 (en)
-- [ ] How do I get a free seat in a private school under the RTE Act?
-- [ ] What rights does the law give transgender persons?
-- [ ] What job reservations and rights do persons with disabilities have?
-- [ ] What free legal and medical help is there for acid attack survivors?
-- [ ] What benefits do senior citizens get under central schemes?
+- [x] How do I get a free seat in a private school under the RTE Act? — 121 (en)
+- [ ] What rights does the law give transgender persons? — skipped 2026-12-27: 2026 amendment (in force 25 May 2026) changed the definition and certificate process; validity pending in the Supreme Court and no matching Rules found
+- [x] What job reservations and rights do persons with disabilities have? — 122 (en)
+- [x] What free legal and medical help is there for acid attack survivors? — 123 (en)
+- [x] What benefits do senior citizens get under central schemes? — 124 (en)
 
 ## Roads, vehicles and daily life
-- [ ] What documents must I carry while driving?
-- [ ] Can traffic police take my vehicle keys?
-- [ ] What should I do after a road accident to claim compensation?
-- [ ] Is it legal to record a phone call without telling the other person?
-- [ ] My neighbour is creating noise late at night. What can I do?
-- [ ] Can a hospital refuse emergency treatment?
-- [ ] Can a hospital hold a patient or body until the bill is paid?
-- [ ] Can a school refuse admission or hold my child's TC over unpaid fees?
-- [ ] Is ragging a crime and how do I report it?
-- [ ] What are my rights if my flight is delayed or cancelled?
-- [ ] What are my rights if my train is cancelled or late?
-- [ ] Is it legal to fly a drone in India?
-- [ ] Who pays compensation in a hit-and-run accident?
-- [ ] Can I get a copy of my medical records from a hospital?
-- [ ] How do I transfer vehicle ownership after buying or selling a used vehicle?
-- [ ] What is the punishment for drunk driving?
+- [x] What documents must I carry while driving? — 125 (en)
+- [ ] Can traffic police take my vehicle keys? — skipped 2026-12-27: no official text deals with keys (MV Act s.207 covers detaining the vehicle only)
+- [x] What should I do after a road accident to claim compensation? — 126 (en)
+- [ ] Is it legal to record a phone call without telling the other person? — skipped 2026-12-27: rests on case law, no statute or official text settles it
+- [x] My neighbour is creating noise late at night. What can I do? — 127 (en)
+- [x] Can a hospital refuse emergency treatment? — 128 (en)
+- [ ] Can a hospital hold a patient or body until the bill is paid? — skipped 2026-12-27: only the Charter of Patients' Rights (advisory to States) touches it; not enforceable on its own
+- [x] Can a school refuse admission or hold my child's TC over unpaid fees? — 129 (en)
+- [x] Is ragging a crime and how do I report it? — 130 (en)
+- [ ] What are my rights if my flight is delayed or cancelled? — drafted 2026-12-27 but held: the DGCA passenger CAR was issued under the Aircraft Rules 1937, replaced by the Bharatiya Vayuyan Niyam 2026 from 1 Jan 2027; redo once DGCA confirms the CAR's status
+- [ ] What are my rights if my train is cancelled or late? — skipped 2026-12-27: refund rules amended twice in 2026 (incl. G.S.R. 41(E)); amended text not found on an official site
+- [x] Is it legal to fly a drone in India? — 131 (en)
+- [x] Who pays compensation in a hit-and-run accident? — 132 (en)
+- [x] Can I get a copy of my medical records from a hospital? — 133 (en)
+- [x] How do I transfer vehicle ownership after buying or selling a used vehicle? — 134 (en)
+- [ ] What is the punishment for drunk driving? — drafted and fact-checked 2026-12-27 (fixes: fines are 'up to', s.203 needs reasonable suspicion) but not used: 14 posts already filled; redo first next week
+
+## More everyday questions (added 2026-12-27)
+- [ ] I lost my phone and money was taken through UPI. Will the bank refund me?
+- [ ] Is a helmet compulsory for the pillion rider too?
+- [ ] Can a minor drive a vehicle, and who is punished if they do?
+- [ ] What happens if I drive without vehicle insurance?
+- [ ] What is the punishment for using a mobile phone while driving?
+- [ ] I found someone's lost wallet or money. What does the law expect me to do?
+- [ ] Is there a legal limit on cash transactions?
+- [ ] What is a prohibitory order (the old Section 144), and what if I break it?
+- [ ] Can I be punished for forwarding fake news or rumours online?
+- [ ] What rights do gig and platform workers have?
+- [ ] How do I register a trademark for my small business?
+- [ ] What is the punishment for cheating or paper leaks in public exams?
+- [ ] What is NOTA, and what happens if NOTA gets the most votes?
+- [ ] Is sexual harassment on the street (eve-teasing) a crime?
+- [ ] How do I pledge to donate my organs, and what does the law allow?
+- [ ] What is a living will, and can I refuse life support in advance?
+- [ ] Is surrogacy legal in India, and who can opt for it?
+- [ ] What is stridhan, and can a woman get it back from her in-laws?
+- [ ] Is smoking in public places illegal?
+- [ ] How do I complain about adulterated or unsafe food?

@@ -1,0 +1,65 @@
+{
+  "id": "126-accident-compensation",
+  "lang": "en",
+  "hook": "I was hurt in a road accident. Can I get **compensation**?",
+  "hook_q": "How do I claim compensation after a road accident?",
+  "slides": [
+    {
+      "title": "Treatment first, **cashless.**",
+      "body": "Under **PM RAHAT**, any road accident victim of a motor vehicle gets cashless treatment up to ₹1.5 lakh, for up to 7 days from the accident, at designated hospitals.",
+      "note": "Dial 112 to find the nearest one",
+      "ref": "Motor Vehicles Act 1988 · Sec 162; PM RAHAT (S.O. 952(E), 2026); MoRTH via PIB, 11.03.2026"
+    },
+    {
+      "title": "The accident must be **reported.**",
+      "body": "If no police officer is present, the driver must report at the nearest police station **within 24 hours.** Police prepare an accident information report and send it to the Claims Tribunal.",
+      "ref": "Motor Vehicles Act 1988 · Sec 134(b), 159"
+    },
+    {
+      "title": "Claim at the **Claims Tribunal.**",
+      "body": "Apply to the Motor Accidents Claims Tribunal where the accident happened, where you live or work, or where the other side lives. The Tribunal will treat the **police report** as your application.",
+      "ref": "Motor Vehicles Act 1988 · Sec 165(1), 166(2), 166(4)"
+    },
+    {
+      "title": "Who can **apply.**",
+      "list": [
+        "The injured person",
+        "The owner of damaged property",
+        "Legal heirs, if the victim died",
+        "An agent authorised by the injured person"
+      ],
+      "ref": "Motor Vehicles Act 1988 · Sec 166(1)"
+    },
+    {
+      "title": "Watch the **deadline.**",
+      "timeline": [
+        {
+          "date": "Within 6 months",
+          "text": "File your claim, from the accident date"
+        },
+        {
+          "date": "Up to 12 more months",
+          "text": "Only if the Tribunal accepts sufficient cause"
+        },
+        {
+          "date": "Within 12 months of filing",
+          "text": "Tribunal must try to decide, or record reasons for delay"
+        }
+      ],
+      "ref": "Motor Vehicles Act 1988 · Sec 166(3) and proviso, 168(4), as amended by Jan Vishwas Act 2026 (in force 15.08.2026)"
+    },
+    {
+      "title": "Another option: **no-fault** payout.",
+      "body": "For death or grievous hurt, the owner or insurer must pay ₹5 lakh or ₹2.5 lakh. You **need not prove fault.** If you accept this through the insurer, your Tribunal claim lapses.",
+      "note": "Hit-and-run has a separate scheme",
+      "ref": "Motor Vehicles Act 1988 · Sec 164(1), 164(2), 166(1) proviso, 149, 161"
+    }
+  ],
+  "sources": [
+    "Motor Vehicles Act, 1988 – Sections 134(b), 149, 159, 161, 162, 164(1)-(2), 165(1), 166(1)-(4), 168(4)",
+    "Jan Vishwas (Amendment of Provisions) Act, 2026 (8 of 2026) – Schedule, Sl. No. 51 (new proviso to Sec 166, new Sec 168(4)); in force for MV Act from 15 August 2026 by S.O. 4100(E)",
+    "Cashless Treatment of Road Accident Victims Scheme, 2025 (S.O. 2015(E), 5 May 2025), renamed PM RAHAT Scheme by S.O. 952(E), 19 February 2026",
+    "Ministry of Road Transport & Highways – PIB releases of 11 March 2026 and 15 December 2026"
+  ],
+  "caption": "Hurt in a road accident? Here's how to get treatment and claim compensation. 👇\n\n1️⃣ Under PM RAHAT, victims get cashless treatment up to ₹1.5 lakh for up to 7 days at designated hospitals\n2️⃣ If no police officer is present, the driver must report the accident within 24 hours\n3️⃣ File your claim at the Motor Accidents Claims Tribunal, where the accident happened or where you live\n4️⃣ File within 6 months; the Tribunal can allow up to 12 more months for sufficient cause\n5️⃣ For death or grievous hurt, a no-fault payout of ₹5 lakh or ₹2.5 lakh is available without proving fault\n\nSource: Motor Vehicles Act, 1988 (Sec 134, 162, 164, 166, 168); PM RAHAT Scheme\n\nThis post is AI-assisted and for general awareness only. It is not legal advice. For your situation, speak to a lawyer.\n\n👉 Like & follow @adalatiq for daily legal facts and know-your-rights tips\n\nStuck with a legal problem? Ask AdalatIQ free → adalatiq.com\n\n#RoadAccident #MACT #Compensation #UPSC #Constitution #Exam #Job #AdalatIQ"
+}

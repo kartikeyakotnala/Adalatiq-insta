@@ -1,0 +1,50 @@
+{
+  "id": "133-medical-records",
+  "lang": "en",
+  "hook": "The hospital won't give me my **medical records.**",
+  "hook_q": "Can I get a copy of my medical records?",
+  "slides": [
+    {
+      "title": "Yes, you can **ask.**",
+      "body": "A request for medical records can be made by the **patient**, an authorised attendant, or legal authorities. The request should be acknowledged.",
+      "ref": "IMC (Professional Conduct, Etiquette and Ethics) Regulations 2002 · Reg 1.3.2"
+    },
+    {
+      "title": "Within **72 hours.**",
+      "body": "Once you ask, the documents must be issued within **72 hours.**",
+      "ref": "IMC Ethics Regulations 2002 · Reg 1.3.2"
+    },
+    {
+      "title": "Records kept for **3 years.**",
+      "body": "Doctors must keep the medical records of indoor (admitted) patients for **3 years** from the date treatment begins.",
+      "note": "Efforts should be made to computerise records",
+      "ref": "IMC Ethics Regulations 2002 · Reg 1.3.1, 1.3.4"
+    },
+    {
+      "title": "These rules **still apply.**",
+      "body": "NMC's 2023 conduct regulations were **kept in abeyance** soon after notification. NMC continues to list the 2002 Code of Medical Ethics on its website.",
+      "ref": "National Medical Commission (nmc.org.in), notice dated 23.08.2023"
+    },
+    {
+      "title": "What the **Patients' Charter** says.",
+      "list": [
+        "Copy of case papers",
+        "Patient records",
+        "Investigation reports",
+        "Detailed, itemised bill"
+      ],
+      "ref": "Charter of Patients' Rights and Responsibilities · Item (iii), National Council for Clinical Establishments"
+    },
+    {
+      "title": "Still refused? **Complain.**",
+      "body": "Every hospital should have a time-bound **grievance redressal** system with a named grievance officer. The district registering authority's contact details should also be displayed.",
+      "ref": "Charter of Patients' Rights and Responsibilities · Item (xix)"
+    }
+  ],
+  "sources": [
+    "Indian Medical Council (Professional Conduct, Etiquette and Ethics) Regulations, 2002 – Regulation 1.3 (1.3.1, 1.3.2, 1.3.4)",
+    "National Medical Commission – Registered Medical Practitioner (Professional Conduct) Regulations, 2023 and amendment dated 23.08.2023 keeping them in abeyance",
+    "Charter of Patients' Rights and Responsibilities, approved by the National Council for Clinical Establishments (MoHFW) – Items (iii), (xix)"
+  ],
+  "caption": "Hospital not giving you your medical records? Know your rights. 👇\n\n1️⃣ A patient, an authorised attendant or legal authorities can ask for medical records\n2️⃣ The documents must be issued within 72 hours of the request\n3️⃣ Doctors must keep indoor patient records for 3 years\n4️⃣ These rules come from the 2002 Code of Medical Ethics, which NMC still lists; its 2023 regulations were kept in abeyance\n5️⃣ The Patients' Charter covers case papers, records, investigation reports and an itemised bill\n6️⃣ Refused? Use the hospital's grievance officer\n\nSource: IMC (Professional Conduct, Etiquette and Ethics) Regulations, 2002 (Reg 1.3); Charter of Patients' Rights and Responsibilities\n\nThis post is AI-assisted and for general awareness only. It is not legal advice. For your situation, speak to a lawyer.\n\n👉 Like & follow @adalatiq for daily legal facts and know-your-rights tips\n\nStuck with a legal problem? Ask AdalatIQ free → adalatiq.com\n\n#MedicalRecords #PatientRights #Healthcare #UPSC #Constitution #Exam #Job #AdalatIQ"
+}

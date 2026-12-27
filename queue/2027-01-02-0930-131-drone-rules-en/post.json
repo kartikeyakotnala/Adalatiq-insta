@@ -1,0 +1,60 @@
+{
+  "id": "131-drone-rules",
+  "lang": "en",
+  "hook": "I just bought a **drone.** Can I fly it anywhere?",
+  "hook_q": "Is it legal to fly a drone in India?",
+  "slides": [
+    {
+      "title": "Yes, under the **Drone Rules.**",
+      "body": "Flying a drone is legal if you follow the **Drone Rules, 2021**, as amended in 2022 and 2023. They cover drones weighing up to 500 kg.",
+      "ref": "Drone Rules 2021 (G.S.R. 589(E)); MoCA via PIB, 26.08.2021 & 17.02.2026"
+    },
+    {
+      "title": "Know your drone's **size.**",
+      "list": [
+        "Nano: up to 250 grams",
+        "Micro: above 250 grams, up to 2 kg",
+        "Your category decides if you need a pilot certificate"
+      ],
+      "ref": "Drone Rules 2021; MoCA backgrounder (PIB), 28.01.2022"
+    },
+    {
+      "title": "Register on **eGCA.**",
+      "body": "Before flying, register your drone on DGCA's **eGCA** platform and get a Unique Identification Number (UIN), unless your drone is exempt.",
+      "ref": "Drone Rules 2021; MoCA backgrounder (PIB), 28.01.2022; PIB explainer, 17.02.2026"
+    },
+    {
+      "title": "Check the **airspace map.**",
+      "list": [
+        "Green zone: no permission needed",
+        "Yellow zone: permission from air traffic control",
+        "Red zone: only with Central Government permission"
+      ],
+      "note": "Free to view, no login",
+      "ref": "Drone Rules 2021; MoCA backgrounder (PIB), 28.01.2022"
+    },
+    {
+      "title": "Green zone has **height limits.**",
+      "body": "In a green zone you can fly up to **400 ft (120 m).** Between 8 and 12 km from an airport's perimeter, the limit is 200 ft (60 m). Zones can change, so always check the latest airspace map on Digital Sky.",
+      "ref": "Drone Rules 2021; MoCA via PIB, 26.08.2021 & 28.01.2022"
+    },
+    {
+      "title": "Need a **pilot certificate?**",
+      "body": "Not for nano drones, or micro drones used non-commercially. Others need a **Remote Pilot Certificate**, after training at a DGCA-authorised remote pilot training organisation. Age limit: 18 to 65.",
+      "note": "Passport no longer required",
+      "ref": "Drone Rules 2021 · Rule 34; Drone (Amendment) Rules 2022 & 2023; PIB explainer, 17.02.2026"
+    },
+    {
+      "title": "Penalty up to **₹1 lakh.**",
+      "body": "Breaking the Drone Rules can attract a penalty of up to **₹1 lakh.** Register, check the map and take permission where needed.",
+      "ref": "Drone Rules 2021; MoCA via PIB, 26.08.2021"
+    }
+  ],
+  "sources": [
+    "Drone Rules, 2021 (G.S.R. 589(E), 25 August 2021) – classification, registration, airspace map, Rule 34 (Remote Pilot Certificate)",
+    "Drone (Amendment) Rules, 2022 (11 February 2022) – Remote Pilot Certificate by authorised remote pilot training organisation",
+    "Drone (Amendment) Rules, 2023 (27 September 2023) – Form D-4: passport or government ID and address proof",
+    "Ministry of Civil Aviation – PIB release 26.08.2021, backgrounder 28.01.2022, PIB explainer 'India's Drone Ecosystem' 17.02.2026"
+  ],
+  "caption": "Bought a drone? Here's when you can legally fly it in India. 👇\n\n1️⃣ Drones are legal under the Drone Rules, 2021 (amended 2022 and 2023)\n2️⃣ Nano drones are up to 250 g; micro drones are above 250 g, up to 2 kg\n3️⃣ Register your drone on DGCA's eGCA platform and get a UIN, unless exempt\n4️⃣ Check the airspace map: green needs no permission, yellow needs ATC permission, red needs Central Government permission\n5️⃣ No Remote Pilot Certificate needed for nano drones or non-commercial micro drones\n6️⃣ Violations can attract a penalty of up to ₹1 lakh\n\nSource: Drone Rules, 2021 (incl. Rule 34), as amended 2022 and 2023; Ministry of Civil Aviation\n\nThis post is AI-assisted and for general awareness only. It is not legal advice. For your situation, speak to a lawyer.\n\n👉 Like & follow @adalatiq for daily legal facts and know-your-rights tips\n\nStuck with a legal problem? Ask AdalatIQ free → adalatiq.com\n\n#DroneRules #DigitalSky #DGCA #UPSC #Constitution #Exam #Job #AdalatIQ"
+}

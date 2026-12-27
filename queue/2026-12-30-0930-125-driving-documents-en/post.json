@@ -1,0 +1,56 @@
+{
+  "id": "125-driving-documents",
+  "lang": "en",
+  "hook": "Traffic police stopped me. **Which papers** do I need?",
+  "hook_q": "What documents must I carry while driving?",
+  "slides": [
+    {
+      "title": "The **four** basics.",
+      "list": [
+        "Driving licence",
+        "Certificate of registration (RC)",
+        "Certificate of insurance",
+        "Pollution under control (PUC) certificate"
+      ],
+      "ref": "Motor Vehicles Act 1988 · Sec 158(1)"
+    },
+    {
+      "title": "Transport vehicle? **Two more.**",
+      "body": "If you drive a transport vehicle, you must also produce the **certificate of fitness** and the permit.",
+      "ref": "Motor Vehicles Act 1988 · Sec 158(1), 130(3)"
+    },
+    {
+      "title": "Who can **ask** for them.",
+      "body": "A **police officer in uniform** can ask for your licence. For the other papers, the officer must be in uniform and authorised by the State Government, or an authorised Motor Vehicles Department officer (for insurance, fitness certificate and permit).",
+      "ref": "Motor Vehicles Act 1988 · Sec 130(1), 130(3), 158(1)"
+    },
+    {
+      "title": "Phone copies count, **if official.**",
+      "body": "E-documents in the **DigiLocker or mParivahan** app are legally recognised like the originals. Other e-copies are not treated the same way.",
+      "ref": "MoRTH SOP on electronic documents (PIB, 20.09.2019); Central Motor Vehicles Rules, amended Nov 2018"
+    },
+    {
+      "title": "Verified online? **No paper demand.**",
+      "body": "If the officer validates your documents electronically, the physical copies **shall not be demanded**, even where an offence calls for seizing them.",
+      "note": "Rule in force since 1 Oct 2020",
+      "ref": "Central Motor Vehicles Rules 1989, amended by G.S.R. 584(E); MoRTH via PIB, 26.09.2020"
+    },
+    {
+      "title": "Left them at home? **7 days.**",
+      "body": "You are not convicted for failing to show a document if you produce it within **seven days** at the police station you name to the officer. This does not cover transport vehicle drivers.",
+      "ref": "Motor Vehicles Act 1988 · Sec 158(3)"
+    },
+    {
+      "title": "Licence just **expired?**",
+      "body": "Your driving licence now stays effective for **30 days** after its expiry date. Renew it in time.",
+      "ref": "Motor Vehicles Act 1988 · Sec 14(2) proviso, inserted by Jan Vishwas Act 2026 (in force 15.08.2026)"
+    }
+  ],
+  "sources": [
+    "Motor Vehicles Act, 1988 – Sections 14(2), 130(1), 130(3), 158(1), 158(3)",
+    "Jan Vishwas (Amendment of Provisions) Act, 2026 (8 of 2026) – Schedule, Sl. No. 51; commencement for MV Act by S.O. 4100(E), 24 July 2026",
+    "Central Motor Vehicles Rules, 1989 – as amended by G.S.R. 584(E), 25 September 2020 (MoRTH press release, PIB, 26 September 2020)",
+    "Ministry of Road Transport & Highways – SOP for Acceptance of Transport Related Information in Electronic Form (PIB, 20 September 2019)"
+  ],
+  "caption": "Stopped by traffic police and unsure which papers to show? Here's what the law says. 👇\n\n1️⃣ Carry your driving licence, RC, insurance certificate and PUC certificate\n2️⃣ Transport vehicles also need a fitness certificate and permit\n3️⃣ Documents in DigiLocker or mParivahan are legally recognised like the originals\n4️⃣ If your documents are validated electronically, physical copies shall not be demanded\n5️⃣ Forgot a document? Produce it within 7 days at the police station you name (not for transport vehicle drivers)\n6️⃣ An expired driving licence now stays effective for 30 days after expiry\n\nSource: Motor Vehicles Act, 1988 (Sec 14, 130, 158); Central Motor Vehicles Rules, 1989\n\nThis post is AI-assisted and for general awareness only. It is not legal advice. For your situation, speak to a lawyer.\n\n👉 Like & follow @adalatiq for daily legal facts and know-your-rights tips\n\nStuck with a legal problem? Ask AdalatIQ free → adalatiq.com\n\n#DrivingLicence #TrafficRules #DigiLocker #UPSC #Constitution #Exam #Job #AdalatIQ"
+}

@@ -1,0 +1,55 @@
+{
+  "id": "134-vehicle-transfer",
+  "lang": "en",
+  "hook": "I sold my bike, but the RC is **still in my name.**",
+  "hook_q": "How do I transfer vehicle ownership?",
+  "slides": [
+    {
+      "title": "Seller: report within **14 days.**",
+      "body": "If the vehicle is registered in the same State, the seller must report the transfer to the registering authority within **14 days.** If it's registered in another State: 45 days.",
+      "ref": "Motor Vehicles Act 1988 · Sec 50(1)(a)"
+    },
+    {
+      "title": "Buyer: apply within **30 days.**",
+      "body": "The buyer must report the transfer within **30 days** to the registering authority where the vehicle is normally kept, with the RC, the fee and the seller's report.",
+      "ref": "MV Act 1988 · Sec 50(1)(b)"
+    },
+    {
+      "title": "The **forms** you need.",
+      "list": [
+        "Form 29: notice of transfer of ownership",
+        "Form 30: application for transfer",
+        "Financier's consent, if there's a loan",
+        "Insurance certificate with Form 30"
+      ],
+      "ref": "Central Motor Vehicles Rules 1989 · Rule 55, Forms 29 & 30"
+    },
+    {
+      "title": "Apply **online** on Vahan.",
+      "body": "Where your State offers it, apply on the **Vahan** portal. It has separate options for seller, buyer and transfer by succession.",
+      "ref": "Vahan (vahan.parivahan.gov.in); State Transport Departments"
+    },
+    {
+      "title": "Owner died? **Successor** applies.",
+      "body": "If the owner dies, the person who **succeeds to the vehicle** must apply for transfer, in the manner, fee and time period prescribed.",
+      "ref": "MV Act 1988 · Sec 50(2)"
+    },
+    {
+      "title": "Missed the **deadline?**",
+      "body": "The registering authority can ask you to pay an amount for the delay, in place of action under Section 177. If you don't pay, action under Section 177 can follow.",
+      "ref": "MV Act 1988 · Sec 50(3)–(5)"
+    },
+    {
+      "title": "Selling via a **dealer?**",
+      "body": "From **1 January 2027**, new rules apply to used vehicles handed to authorised dealers. You get 10 days to take the vehicle back, and ownership formally changes only through Form 30.",
+      "ref": "Central Motor Vehicles (Eighteenth Amendment) Rules 2026; MoRTH via PIB, 16.12.2026"
+    }
+  ],
+  "sources": [
+    "Motor Vehicles Act, 1988 – Section 50 (transfer of ownership)",
+    "Central Motor Vehicles Rules, 1989 – Rule 55, Forms 29 and 30",
+    "Central Motor Vehicles (Eighteenth Amendment) Rules, 2026 – sale of used vehicles through authorised dealers, from 1 January 2027 (MoRTH via PIB, 16.12.2026)",
+    "Vahan portal (vahan.parivahan.gov.in) – transfer of ownership services, via State Transport Departments"
+  ],
+  "caption": "Sold or bought a used vehicle? Get the RC transferred on time. 👇\n\n1️⃣ Seller must report the sale within 14 days (45 days if the vehicle is registered in another State)\n2️⃣ Buyer must apply within 30 days to the registering authority\n3️⃣ Use Form 29 (notice) and Form 30 (application); a financier's consent is needed if there's a loan\n4️⃣ Where your State offers it, apply online on the Vahan portal\n5️⃣ Delay can mean paying an amount instead of action under Section 177\n6️⃣ From 1 January 2027, new rules apply to sales through authorised dealers\n\nSource: Motor Vehicles Act, 1988 (Sec 50); Central Motor Vehicles Rules, 1989 (Rule 55, Forms 29 & 30)\n\nThis post is AI-assisted and for general awareness only. It is not legal advice. For your situation, speak to a lawyer.\n\n👉 Like & follow @adalatiq for daily legal facts and know-your-rights tips\n\nStuck with a legal problem? Ask AdalatIQ free → adalatiq.com\n\n#VehicleTransfer #RTO #MotorVehiclesAct #UPSC #Constitution #Exam #Job #AdalatIQ"
+}

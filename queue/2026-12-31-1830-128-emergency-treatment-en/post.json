@@ -1,0 +1,55 @@
+{
+  "id": "128-emergency-treatment",
+  "lang": "en",
+  "hook": "The hospital said **pay first**, then we'll treat.",
+  "hook_q": "Can a hospital refuse emergency treatment?",
+  "slides": [
+    {
+      "title": "Road accident? Treat **immediately.**",
+      "body": "Every registered doctor, or the doctor on duty in a hospital, must immediately attend to a person injured in a motor accident and give medical aid **without waiting for procedural formalities.**",
+      "ref": "Motor Vehicles Act 1988 · Sec 134(a)"
+    },
+    {
+      "title": "**Cashless** care up to ₹1.5 lakh.",
+      "body": "Road accident victims get cashless treatment of up to **₹1.5 lakh per victim**, for up to 7 days from the accident, at designated hospitals. Hospitals empanelled under AB PM-JAY are designated hospitals.",
+      "note": "112 can guide you to one",
+      "ref": "PM RAHAT Scheme (S.O. 2015(E), renamed by S.O. 952(E)) · MV Act Sec 162; PIB, 29.01.2026"
+    },
+    {
+      "title": "Helping a victim? You're **protected.**",
+      "list": [
+        "No civil or criminal action against you, unless you were negligent",
+        "No one can force you to give your name or address",
+        "You must be treated respectfully, without discrimination",
+        "Being a witness is your choice"
+      ],
+      "note": "Reward: ₹25,000 under Rah-Veer",
+      "ref": "MV Act 1988 · Sec 134A; Good Samaritan Rules 2020 (GSR 594(E)); PIB, 04.01.2026"
+    },
+    {
+      "title": "Rape or acid attack: **free treatment.**",
+      "body": "Every hospital, public or private, must **immediately** give free first-aid or medical treatment to victims of rape and related sexual offences, acid attack and certain POCSO offences, and inform the police.",
+      "ref": "BNSS 2023 · Sec 397 (BNS Sec 64–68, 70, 71, 124(1); POCSO Sec 4, 6, 8, 10)"
+    },
+    {
+      "title": "Refusing is a **crime.**",
+      "body": "A person in charge of a hospital who breaks this duty can be punished with **jail up to one year**, or a fine, or both.",
+      "ref": "Bharatiya Nyaya Sanhita 2023 · Sec 200"
+    },
+    {
+      "title": "Other emergencies: **depends on your State.**",
+      "body": "The Clinical Establishments Act says a hospital must give the treatment needed to **stabilise an emergency**, within its staff and facilities. But it applies only in States and UTs where it is in force.",
+      "note": "Not in force in Delhi",
+      "ref": "Clinical Establishments (Registration and Regulation) Act 2010 · Sec 1(2), 12(2); MoHFW"
+    }
+  ],
+  "sources": [
+    "Motor Vehicles Act, 1988 – Sections 134(a), 134A (inserted by Act 32 of 2019), 162",
+    "Motor Vehicles (Protection of Good Samaritans) Rules, 2020 – G.S.R. 594(E), 29 September 2020",
+    "Cashless Treatment of Road Accident Victims Scheme, 2025 – S.O. 2015(E), 5 May 2025 (MoRTH via PIB, 29 January 2026), renamed PM RAHAT Scheme by S.O. 952(E), 19 February 2026",
+    "Bharatiya Nagarik Suraksha Sanhita, 2023 – Section 397",
+    "Bharatiya Nyaya Sanhita, 2023 – Section 200",
+    "Clinical Establishments (Registration and Regulation) Act, 2010 – Sections 1(2), 12(2); MoHFW Clinical Establishments portal"
+  ],
+  "caption": "Hospital asking for money before treating an emergency? Know your rights. 👇\n\n1️⃣ In a road accident, doctors must attend to the injured immediately, without waiting for procedural formalities\n2️⃣ Road accident victims get cashless treatment up to ₹1.5 lakh, for up to 7 days, at designated hospitals\n3️⃣ A Good Samaritan who helps can't be held liable (unless negligent) or forced to give their name\n4️⃣ All hospitals must give free first-aid or treatment to victims of rape, related sexual offences and acid attack and inform the police\n5️⃣ Refusing that treatment can mean jail up to one year, or a fine, or both\n6️⃣ For other emergencies, the duty to stabilise depends on whether the Clinical Establishments Act is in force in your State\n\nSource: Motor Vehicles Act, 1988 (Sec 134, 134A, 162); BNSS, 2023 (Sec 397); BNS, 2023 (Sec 200); Clinical Establishments Act, 2010 (Sec 12)\n\nThis post is AI-assisted and for general awareness only. It is not legal advice. For your situation, speak to a lawyer.\n\n👉 Like & follow @adalatiq for daily legal facts and know-your-rights tips\n\nStuck with a legal problem? Ask AdalatIQ free → adalatiq.com\n\n#EmergencyTreatment #PatientRights #GoodSamaritan #UPSC #Constitution #Exam #Job #AdalatIQ"
+}

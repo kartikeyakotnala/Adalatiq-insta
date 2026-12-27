@@ -1,0 +1,51 @@
+{
+  "id": "127-neighbour-noise",
+  "lang": "en",
+  "hook": "My neighbour plays **loud music** late at night.",
+  "hook_q": "What can I do about late-night noise?",
+  "slides": [
+    {
+      "title": "Night means **10 pm to 6 am.**",
+      "body": "Under the noise rules, night time is 10 pm to 6 am. In residential areas the limit is **45 dB(A)** at night and 55 dB(A) during the day.",
+      "ref": "Noise Pollution (Regulation and Control) Rules 2000 · Rule 2(j), Schedule"
+    },
+    {
+      "title": "Home speakers have **limits** too.",
+      "body": "A privately owned sound system's noise at the boundary of the private place must not exceed the area's standard by **more than 5 dB(A).**",
+      "ref": "Noise Pollution Rules 2000 · Rule 5(5)"
+    },
+    {
+      "title": "No loudspeakers **at night.**",
+      "body": "Loudspeakers, music systems and amplifiers can't be used at night, except in closed premises like halls or auditoria, or in a public emergency. Loudspeakers need **written permission** at any time.",
+      "ref": "Noise Pollution Rules 2000 · Rule 5(1), 5(2)"
+    },
+    {
+      "title": "The **festival** exception.",
+      "body": "The State Government may allow loudspeakers till **12 midnight** on cultural, religious or festive occasions, for up to 15 days in a calendar year.",
+      "ref": "Noise Pollution Rules 2000 · Rule 5(3), as amended 2017"
+    },
+    {
+      "title": "Also banned at **night.**",
+      "list": [
+        "Horns in residential areas",
+        "Bursting sound-emitting firecrackers",
+        "Noisy construction equipment in residential areas"
+      ],
+      "ref": "Noise Pollution Rules 2000 · Rule 5A"
+    },
+    {
+      "title": "Complain to the **authority.**",
+      "body": "You can complain if noise is 10 dB(A) or more above the standard, or night-time rules are broken. The authority **must act** against the violator.",
+      "ref": "Noise Pollution Rules 2000 · Rule 7(1), 7(2)"
+    },
+    {
+      "title": "Who is the authority? **Your State.**",
+      "body": "It includes the District Magistrate, Police Commissioner, or a designated officer not below Deputy Superintendent of Police. Exact officers **depend on your State.**",
+      "ref": "Noise Pollution Rules 2000 · Rule 2(c)"
+    }
+  ],
+  "sources": [
+    "Noise Pollution (Regulation and Control) Rules, 2000 (under the Environment (Protection) Act, 1986), as amended up to S.O. 2555(E), 10 August 2017 – Rules 2(c), 2(j), 5(1)-(3), 5(5), 5A, 7, Schedule"
+  ],
+  "caption": "Neighbour making noise late at night? Here's what the noise rules say. 👇\n\n1️⃣ Night time is 10 pm to 6 am; the residential limit at night is 45 dB(A)\n2️⃣ Loudspeakers and music systems can't be used at night, except in closed premises or emergencies\n3️⃣ States may allow loudspeakers till midnight on festive occasions, for up to 15 days a year\n4️⃣ At night, firecrackers are banned, and so are horns and noisy construction equipment in residential areas\n5️⃣ Complain to the authority, which must act against the violator; who that is depends on your State\n\nSource: Noise Pollution (Regulation and Control) Rules, 2000 (Rules 2, 5, 5A, 7)\n\nThis post is AI-assisted and for general awareness only. It is not legal advice. For your situation, speak to a lawyer.\n\n👉 Like & follow @adalatiq for daily legal facts and know-your-rights tips\n\nStuck with a legal problem? Ask AdalatIQ free → adalatiq.com\n\n#NoisePollution #Neighbours #RightToSleep #UPSC #Constitution #Exam #Job #AdalatIQ"
+}

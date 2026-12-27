@@ -1,0 +1,74 @@
+{
+  "id": "132-hit-and-run",
+  "lang": "en",
+  "hook": "The vehicle that hit us **just drove away.**",
+  "hook_q": "Who pays compensation in a hit-and-run accident?",
+  "slides": [
+    {
+      "title": "What counts as **hit and run?**",
+      "body": "An accident where the vehicle's identity **can't be found** despite reasonable efforts. In such cases, the Central Government pays fixed compensation.",
+      "ref": "Motor Vehicles Act 1988 · Sec 145(d), 161(1); Supreme Court, S. Rajaseekaran v. UoI (2024)"
+    },
+    {
+      "title": "Fixed **compensation.**",
+      "list": [
+        "Death: ₹2 lakh",
+        "Grievous hurt: ₹50,000",
+        "Victim or legal representatives can claim",
+        "Paid from the Motor Vehicle Accident Fund"
+      ],
+      "ref": "MV Act 1988 · Sec 161(2); Hit and Run Scheme 2022; MoRTH via PIB, 29.01.2026"
+    },
+    {
+      "title": "Where to **apply.**",
+      "body": "Apply in **Form I** to the Claims Enquiry Officer of the sub-division or taluka where the accident happened. You can also apply electronically.",
+      "note": "Death claims: attach post-mortem report",
+      "ref": "Compensation to Victims of Hit and Run Motor Accidents Scheme 2022"
+    },
+    {
+      "title": "Police must **tell you.**",
+      "timeline": [
+        {
+          "date": "Within 1 month",
+          "text": "Police send the First Accident Report to the Claims Enquiry Officer"
+        },
+        {
+          "date": "Vehicle not traced in 1 month",
+          "text": "Police must inform the victim or family in writing about the scheme"
+        }
+      ],
+      "ref": "Supreme Court, S. Rajaseekaran v. UoI, 12.01.2024 · Para 9"
+    },
+    {
+      "title": "How fast is **payment?**",
+      "timeline": [
+        {
+          "date": "Within 1 month of claim",
+          "text": "Claims Enquiry Officer sends report to the Claims Settlement Commissioner"
+        },
+        {
+          "date": "Within 15 days of sanction",
+          "text": "Compensation is paid electronically"
+        }
+      ],
+      "ref": "Supreme Court, S. Rajaseekaran v. UoI, 12.01.2024 · Paras 3(d), 9(d)"
+    },
+    {
+      "title": "Free help to **file.**",
+      "body": "If no claim is filed within a month of the report reaching the Claims Enquiry Officer, the **District Legal Services Authority** is to contact the family and help them apply.",
+      "ref": "Supreme Court, S. Rajaseekaran v. UoI, 12.01.2024 · Para 9(b)"
+    },
+    {
+      "title": "Treatment is **cashless** too.",
+      "body": "Eligible road accident victims get cashless treatment up to **₹1.5 lakh** for 7 days from the accident, including in hit-and-run cases. Dial 112 for the nearest designated hospital.",
+      "ref": "Cashless Treatment of Road Accident Victims Scheme 2025 (now PM-RAHAT, S.O. 952(E), 2026); MoRTH via PIB, 14.02.2026"
+    }
+  ],
+  "sources": [
+    "Motor Vehicles Act, 1988 – Sections 145(d), 161(1), 161(2) (as amended by Act 32 of 2019)",
+    "Compensation to Victims of Hit and Run Motor Accidents Scheme, 2022 (in force 1 April 2022), as amended 2026",
+    "Supreme Court of India – S. Rajaseekaran v. Union of India, order dated 12 January 2024 (2024 INSC 37)",
+    "Ministry of Road Transport and Highways – PIB releases 29.01.2026 and 14.02.2026; S.O. 952(E), 19.02.2026 (PM-RAHAT Scheme)"
+  ],
+  "caption": "The vehicle that hit you drove away? You can still get compensation. 👇\n\n1️⃣ If the vehicle can't be identified, the Central Government pays fixed compensation\n2️⃣ ₹2 lakh for death and ₹50,000 for grievous hurt\n3️⃣ Apply in Form I to the Claims Enquiry Officer where the accident happened\n4️⃣ If the vehicle isn't traced in a month, police must tell you about the scheme in writing\n5️⃣ Once sanctioned, the money is paid electronically within 15 days\n6️⃣ Cashless treatment up to ₹1.5 lakh for 7 days covers hit-and-run victims too; dial 112\n\nSource: Motor Vehicles Act, 1988 (Sec 161); Compensation to Victims of Hit and Run Motor Accidents Scheme, 2022\n\nThis post is AI-assisted and for general awareness only. It is not legal advice. For your situation, speak to a lawyer.\n\n👉 Like & follow @adalatiq for daily legal facts and know-your-rights tips\n\nStuck with a legal problem? Ask AdalatIQ free → adalatiq.com\n\n#HitAndRun #RoadSafety #AccidentCompensation #UPSC #Constitution #Exam #Job #AdalatIQ"
+}

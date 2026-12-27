@@ -1,0 +1,586 @@
+{
+ "id": "077-spam-calls",
+ "title": "Loan chahiye sir? Spam calls band karo",
+ "status": "verified",
+ "source_post": "queue/2026-12-10-0930-077-spam-calls-en/post.json",
+ "lines": [
+  {
+   "id": "l01",
+   "speaker": "narrator",
+   "text": "[playful, dramatic] राहुल का फ़ोन — फिर से बजा! और आज की ये दसवीं कॉल है।"
+  },
+  {
+   "id": "l02",
+   "speaker": "scammer",
+   "text": "[overly sweet, fast, salesy] सर, आपका प्री-अप्रूव्ड लोन तैयार है! और क्रेडिट कार्ड भी... और लकी ड्रॉ भी!"
+  },
+  {
+   "id": "l03",
+   "speaker": "rahul",
+   "text": "[annoyed, funny] भाई, मुझे कुछ नहीं चाहिए! ये कॉल्स बंद कैसे होंगी?"
+  },
+  {
+   "id": "l04",
+   "speaker": "narrator",
+   "text": "[friendly, clear] आसान है! उन्नीस सौ नौ पर कॉल या SMS करो, या TRAI का DND ऐप लो — और प्रमोशनल कॉल्स और SMS ब्लॉक करो।"
+  },
+  {
+   "id": "l05",
+   "speaker": "narrator",
+   "text": "[clear] फिर भी आएँ? तो सात दिन के अंदर शिकायत करो — उसी ऐप पर, या उन्नीस सौ नौ पर। और बिना रजिस्ट्रेशन वाले स्पैमर की शिकायत, DND लिए बिना भी कर सकते हो।"
+  },
+  {
+   "id": "l06",
+   "speaker": "narrator",
+   "text": "[punchy] स्पैमर पकड़ा जाए, तो कार्रवाई होती है — पहली बार में पंद्रह दिन के लिए आउटगोइंग बंद, और दोबारा किया, तो एक साल के लिए कनेक्शन कट!"
+  },
+  {
+   "id": "l07",
+   "speaker": "narrator",
+   "text": "[serious] और कॉल फ़्रॉड लगे — जैसे केवाईसी के नाम पर — तो संचार साथी के चक्षु पर रिपोर्ट करो। पैसे चले गए हों, तो तुरंत उन्नीस सौ तीस।"
+  },
+  {
+   "id": "l08",
+   "speaker": "rahul",
+   "text": "[happy, relieved] उन्नीस सौ नौ — सेव कर लिया!"
+  },
+  {
+   "id": "l09",
+   "speaker": "narrator",
+   "text": "[uplifting, punchy] ऐसे ही अपने हक़ जानने के लिए — AdalatIQ डॉट कॉम। फ्री, किसी भी भाषा में।"
+  },
+  {
+   "id": "l10",
+   "speaker": "narrator",
+   "text": "[warm] फ़ॉलो करो — अगला एपिसोड जल्द।"
+  }
+ ],
+ "beats": [
+  {
+   "lines": [
+    "l01"
+   ],
+   "bg": "office",
+   "music": "playful",
+   "cam": {
+    "from": [
+     540,
+     1000,
+     1.0
+    ],
+    "to": [
+     540,
+     980,
+     1.1
+    ]
+   },
+   "elements": [
+    {
+     "el": "char",
+     "who": "rahul",
+     "x": 320,
+     "y": 1600,
+     "s": 1.0,
+     "mood": [
+      [
+       0,
+       "neutral"
+      ],
+      [
+       {
+        "line": "l01",
+        "word": "दसवीं",
+        "offset": 0.0
+       },
+       "worried"
+      ]
+     ],
+     "pose": "phone"
+    },
+    {
+     "el": "phone",
+     "x": 760,
+     "y": 950,
+     "s": 0.9,
+     "shake": [
+      0.1,
+      1.2
+     ],
+     "screen": {
+      "kind": "lock",
+      "time": "11:42",
+      "day": "Monday",
+      "notif": {
+       "sender": "+91 98XXXXXXXX",
+       "text": "Incoming call...",
+       "at": 0.1
+      }
+     }
+    },
+    {
+     "el": "caption",
+     "text": "PHIR SE CALL!",
+     "at": {
+      "line": "l01",
+      "word": "बजा",
+      "offset": 0.0
+     },
+     "y": 330,
+     "size": 96,
+     "style": "plain_gold"
+    },
+    {
+     "el": "caption",
+     "text": "AAJ KI 10VI!",
+     "at": {
+      "line": "l01",
+      "word": "दसवीं",
+      "offset": 0.0
+     },
+     "y": 470,
+     "size": 80,
+     "style": "red",
+     "rot": -0.03
+    }
+   ]
+  },
+  {
+   "lines": [
+    "l02"
+   ],
+   "bg": "pink",
+   "cam": {
+    "from": [
+     540,
+     1000,
+     1.0
+    ],
+    "to": [
+     540,
+     1020,
+     1.06
+    ]
+   },
+   "elements": [
+    {
+     "el": "char",
+     "who": "scammer",
+     "x": 540,
+     "y": 1650,
+     "s": 1.05
+    },
+    {
+     "el": "caption",
+     "text": "PRE-APPROVED LOAN!",
+     "at": {
+      "line": "l02",
+      "word": "लोन",
+      "offset": 0.0
+     },
+     "y": 330,
+     "size": 80,
+     "style": "navy"
+    },
+    {
+     "el": "caption",
+     "text": "CREDIT CARD!",
+     "at": {
+      "line": "l02",
+      "word": "क्रेडिट",
+      "offset": 0.0
+     },
+     "y": 460,
+     "size": 80,
+     "style": "navy"
+    },
+    {
+     "el": "caption",
+     "text": "LUCKY DRAW!",
+     "at": {
+      "line": "l02",
+      "word": "लकी",
+      "offset": 0.0
+     },
+     "y": 590,
+     "size": 80,
+     "style": "red",
+     "rot": -0.03
+    }
+   ]
+  },
+  {
+   "lines": [
+    "l03"
+   ],
+   "bg": "office",
+   "elements": [
+    {
+     "el": "char",
+     "who": "rahul",
+     "x": 540,
+     "y": 1650,
+     "s": 1.1,
+     "mood": "worried"
+    },
+    {
+     "el": "fx",
+     "kind": "qmarks",
+     "x": 540,
+     "y": 1000,
+     "at": {
+      "line": "l03",
+      "word": "बंद",
+      "offset": 0.0
+     }
+    },
+    {
+     "el": "caption",
+     "text": "KUCH NAHI CHAHIYE!",
+     "at": 0.1,
+     "y": 330,
+     "size": 90,
+     "style": "red"
+    },
+    {
+     "el": "caption",
+     "text": "BAND KAISE HONGI?",
+     "at": {
+      "line": "l03",
+      "word": "बंद",
+      "offset": 0.0
+     },
+     "y": 470,
+     "size": 80,
+     "style": "gold"
+    }
+   ]
+  },
+  {
+   "lines": [
+    "l04"
+   ],
+   "bg": "mint",
+   "music": "bright",
+   "elements": [
+    {
+     "el": "rule",
+     "num": 1,
+     "line1": "BLOCK KARO",
+     "line2": "1909 YA TRAI DND APP",
+     "at": {
+      "line": "l04"
+     },
+     "at1": {
+      "line": "l04",
+      "word": "उन्नीस सौ नौ",
+      "offset": 0.0
+     },
+     "at2": {
+      "line": "l04",
+      "word": "ऐप",
+      "offset": 0.0
+     }
+    },
+    {
+     "el": "bignum",
+     "text": "1909",
+     "x": 540,
+     "y": 900,
+     "size": 240,
+     "at": {
+      "line": "l04",
+      "word": "उन्नीस सौ नौ",
+      "offset": 0.0
+     }
+    },
+    {
+     "el": "caption",
+     "text": "CALL YA SMS KARO",
+     "at": {
+      "line": "l04",
+      "word": "कॉल या",
+      "offset": 0.0
+     },
+     "y": 1200,
+     "size": 70,
+     "style": "navy"
+    },
+    {
+     "el": "caption",
+     "text": "PROMO CALLS + SMS BLOCK",
+     "at": {
+      "line": "l04",
+      "word": "ब्लॉक",
+      "offset": 0.0
+     },
+     "y": 1350,
+     "size": 70,
+     "style": "gold"
+    }
+   ]
+  },
+  {
+   "lines": [
+    "l05"
+   ],
+   "bg": "lemon",
+   "elements": [
+    {
+     "el": "rule",
+     "num": 2,
+     "line1": "PHIR BHI AAYE?",
+     "line2": "7 DIN MEIN SHIKAYAT",
+     "at": {
+      "line": "l05"
+     },
+     "at1": {
+      "line": "l05",
+      "word": "फिर भी",
+      "offset": 0.0
+     },
+     "at2": {
+      "line": "l05",
+      "word": "सात दिन",
+      "offset": 0.0
+     }
+    },
+    {
+     "el": "bignum",
+     "text": "7 DIN",
+     "x": 540,
+     "y": 860,
+     "size": 200,
+     "at": {
+      "line": "l05",
+      "word": "सात दिन",
+      "offset": 0.0
+     }
+    },
+    {
+     "el": "caption",
+     "text": "APP YA 1909 PAR",
+     "at": {
+      "line": "l05",
+      "word": "उसी",
+      "offset": 0.0
+     },
+     "y": 1150,
+     "size": 72,
+     "style": "navy"
+    },
+    {
+     "el": "caption",
+     "text": "UNREGISTERED SPAMMER? BINA DND BHI SHIKAYAT",
+     "at": {
+      "line": "l05",
+      "word": "बिना",
+      "offset": 0.0
+     },
+     "y": 1320,
+     "size": 62,
+     "style": "gold"
+    }
+   ]
+  },
+  {
+   "lines": [
+    "l06"
+   ],
+   "bg": "alert",
+   "elements": [
+    {
+     "el": "caption",
+     "text": "SPAMMER PAR ACTION",
+     "at": 0.1,
+     "y": 330,
+     "size": 84,
+     "style": "plain"
+    },
+    {
+     "el": "caption",
+     "text": "PEHLI BAAR: 15 DIN OUTGOING BAND",
+     "at": {
+      "line": "l06",
+      "word": "पंद्रह",
+      "offset": 0.0
+     },
+     "y": 470,
+     "size": 62,
+     "style": "navy"
+    },
+    {
+     "el": "caption",
+     "text": "DOBARA: 1 SAAL CONNECTION CUT!",
+     "at": {
+      "line": "l06",
+      "word": "एक साल",
+      "offset": 0.0
+     },
+     "y": 600,
+     "size": 66,
+     "style": "red",
+     "rot": -0.02
+    },
+    {
+     "el": "char",
+     "who": "scammer",
+     "x": 540,
+     "y": 1650,
+     "s": 0.95
+    }
+   ]
+  },
+  {
+   "lines": [
+    "l07"
+   ],
+   "bg": "navy",
+   "music": "calm",
+   "elements": [
+    {
+     "el": "caption",
+     "text": "FRAUD CALL? (KYC WAGERAH)",
+     "at": {
+      "line": "l07",
+      "word": "फ़्रॉड",
+      "offset": 0.0
+     },
+     "y": 330,
+     "size": 72,
+     "style": "plain_gold"
+    },
+    {
+     "el": "browser",
+     "url": "sancharsaathi.gov.in",
+     "sub": "Chakshu: fraud call/SMS report karo",
+     "at": {
+      "line": "l07",
+      "word": "संचार साथी",
+      "offset": 0.0
+     },
+     "y": 900
+    },
+    {
+     "el": "caption",
+     "text": "PAISE GAYE? TURANT 1930",
+     "at": {
+      "line": "l07",
+      "word": "पैसे",
+      "offset": 0.0
+     },
+     "y": 1450,
+     "size": 80,
+     "style": "gold"
+    }
+   ]
+  },
+  {
+   "lines": [
+    "l08"
+   ],
+   "bg": "day",
+   "music": "bright",
+   "elements": [
+    {
+     "el": "char",
+     "who": "rahul",
+     "x": 540,
+     "y": 1650,
+     "s": 1.15,
+     "mood": "happy",
+     "pose": "thumbs"
+    },
+    {
+     "el": "caption",
+     "text": "1909 SAVE KARO!",
+     "at": 0.1,
+     "y": 330,
+     "size": 100,
+     "style": "gold"
+    },
+    {
+     "el": "fx",
+     "kind": "sparkles",
+     "x": 540,
+     "y": 1000,
+     "at": 0.2
+    }
+   ]
+  },
+  {
+   "lines": [
+    "l09",
+    "l10"
+   ],
+   "bg": "navy",
+   "elements": [
+    {
+     "el": "endcard",
+     "cues": [
+      {
+       "line": "l09"
+      },
+      {
+       "line": "l09",
+       "word": "AdalatIQ",
+       "offset": 0.0
+      },
+      {
+       "line": "l10"
+      }
+     ],
+     "ask": "Agla episode jald!",
+     "cta": "FOLLOW KARO!",
+     "share": "Spam se pareshan dost ko bhejo"
+    },
+    {
+     "el": "char",
+     "who": "rahul",
+     "x": 540,
+     "y": 1840,
+     "s": 0.5,
+     "mood": "happy",
+     "pose": "thumbs",
+     "space": "screen"
+    }
+   ]
+  }
+ ],
+ "series": {
+  "name": "AdalatIQ Awareness Series",
+  "ep": 5,
+  "after": "l01"
+ },
+ "cover": {
+  "bg": "office",
+  "tag": "SPAM SE PARESHAN?",
+  "title1": "LOAN CHAHIYE",
+  "title2": "SIR?",
+  "elements": [
+   {
+    "el": "char",
+    "who": "rahul",
+    "x": 330,
+    "y": 1600,
+    "s": 1.0,
+    "mood": "worried",
+    "pose": "phone",
+    "space": "screen"
+   },
+   {
+    "el": "char",
+    "who": "scammer",
+    "x": 790,
+    "y": 1560,
+    "s": 0.8,
+    "space": "screen"
+   }
+  ]
+ },
+ "speed": 1.2,
+ "verification": {
+  "report": "story/episodes/077-spam-calls/factcheck.md",
+  "checked": "2026-12-27",
+  "fixes": "All 5 required fixes applied verbatim."
+ }
+}

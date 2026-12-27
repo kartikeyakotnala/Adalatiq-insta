@@ -197,18 +197,6 @@
     },
     {
      "el": "caption",
-     "text": "SEEMA POORI + CHARGESHEET NAHI",
-     "at": {
-      "line": "l03",
-      "word": "चार्जशीट",
-      "offset": 0.0
-     },
-     "y": 330,
-     "size": 70,
-     "style": "navy"
-    },
-    {
-     "el": "caption",
      "text": "= BAIL PAR RIHAAI KA HAQ",
      "at": {
       "line": "l03",
@@ -248,8 +236,32 @@
      "el": "caption",
      "text": "BNSS 2023 · Sec 187(3)",
      "at": 0.2,
-     "y": 470,
+     "y": 560,
      "size": 44,
+     "style": "navy"
+    },
+    {
+     "el": "caption",
+     "text": "SEEMA POORI",
+     "at": {
+      "line": "l03",
+      "word": "सीमा",
+      "offset": 0
+     },
+     "y": 330,
+     "size": 84,
+     "style": "gold"
+    },
+    {
+     "el": "caption",
+     "text": "+ CHARGESHEET NAHI",
+     "at": {
+      "line": "l03",
+      "word": "चार्जशीट",
+      "offset": 0
+     },
+     "y": 450,
+     "size": 70,
      "style": "navy"
     }
    ]
@@ -366,7 +378,7 @@
     },
     {
      "el": "caption",
-     "text": "Bikramjit Singh v. State of Punjab, 2020",
+     "text": "Bikramjit Singh v. State of Punjab, 2020 (CrPC 167(2))",
      "at": 0.3,
      "y": 460,
      "size": 40,
@@ -449,15 +461,28 @@
     },
     {
      "el": "caption",
-     "text": "BINA DAAWA CHARGESHEET AAYI? HAQ KHATAM",
+     "text": "BINA DAAWA CHARGESHEET AAYI?",
      "at": {
       "line": "l07",
       "word": "दावा",
-      "offset": 0.0
+      "offset": 0
      },
-     "y": 1400,
-     "size": 70,
-     "style": "red"
+     "y": 1350,
+     "size": 66,
+     "style": "navy"
+    },
+    {
+     "el": "caption",
+     "text": "HAQ KHATAM!",
+     "at": {
+      "line": "l07",
+      "word": "ख़त्म",
+      "offset": 0
+     },
+     "y": 1490,
+     "size": 96,
+     "style": "red",
+     "rot": -0.02
     }
    ]
   },

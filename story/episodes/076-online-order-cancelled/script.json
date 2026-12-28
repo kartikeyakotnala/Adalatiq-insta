@@ -308,25 +308,13 @@
     },
     {
      "el": "caption",
-     "text": "PLATFORM KHUD CANCEL KARE, CHARGE NA BHARE?",
-     "at": {
-      "line": "l04",
-      "word": "ख़ुद",
-      "offset": 0.0
-     },
-     "y": 800,
-     "size": 60,
-     "style": "navy"
-    },
-    {
-     "el": "caption",
      "text": "TO AAPSE BHI NAHI!",
      "at": {
       "line": "l04",
       "word": "आपसे",
       "offset": 0.0
      },
-     "y": 950,
+     "y": 1040,
      "size": 96,
      "style": "red",
      "rot": -0.02
@@ -351,6 +339,30 @@
        "happy"
       ]
      ]
+    },
+    {
+     "el": "caption",
+     "text": "PLATFORM KHUD CANCEL KARE",
+     "at": {
+      "line": "l04",
+      "word": "ख़ुद",
+      "offset": 0
+     },
+     "y": 760,
+     "size": 66,
+     "style": "navy"
+    },
+    {
+     "el": "caption",
+     "text": "AUR CHARGE NA BHARE?",
+     "at": {
+      "line": "l04",
+      "word": "वैसा",
+      "offset": 0
+     },
+     "y": 880,
+     "size": 66,
+     "style": "navy"
     }
    ]
   },

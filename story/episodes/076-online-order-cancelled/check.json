@@ -1,0 +1,13 @@
+{
+  "ok": true,
+  "problems": [],
+  "warnings": [
+    "beat 0: caption \"SALE! ₹10,000 KA PHONE\" shrunk to fit",
+    "beat 1: caption \"MAIN CANCEL KARUN TO CHARGE!\" shrunk to fit",
+    "beat 3: caption \"TO AAPSE BHI NAHI!\" shrunk to fit",
+    "beat 3: caption \"PLATFORM KHUD CANCEL KARE\" shrunk to fit",
+    "beat 4: caption \"UNFAIR TRADE PRACTICE\" shrunk to fit",
+    "voice/bed check skipped: name 'M' is not defined"
+  ],
+  "duration": 44.54
+}

@@ -1,0 +1,533 @@
+{
+ "id": "128-emergency-treatment",
+ "title": "Pehle paise, phir ilaaj?",
+ "status": "verified",
+ "source_post": "queue/2026-12-31-1830-128-emergency-treatment-en/post.json",
+ "lines": [
+  {
+   "id": "l01",
+   "speaker": "narrator",
+   "text": "[urgent, dramatic] सड़क पर एक्सीडेंट! राहुल घायल अंकल को अस्पताल ले गया... और जवाब मिला — पहले पैसे जमा करो!"
+  },
+  {
+   "id": "l02",
+   "speaker": "rahul",
+   "text": "[panicked] पहले इलाज तो करो! और... कहीं पुलिस के चक्कर में मैं ही न फँस जाऊँ?"
+  },
+  {
+   "id": "l03",
+   "speaker": "narrator",
+   "text": "[firm, clear] सुनो राहुल! सड़क हादसे के घायल का इलाज डॉक्टर को तुरंत करना होगा — कागज़ी कार्रवाई का इंतज़ार किए बिना। ये क़ानून है।"
+  },
+  {
+   "id": "l04",
+   "speaker": "narrator",
+   "text": "[clear] और इलाज कैशलेस मिल सकता है — हर घायल को डेढ़ लाख रुपये तक, हादसे से सात दिन तक, तय अस्पतालों में। आयुष्मान भारत वाले अस्पताल भी इनमें शामिल हैं। कौन सा अस्पताल — एक-एक-दो बताएगा।"
+  },
+  {
+   "id": "l05",
+   "speaker": "narrator",
+   "text": "[reassuring, warm] और मदद करने वाले पर कोई केस नहीं — जब तक लापरवाही न हो। नाम-पता बताने के लिए कोई मजबूर नहीं कर सकता, और गवाह बनना तुम्हारी मर्ज़ी।"
+  },
+  {
+   "id": "l06",
+   "speaker": "narrator",
+   "text": "[punchy, happy] ऊपर से — राह-वीर योजना में पच्चीस हज़ार रुपये का इनाम भी मिल सकता है!"
+  },
+  {
+   "id": "l07",
+   "speaker": "rahul",
+   "text": "[proud, happy] मतलब — मदद करो, डरो मत!"
+  },
+  {
+   "id": "l08",
+   "speaker": "narrator",
+   "text": "[uplifting, punchy] ऐसे ही अपने हक़ जानने के लिए — AdalatIQ डॉट कॉम। फ्री, किसी भी भाषा में।"
+  },
+  {
+   "id": "l09",
+   "speaker": "narrator",
+   "text": "[warm] फ़ॉलो करो — अगला एपिसोड जल्द।"
+  }
+ ],
+ "beats": [
+  {
+   "lines": [
+    "l01"
+   ],
+   "bg": "day",
+   "music": "urgent",
+   "cam": {
+    "from": [
+     540,
+     1000,
+     1.0
+    ],
+    "to": [
+     540,
+     980,
+     1.1
+    ]
+   },
+   "elements": [
+    {
+     "el": "icon",
+     "kind": "hospital",
+     "x": 770,
+     "y": 1050,
+     "s": 1.3,
+     "at": {
+      "line": "l01",
+      "word": "अस्पताल",
+      "offset": 0.0
+     }
+    },
+    {
+     "el": "char",
+     "who": "rahul",
+     "x": 320,
+     "y": 1600,
+     "s": 1.0,
+     "mood": [
+      [
+       0,
+       "worried"
+      ],
+      [
+       {
+        "line": "l01",
+        "word": "पैसे",
+        "offset": 0.0
+       },
+       "shock"
+      ]
+     ]
+    },
+    {
+     "el": "caption",
+     "text": "ROAD ACCIDENT!",
+     "at": {
+      "line": "l01",
+      "word": "एक्सीडेंट",
+      "offset": 0.0
+     },
+     "y": 330,
+     "size": 100,
+     "style": "red",
+     "rot": -0.03
+    },
+    {
+     "el": "caption",
+     "text": "\"PEHLE PAISE JAMA KARO!\"",
+     "at": {
+      "line": "l01",
+      "word": "पैसे",
+      "offset": 0.0
+     },
+     "y": 470,
+     "size": 76,
+     "style": "gold"
+    }
+   ]
+  },
+  {
+   "lines": [
+    "l02"
+   ],
+   "bg": "peach",
+   "cam": {
+    "from": [
+     540,
+     1000,
+     1.0
+    ],
+    "to": [
+     540,
+     1040,
+     1.08
+    ]
+   },
+   "elements": [
+    {
+     "el": "char",
+     "who": "rahul",
+     "x": 540,
+     "y": 1650,
+     "s": 1.1,
+     "mood": "shock"
+    },
+    {
+     "el": "fx",
+     "kind": "qmarks",
+     "x": 540,
+     "y": 1000,
+     "at": {
+      "line": "l02",
+      "word": "पुलिस",
+      "offset": 0.0
+     }
+    },
+    {
+     "el": "caption",
+     "text": "PEHLE ILAAJ!",
+     "at": 0.1,
+     "y": 330,
+     "size": 100,
+     "style": "red"
+    },
+    {
+     "el": "caption",
+     "text": "POLICE KA CHAKKAR?",
+     "at": {
+      "line": "l02",
+      "word": "पुलिस",
+      "offset": 0.0
+     },
+     "y": 470,
+     "size": 76,
+     "style": "navy"
+    }
+   ]
+  },
+  {
+   "lines": [
+    "l03"
+   ],
+   "bg": "mint",
+   "music": "calm",
+   "elements": [
+    {
+     "el": "rule",
+     "num": 1,
+     "line1": "ACCIDENT? TURANT ILAAJ",
+     "line2": "FORMALITY KA INTEZAAR NAHI",
+     "at": {
+      "line": "l03"
+     },
+     "at1": {
+      "line": "l03",
+      "word": "तुरंत",
+      "offset": 0.0
+     },
+     "at2": {
+      "line": "l03",
+      "word": "कागज़ी",
+      "offset": 0.0
+     }
+    },
+    {
+     "el": "icon",
+     "kind": "hospital",
+     "x": 540,
+     "y": 1050,
+     "s": 1.4,
+     "at": 0.1
+    },
+    {
+     "el": "caption",
+     "text": "YE KAANOON HAI!",
+     "at": {
+      "line": "l03",
+      "word": "क़ानून",
+      "offset": 0.0
+     },
+     "y": 1500,
+     "size": 90,
+     "style": "red",
+     "rot": -0.02
+    }
+   ]
+  },
+  {
+   "lines": [
+    "l04"
+   ],
+   "bg": "lemon",
+   "music": "bright",
+   "elements": [
+    {
+     "el": "caption",
+     "text": "CASHLESS ILAAJ",
+     "at": {
+      "line": "l04",
+      "word": "कैशलेस",
+      "offset": 0.0
+     },
+     "y": 330,
+     "size": 96,
+     "style": "gold"
+    },
+    {
+     "el": "bignum",
+     "text": "₹1.5 LAKH",
+     "x": 540,
+     "y": 680,
+     "size": 170,
+     "at": {
+      "line": "l04",
+      "word": "डेढ़ लाख",
+      "offset": 0.0
+     }
+    },
+    {
+     "el": "caption",
+     "text": "HAR GHAYAL · 7 DIN TAK",
+     "at": {
+      "line": "l04",
+      "word": "सात दिन",
+      "offset": 0.0
+     },
+     "y": 940,
+     "size": 70,
+     "style": "navy"
+    },
+    {
+     "el": "caption",
+     "text": "TAY HOSPITALS MEIN · AYUSHMAN WALE BHI",
+     "at": {
+      "line": "l04",
+      "word": "आयुष्मान",
+      "offset": 0.0
+     },
+     "y": 1090,
+     "size": 58,
+     "style": "navy"
+    },
+    {
+     "el": "caption",
+     "text": "KAUNSA HOSPITAL? 112 SE PUCHHO",
+     "at": {
+      "line": "l04",
+      "word": "एक-एक-दो",
+      "offset": 0.0
+     },
+     "y": 1290,
+     "size": 66,
+     "style": "gold"
+    }
+   ]
+  },
+  {
+   "lines": [
+    "l05"
+   ],
+   "bg": "sky",
+   "elements": [
+    {
+     "el": "rule",
+     "num": 2,
+     "line1": "MADAD KARNE WALA SURAKSHIT",
+     "line2": "LAAPARWAHI NAHI TO CASE NAHI",
+     "at": {
+      "line": "l05"
+     },
+     "at1": {
+      "line": "l05",
+      "word": "मदद",
+      "offset": 0.0
+     },
+     "at2": {
+      "line": "l05",
+      "word": "लापरवाही",
+      "offset": 0.0
+     }
+    },
+    {
+     "el": "caption",
+     "text": "NAAM-PATA ZAROORI NAHI",
+     "at": {
+      "line": "l05",
+      "word": "नाम-पता",
+      "offset": 0.0
+     },
+     "y": 680,
+     "size": 72,
+     "style": "navy"
+    },
+    {
+     "el": "caption",
+     "text": "GAWAH BANNA: TUMHARI MARZI",
+     "at": {
+      "line": "l05",
+      "word": "गवाह",
+      "offset": 0.0
+     },
+     "y": 820,
+     "size": 72,
+     "style": "navy"
+    },
+    {
+     "el": "char",
+     "who": "rahul",
+     "x": 540,
+     "y": 1660,
+     "s": 0.85,
+     "mood": [
+      [
+       0,
+       "worried"
+      ],
+      [
+       {
+        "line": "l05",
+        "word": "लापरवाही",
+        "offset": 0.0
+       },
+       "happy"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "lines": [
+    "l06"
+   ],
+   "bg": "peach",
+   "elements": [
+    {
+     "el": "caption",
+     "text": "RAH-VEER: INAAM MIL SAKTA HAI",
+     "at": {
+      "line": "l06",
+      "word": "राह-वीर",
+      "offset": 0.0
+     },
+     "y": 330,
+     "size": 76,
+     "style": "gold"
+    },
+    {
+     "el": "bignum",
+     "text": "₹25,000",
+     "x": 540,
+     "y": 880,
+     "size": 200,
+     "at": {
+      "line": "l06",
+      "word": "पच्चीस",
+      "offset": 0.0
+     }
+    },
+    {
+     "el": "fx",
+     "kind": "sparkles",
+     "x": 540,
+     "y": 880,
+     "at": {
+      "line": "l06",
+      "word": "इनाम",
+      "offset": 0.0
+     }
+    }
+   ]
+  },
+  {
+   "lines": [
+    "l07"
+   ],
+   "bg": "day",
+   "elements": [
+    {
+     "el": "char",
+     "who": "rahul",
+     "x": 540,
+     "y": 1650,
+     "s": 1.15,
+     "mood": "happy",
+     "pose": "thumbs"
+    },
+    {
+     "el": "caption",
+     "text": "MADAD KARO, DARO MAT!",
+     "at": 0.1,
+     "y": 330,
+     "size": 96,
+     "style": "gold"
+    },
+    {
+     "el": "fx",
+     "kind": "hearts",
+     "x": 540,
+     "y": 1000,
+     "at": 0.2
+    }
+   ]
+  },
+  {
+   "lines": [
+    "l08",
+    "l09"
+   ],
+   "bg": "navy",
+   "elements": [
+    {
+     "el": "endcard",
+     "cues": [
+      {
+       "line": "l08"
+      },
+      {
+       "line": "l08",
+       "word": "AdalatIQ",
+       "offset": 0.0
+      },
+      {
+       "line": "l09"
+      }
+     ],
+     "ask": "Agla episode jald!",
+     "cta": "FOLLOW KARO!",
+     "share": "Ye reel har ghar tak bhejo"
+    },
+    {
+     "el": "char",
+     "who": "rahul",
+     "x": 540,
+     "y": 1840,
+     "s": 0.5,
+     "mood": "happy",
+     "pose": "thumbs",
+     "space": "screen"
+    }
+   ]
+  }
+ ],
+ "series": {
+  "name": "AdalatIQ Awareness Series",
+  "ep": 6,
+  "after": "l01"
+ },
+ "cover": {
+  "bg": "day",
+  "tag": "ROAD ACCIDENT",
+  "title1": "PEHLE PAISE,",
+  "title2": "PHIR ILAAJ?",
+  "elements": [
+   {
+    "el": "char",
+    "who": "rahul",
+    "x": 330,
+    "y": 1600,
+    "s": 1.0,
+    "mood": "shock",
+    "space": "screen"
+   },
+   {
+    "el": "icon",
+    "kind": "hospital",
+    "x": 780,
+    "y": 1250,
+    "s": 1.3,
+    "at": 0,
+    "space": "screen"
+   }
+  ]
+ },
+ "speed": 1.2,
+ "verification": {
+  "report": "story/episodes/128-emergency-treatment/factcheck.md",
+  "checked": "2026-12-28",
+  "fixes": "All required fixes (l03, l06, l04 on-screen, caption ✅1, ✅5, 'mana karna' line) applied verbatim; Rah-Veer on-screen title hedged to match l06."
+ }
+}

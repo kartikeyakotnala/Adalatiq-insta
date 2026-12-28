@@ -1,0 +1,15 @@
+{
+  "ok": true,
+  "problems": [],
+  "warnings": [
+    "beat 0: caption \"\"PEHLE PAISE JAMA KARO!\"\" shrunk to fit",
+    "beat 3: caption \"AYUSHMAN WALE BHI SHAAMIL\" shrunk to fit",
+    "beat 3: caption \"KAUNSA HOSPITAL? 112 SE PUCHHO\" shrunk to fit",
+    "beat 4: caption \"NAAM-PATA ZAROORI NAHI\" shrunk to fit",
+    "beat 4: caption \"GAWAH BANNA: TUMHARI MARZI\" shrunk to fit",
+    "beat 5: caption \"RAH-VEER YOJANA\" shrunk to fit",
+    "beat 6: caption \"MADAD KARO, DARO MAT!\" shrunk to fit",
+    "voice/bed check skipped: name 'M' is not defined"
+  ],
+  "duration": 43.21
+}

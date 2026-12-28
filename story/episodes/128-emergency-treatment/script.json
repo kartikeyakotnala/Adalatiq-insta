@@ -220,7 +220,7 @@
      "kind": "hospital",
      "x": 540,
      "y": 1050,
-     "s": 1.4,
+     "s": 2.2,
      "at": 0.1
     },
     {
@@ -283,14 +283,26 @@
     },
     {
      "el": "caption",
-     "text": "TAY HOSPITALS MEIN · AYUSHMAN WALE BHI",
+     "text": "SIRF TAY HOSPITALS MEIN",
+     "at": {
+      "line": "l04",
+      "word": "तय",
+      "offset": 0
+     },
+     "y": 1080,
+     "size": 66,
+     "style": "navy"
+    },
+    {
+     "el": "caption",
+     "text": "AYUSHMAN WALE BHI SHAAMIL",
      "at": {
       "line": "l04",
       "word": "आयुष्मान",
-      "offset": 0.0
+      "offset": 0
      },
-     "y": 1090,
-     "size": 58,
+     "y": 1210,
+     "size": 66,
      "style": "navy"
     },
     {
@@ -299,9 +311,9 @@
      "at": {
       "line": "l04",
       "word": "एक-एक-दो",
-      "offset": 0.0
+      "offset": 0
      },
-     "y": 1290,
+     "y": 1380,
      "size": 66,
      "style": "gold"
     }
@@ -386,18 +398,6 @@
    "bg": "peach",
    "elements": [
     {
-     "el": "caption",
-     "text": "RAH-VEER: INAAM MIL SAKTA HAI",
-     "at": {
-      "line": "l06",
-      "word": "राह-वीर",
-      "offset": 0.0
-     },
-     "y": 330,
-     "size": 76,
-     "style": "gold"
-    },
-    {
      "el": "bignum",
      "text": "₹25,000",
      "x": 540,
@@ -419,6 +419,30 @@
       "word": "इनाम",
       "offset": 0.0
      }
+    },
+    {
+     "el": "caption",
+     "text": "RAH-VEER YOJANA",
+     "at": {
+      "line": "l06",
+      "word": "राह-वीर",
+      "offset": 0
+     },
+     "y": 330,
+     "size": 96,
+     "style": "gold"
+    },
+    {
+     "el": "caption",
+     "text": "INAAM MIL SAKTA HAI",
+     "at": {
+      "line": "l06",
+      "word": "मिल सकता",
+      "offset": 0
+     },
+     "y": 1200,
+     "size": 80,
+     "style": "navy"
     }
    ]
   },

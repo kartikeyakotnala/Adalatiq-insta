@@ -1,0 +1,575 @@
+{
+ "id": "076-online-order-cancelled",
+ "title": "Paise diye, order cancel!",
+ "status": "verified",
+ "source_post": "queue/2026-12-09-1830-076-online-order-cancelled-en/post.json",
+ "lines": [
+  {
+   "id": "l01",
+   "speaker": "narrator",
+   "text": "[excited, then dramatic] सेल! दस हज़ार का फ़ोन — सिर्फ़ चार हज़ार में! राहुल ने पैसे दे दिए... और अगले दिन — ऑर्डर कैंसल!"
+  },
+  {
+   "id": "l02",
+   "speaker": "rahul",
+   "text": "[angry, funny] मेरे पैसे? और जब मैं कैंसल करूँ, तब तो ये चार्ज काट लेते हैं!"
+  },
+  {
+   "id": "l03",
+   "speaker": "narrator",
+   "text": "[clear, friendly] पहली बात — रिफ़ंड मंज़ूर हो गया, तो वाजिब समय के अंदर देना ही होगा।"
+  },
+  {
+   "id": "l04",
+   "speaker": "narrator",
+   "text": "[punchy] दूसरी बात — जो शॉपिंग प्लेटफ़ॉर्म ख़ुद ऑर्डर कैंसल करने पर वैसा चार्ज नहीं भरता, वो आपसे भी कैंसलेशन चार्ज नहीं ले सकता।"
+  },
+  {
+   "id": "l05",
+   "speaker": "narrator",
+   "text": "[firm] और अगर सस्ती डील का विज्ञापन किया, पर सामान उस दाम पर बेचना ही नहीं था — तो ये अनुचित व्यापार तरीक़ा माना जाता है।"
+  },
+  {
+   "id": "l06",
+   "speaker": "narrator",
+   "text": "[helpful, clear] तीसरी बात — शिकायत! पहले ऐप के ग्रीवेंस ऑफ़िसर को लिखो — अड़तालीस घंटे में शिकायत मिलने की पुष्टि, और एक महीने में हल। फिर भी नहीं? तो नेशनल कंज़्यूमर हेल्पलाइन — उन्नीस सौ पंद्रह।"
+  },
+  {
+   "id": "l07",
+   "speaker": "rahul",
+   "text": "[happy, determined] उन्नीस सौ पंद्रह — अभी लगाता हूँ!"
+  },
+  {
+   "id": "l08",
+   "speaker": "narrator",
+   "text": "[uplifting, punchy] ऐसे ही अपने हक़ जानने के लिए — AdalatIQ डॉट कॉम। फ्री, किसी भी भाषा में।"
+  },
+  {
+   "id": "l09",
+   "speaker": "narrator",
+   "text": "[warm] फ़ॉलो करो — अगला एपिसोड जल्द।"
+  }
+ ],
+ "beats": [
+  {
+   "lines": [
+    "l01"
+   ],
+   "bg": "room",
+   "music": "playful",
+   "cam": {
+    "from": [
+     540,
+     1000,
+     1.0
+    ],
+    "to": [
+     540,
+     980,
+     1.1
+    ]
+   },
+   "elements": [
+    {
+     "el": "char",
+     "who": "rahul",
+     "x": 280,
+     "y": 1620,
+     "s": 1.0,
+     "mood": [
+      [
+       0,
+       "happy"
+      ],
+      [
+       {
+        "line": "l01",
+        "word": "कैंसल",
+        "offset": 0.0
+       },
+       "shock"
+      ]
+     ],
+     "pose": "phone"
+    },
+    {
+     "el": "phone",
+     "x": 740,
+     "y": 980,
+     "s": 1.0,
+     "from": {
+      "line": "l01",
+      "word": "पैसे",
+      "offset": 0.0
+     },
+     "shake": [
+      {
+       "line": "l01",
+       "word": "कैंसल",
+       "offset": 0.0
+      },
+      0.6
+     ],
+     "screen": {
+      "kind": "text",
+      "title": "Order #40217",
+      "lines": [
+       {
+        "text": "Payment successful: Rs 4,000",
+        "at": {
+         "line": "l01",
+         "word": "पैसे",
+         "offset": 0.0
+        }
+       },
+       {
+        "text": "Order cancelled by seller",
+        "at": {
+         "line": "l01",
+         "word": "कैंसल",
+         "offset": 0.0
+        }
+       }
+      ]
+     }
+    },
+    {
+     "el": "caption",
+     "text": "SALE! ₹10,000 KA PHONE",
+     "at": {
+      "line": "l01",
+      "word": "सेल",
+      "offset": 0.0
+     },
+     "y": 330,
+     "size": 76,
+     "style": "gold",
+     "until": {
+      "line": "l01",
+      "word": "कैंसल",
+      "offset": 0.0
+     }
+    },
+    {
+     "el": "caption",
+     "text": "SIRF ₹4,000!",
+     "at": {
+      "line": "l01",
+      "word": "चार हज़ार",
+      "offset": 0.0
+     },
+     "y": 460,
+     "size": 84,
+     "style": "red",
+     "until": {
+      "line": "l01",
+      "word": "कैंसल",
+      "offset": 0.0
+     }
+    },
+    {
+     "el": "caption",
+     "text": "ORDER CANCEL!",
+     "at": {
+      "line": "l01",
+      "word": "कैंसल",
+      "offset": 0.0
+     },
+     "y": 330,
+     "size": 110,
+     "style": "red",
+     "rot": -0.03
+    }
+   ]
+  },
+  {
+   "lines": [
+    "l02"
+   ],
+   "bg": "office",
+   "cam": {
+    "from": [
+     540,
+     1000,
+     1.0
+    ],
+    "to": [
+     540,
+     1040,
+     1.08
+    ]
+   },
+   "elements": [
+    {
+     "el": "char",
+     "who": "rahul",
+     "x": 540,
+     "y": 1650,
+     "s": 1.1,
+     "mood": "shock"
+    },
+    {
+     "el": "caption",
+     "text": "MERE PAISE?!",
+     "at": 0.1,
+     "y": 330,
+     "size": 100,
+     "style": "red"
+    },
+    {
+     "el": "caption",
+     "text": "MAIN CANCEL KARUN TO CHARGE!",
+     "at": {
+      "line": "l02",
+      "word": "चार्ज",
+      "offset": 0.0
+     },
+     "y": 470,
+     "size": 70,
+     "style": "navy"
+    }
+   ]
+  },
+  {
+   "lines": [
+    "l03"
+   ],
+   "bg": "mint",
+   "music": "bright",
+   "elements": [
+    {
+     "el": "rule",
+     "num": 1,
+     "line1": "REFUND MANZOOR? TO DENA HOGA",
+     "line2": "WAAJIB SAMAY KE ANDAR",
+     "at": {
+      "line": "l03"
+     },
+     "at1": {
+      "line": "l03",
+      "word": "रिफ़ंड",
+      "offset": 0.0
+     },
+     "at2": {
+      "line": "l03",
+      "word": "समय",
+      "offset": 0.0
+     }
+    },
+    {
+     "el": "bignum",
+     "text": "REFUND",
+     "x": 540,
+     "y": 950,
+     "size": 170,
+     "at": {
+      "line": "l03",
+      "word": "देना",
+      "offset": 0.0
+     }
+    },
+    {
+     "el": "fx",
+     "kind": "sparkles",
+     "x": 540,
+     "y": 950,
+     "at": {
+      "line": "l03",
+      "word": "देना",
+      "offset": 0.0
+     }
+    }
+   ]
+  },
+  {
+   "lines": [
+    "l04"
+   ],
+   "bg": "lemon",
+   "elements": [
+    {
+     "el": "rule",
+     "num": 2,
+     "line1": "CANCELLATION CHARGE?",
+     "line2": "DONO TARAF EK HI NIYAM",
+     "at": {
+      "line": "l04"
+     },
+     "at1": {
+      "line": "l04",
+      "word": "कैंसल",
+      "offset": 0.0
+     },
+     "at2": {
+      "line": "l04",
+      "word": "आपसे",
+      "offset": 0.0
+     }
+    },
+    {
+     "el": "caption",
+     "text": "PLATFORM KHUD CANCEL KARE, CHARGE NA BHARE?",
+     "at": {
+      "line": "l04",
+      "word": "ख़ुद",
+      "offset": 0.0
+     },
+     "y": 800,
+     "size": 60,
+     "style": "navy"
+    },
+    {
+     "el": "caption",
+     "text": "TO AAPSE BHI NAHI!",
+     "at": {
+      "line": "l04",
+      "word": "आपसे",
+      "offset": 0.0
+     },
+     "y": 950,
+     "size": 96,
+     "style": "red",
+     "rot": -0.02
+    },
+    {
+     "el": "char",
+     "who": "rahul",
+     "x": 540,
+     "y": 1680,
+     "s": 0.8,
+     "mood": [
+      [
+       0,
+       "neutral"
+      ],
+      [
+       {
+        "line": "l04",
+        "word": "आपसे",
+        "offset": 0.0
+       },
+       "happy"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "lines": [
+    "l05"
+   ],
+   "bg": "alert",
+   "elements": [
+    {
+     "el": "caption",
+     "text": "NAQLI SASTI DEAL?",
+     "at": 0.1,
+     "y": 330,
+     "size": 96,
+     "style": "plain"
+    },
+    {
+     "el": "bignum",
+     "text": "₹4,000?",
+     "x": 540,
+     "y": 850,
+     "size": 200,
+     "at": {
+      "line": "l05",
+      "word": "सस्ती",
+      "offset": 0.0
+     }
+    },
+    {
+     "el": "caption",
+     "text": "UNFAIR TRADE PRACTICE",
+     "at": {
+      "line": "l05",
+      "word": "अनुचित",
+      "offset": 0.0
+     },
+     "y": 1250,
+     "size": 80,
+     "style": "red",
+     "rot": -0.02
+    }
+   ]
+  },
+  {
+   "lines": [
+    "l06"
+   ],
+   "bg": "sky",
+   "music": "calm",
+   "elements": [
+    {
+     "el": "rule",
+     "num": 3,
+     "line1": "PEHLE: GRIEVANCE OFFICER",
+     "line2": "PHIR: HELPLINE 1915",
+     "at": {
+      "line": "l06"
+     },
+     "at1": {
+      "line": "l06",
+      "word": "ग्रीवेंस",
+      "offset": 0.0
+     },
+     "at2": {
+      "line": "l06",
+      "word": "उन्नीस सौ पंद्रह",
+      "offset": 0.0
+     }
+    },
+    {
+     "el": "caption",
+     "text": "48 GHANTE: PUSHTI",
+     "at": {
+      "line": "l06",
+      "word": "अड़तालीस",
+      "offset": 0.0
+     },
+     "y": 640,
+     "size": 76,
+     "style": "navy"
+    },
+    {
+     "el": "caption",
+     "text": "1 MAHINE: HAL",
+     "at": {
+      "line": "l06",
+      "word": "एक महीने",
+      "offset": 0.0
+     },
+     "y": 780,
+     "size": 76,
+     "style": "navy"
+    },
+    {
+     "el": "bignum",
+     "text": "1915",
+     "x": 540,
+     "y": 1120,
+     "size": 230,
+     "at": {
+      "line": "l06",
+      "word": "उन्नीस सौ पंद्रह",
+      "offset": 0.0
+     }
+    },
+    {
+     "el": "caption",
+     "text": "WHATSAPP: 8800001915",
+     "at": {
+      "line": "l06",
+      "word": "उन्नीस सौ पंद्रह",
+      "offset": 0.6
+     },
+     "y": 1450,
+     "size": 70,
+     "style": "gold"
+    }
+   ]
+  },
+  {
+   "lines": [
+    "l07"
+   ],
+   "bg": "day",
+   "music": "bright",
+   "elements": [
+    {
+     "el": "char",
+     "who": "rahul",
+     "x": 540,
+     "y": 1650,
+     "s": 1.15,
+     "mood": "happy",
+     "pose": "thumbs"
+    },
+    {
+     "el": "caption",
+     "text": "1915 LAGAO!",
+     "at": 0.1,
+     "y": 330,
+     "size": 110,
+     "style": "gold"
+    },
+    {
+     "el": "fx",
+     "kind": "sparkles",
+     "x": 540,
+     "y": 1000,
+     "at": 0.2
+    }
+   ]
+  },
+  {
+   "lines": [
+    "l08",
+    "l09"
+   ],
+   "bg": "navy",
+   "elements": [
+    {
+     "el": "endcard",
+     "cues": [
+      {
+       "line": "l08"
+      },
+      {
+       "line": "l08",
+       "word": "AdalatIQ",
+       "offset": 0.0
+      },
+      {
+       "line": "l09"
+      }
+     ],
+     "ask": "Agla episode jald!",
+     "cta": "FOLLOW KARO!",
+     "share": "Online shopping wale dost ko bhejo"
+    },
+    {
+     "el": "char",
+     "who": "rahul",
+     "x": 540,
+     "y": 1840,
+     "s": 0.5,
+     "mood": "happy",
+     "pose": "thumbs",
+     "space": "screen"
+    }
+   ]
+  }
+ ],
+ "series": {
+  "name": "AdalatIQ Awareness Series",
+  "ep": 7,
+  "after": "l01"
+ },
+ "cover": {
+  "bg": "room",
+  "tag": "ONLINE SHOPPING",
+  "title1": "PAISE DIYE,",
+  "title2": "ORDER CANCEL?",
+  "elements": [
+   {
+    "el": "char",
+    "who": "rahul",
+    "x": 330,
+    "y": 1600,
+    "s": 1.0,
+    "mood": "shock",
+    "pose": "phone",
+    "space": "screen"
+   }
+  ]
+ },
+ "speed": 1.2,
+ "verification": {
+  "report": "story/episodes/076-online-order-cancelled/factcheck.md",
+  "checked": "2026-12-28",
+  "fixes": "All 7 required fixes applied verbatim."
+ }
+}

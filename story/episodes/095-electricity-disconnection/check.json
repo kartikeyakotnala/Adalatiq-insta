@@ -1,0 +1,16 @@
+{
+  "ok": true,
+  "problems": [],
+  "warnings": [
+    "beat 1: caption \"PAR BATANA TO THA!\" shrunk to fit",
+    "beat 3: caption \"YA 6 MAHINE KA AUSAT MASIK BILL\" shrunk to fit",
+    "beat 3: caption \"VIVAAD CHALNE TAK NAHI KATEGI\" shrunk to fit",
+    "beat 4: caption \"BAKAYA + CHARGE BHARE?\" shrunk to fit",
+    "beat 4: caption \"ZYADA SE ZYADA · WORKING HOURS\" shrunk to fit",
+    "beat 4: caption \"RAJYA BIJLI AAYOG KA TAY SAMAY\" shrunk to fit",
+    "beat 5: caption \"BIJLI CHORI KA MAAMLA ALAG\" shrunk to fit",
+    "beat 6: caption \"CHAI + SERIAL WAPAS!\" shrunk to fit",
+    "voice/bed check skipped: name 'M' is not defined"
+  ],
+  "duration": 45.05
+}

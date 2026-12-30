@@ -1,0 +1,561 @@
+{
+ "id": "116-salary-deductions",
+ "title": "Machine kharab, salary kati?",
+ "status": "verified",
+ "source_post": "queue/2026-12-26-0930-116-salary-deductions-en/post.json",
+ "lines": [
+  {
+   "id": "l01",
+   "speaker": "narrator",
+   "text": "[playful, dramatic] ऑफ़िस का प्रिंटर अचानक ख़राब... और बॉस ने राहुल की सैलरी से काट लिए — पाँच हज़ार!"
+  },
+  {
+   "id": "l02",
+   "speaker": "rahul",
+   "text": "[shocked, upset] पर सर, वो तो पहले से ख़राब था! मुझसे पूछा तक नहीं!"
+  },
+  {
+   "id": "l03",
+   "speaker": "narrator",
+   "text": "[clear, friendly] राहुल की बात में दम है! नुक़सान के लिए पैसे काटने से पहले, मालिक को तुम्हें अपनी बात रखने का मौक़ा देना होगा।"
+  },
+  {
+   "id": "l04",
+   "speaker": "narrator",
+   "text": "[firm] और कटौती उतनी ही हो सकती है, जितना नुक़सान तुम्हारी लापरवाही से हुआ। ग़लती तुम्हारी नहीं, तो ये कटौती नहीं बनती।"
+  },
+  {
+   "id": "l05",
+   "speaker": "narrator",
+   "text": "[clear] और सारी कटौतियाँ मिलाकर भी — एक वेतन-अवधि में तुम्हारी सैलरी के पचास प्रतिशत से ज़्यादा नहीं।"
+  },
+  {
+   "id": "l06",
+   "speaker": "narrator",
+   "text": "[helpful] ग़लत कटौती हुई? तो लेबर कोड के तहत तय अधिकारी के पास, तीन साल के अंदर दावा करो। वो दावे की रक़म का दस गुना तक मुआवज़ा भी दिला सकते हैं।"
+  },
+  {
+   "id": "l07",
+   "speaker": "rahul",
+   "text": "[determined, happy] अब पहले मेरी बात सुनी जाएगी!"
+  },
+  {
+   "id": "l08",
+   "speaker": "narrator",
+   "text": "[uplifting, punchy] ऐसे ही अपने हक़ जानने के लिए — AdalatIQ डॉट कॉम। फ्री, किसी भी भाषा में।"
+  },
+  {
+   "id": "l09",
+   "speaker": "narrator",
+   "text": "[warm] फ़ॉलो करो — अगला एपिसोड जल्द।"
+  }
+ ],
+ "beats": [
+  {
+   "lines": [
+    "l01"
+   ],
+   "bg": "office",
+   "music": "playful",
+   "cam": {
+    "from": [
+     540,
+     1000,
+     1.0
+    ],
+    "to": [
+     540,
+     980,
+     1.1
+    ]
+   },
+   "elements": [
+    {
+     "el": "char",
+     "who": "rahul",
+     "x": 300,
+     "y": 1600,
+     "s": 1.0,
+     "mood": [
+      [
+       0,
+       "neutral"
+      ],
+      [
+       {
+        "line": "l01",
+        "word": "पाँच हज़ार",
+        "offset": 0.0
+       },
+       "shock"
+      ]
+     ]
+    },
+    {
+     "el": "char",
+     "who": "sharma",
+     "x": 780,
+     "y": 1600,
+     "s": 0.95,
+     "mood": "smug",
+     "chai": false
+    },
+    {
+     "el": "caption",
+     "text": "PRINTER KHARAB...",
+     "at": {
+      "line": "l01",
+      "word": "प्रिंटर",
+      "offset": 0.0
+     },
+     "y": 330,
+     "size": 90,
+     "style": "plain_gold"
+    },
+    {
+     "el": "caption",
+     "text": "SALARY SE ₹5,000 KATE!",
+     "at": {
+      "line": "l01",
+      "word": "पाँच हज़ार",
+      "offset": 0.0
+     },
+     "y": 470,
+     "size": 80,
+     "style": "red",
+     "rot": -0.03
+    },
+    {
+     "el": "bignum",
+     "text": "-₹5,000",
+     "x": 540,
+     "y": 780,
+     "size": 150,
+     "at": {
+      "line": "l01",
+      "word": "पाँच हज़ार",
+      "offset": 0.0
+     }
+    }
+   ]
+  },
+  {
+   "lines": [
+    "l02"
+   ],
+   "bg": "office",
+   "cam": {
+    "from": [
+     540,
+     1000,
+     1.0
+    ],
+    "to": [
+     540,
+     1040,
+     1.08
+    ]
+   },
+   "elements": [
+    {
+     "el": "char",
+     "who": "rahul",
+     "x": 540,
+     "y": 1650,
+     "s": 1.1,
+     "mood": "shock"
+    },
+    {
+     "el": "caption",
+     "text": "PEHLE SE KHARAB THA!",
+     "at": {
+      "line": "l02",
+      "word": "पहले",
+      "offset": 0.0
+     },
+     "y": 330,
+     "size": 90,
+     "style": "red"
+    },
+    {
+     "el": "caption",
+     "text": "POOCHHA TAK NAHI!",
+     "at": {
+      "line": "l02",
+      "word": "पूछा",
+      "offset": 0.0
+     },
+     "y": 470,
+     "size": 80,
+     "style": "navy"
+    }
+   ]
+  },
+  {
+   "lines": [
+    "l03"
+   ],
+   "bg": "mint",
+   "music": "bright",
+   "elements": [
+    {
+     "el": "rule",
+     "num": 1,
+     "line1": "NUKSAAN KI KATAUTI?",
+     "line2": "PEHLE AAPKI BAAT SUNNI HOGI",
+     "at": {
+      "line": "l03"
+     },
+     "at1": {
+      "line": "l03",
+      "word": "नुक़सान",
+      "offset": 0.0
+     },
+     "at2": {
+      "line": "l03",
+      "word": "मौक़ा",
+      "offset": 0.0
+     }
+    },
+    {
+     "el": "char",
+     "who": "rahul",
+     "x": 300,
+     "y": 1650,
+     "s": 0.85,
+     "mood": [
+      [
+       0,
+       "worried"
+      ],
+      [
+       {
+        "line": "l03",
+        "word": "मौक़ा",
+        "offset": 0.0
+       },
+       "happy"
+      ]
+     ]
+    },
+    {
+     "el": "char",
+     "who": "sharma",
+     "x": 790,
+     "y": 1650,
+     "s": 0.85,
+     "mood": [
+      [
+       0,
+       "smug"
+      ],
+      [
+       {
+        "line": "l03",
+        "word": "मौक़ा",
+        "offset": 0.0
+       },
+       "nervous"
+      ]
+     ],
+     "chai": false
+    }
+   ]
+  },
+  {
+   "lines": [
+    "l04"
+   ],
+   "bg": "lemon",
+   "elements": [
+    {
+     "el": "caption",
+     "text": "UTNI HI KATAUTI",
+     "at": {
+      "line": "l04",
+      "word": "उतनी",
+      "offset": 0.0
+     },
+     "y": 330,
+     "size": 96,
+     "style": "gold"
+    },
+    {
+     "el": "caption",
+     "text": "JITNA NUKSAAN AAPKI LAAPARWAHI SE",
+     "at": {
+      "line": "l04",
+      "word": "जितना",
+      "offset": 0.0
+     },
+     "y": 470,
+     "size": 62,
+     "style": "navy"
+    },
+    {
+     "el": "caption",
+     "text": "GALTI AAPKI NAHI?",
+     "at": {
+      "line": "l04",
+      "word": "ग़लती",
+      "offset": 0.0
+     },
+     "y": 1150,
+     "size": 84,
+     "style": "navy"
+    },
+    {
+     "el": "caption",
+     "text": "TO KATAUTI NAHI!",
+     "at": {
+      "line": "l04",
+      "word": "कटौती नहीं",
+      "offset": 0.0
+     },
+     "y": 1290,
+     "size": 96,
+     "style": "red",
+     "rot": -0.02
+    },
+    {
+     "el": "char",
+     "who": "rahul",
+     "x": 540,
+     "y": 1720,
+     "s": 0.7,
+     "mood": [
+      [
+       0,
+       "neutral"
+      ],
+      [
+       {
+        "line": "l04",
+        "word": "कटौती नहीं",
+        "offset": 0.0
+       },
+       "happy"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "lines": [
+    "l05"
+   ],
+   "bg": "sky",
+   "elements": [
+    {
+     "el": "caption",
+     "text": "SAARI KATAUTIYAN MILAKAR",
+     "at": {
+      "line": "l05",
+      "word": "सारी",
+      "offset": 0.0
+     },
+     "y": 330,
+     "size": 80,
+     "style": "gold"
+    },
+    {
+     "el": "bignum",
+     "text": "50%",
+     "x": 540,
+     "y": 850,
+     "size": 270,
+     "at": {
+      "line": "l05",
+      "word": "पचास",
+      "offset": 0.0
+     }
+    },
+    {
+     "el": "caption",
+     "text": "SE ZYADA NAHI (EK WAGE PERIOD MEIN)",
+     "at": {
+      "line": "l05",
+      "word": "ज़्यादा",
+      "offset": 0.0
+     },
+     "y": 1200,
+     "size": 60,
+     "style": "navy"
+    }
+   ]
+  },
+  {
+   "lines": [
+    "l06"
+   ],
+   "bg": "peach",
+   "music": "calm",
+   "elements": [
+    {
+     "el": "rule",
+     "num": 2,
+     "line1": "GALAT KATAUTI?",
+     "line2": "3 SAAL KE ANDAR DAAWA",
+     "at": {
+      "line": "l06"
+     },
+     "at1": {
+      "line": "l06",
+      "word": "ग़लत",
+      "offset": 0.0
+     },
+     "at2": {
+      "line": "l06",
+      "word": "तीन साल",
+      "offset": 0.0
+     }
+    },
+    {
+     "el": "icon",
+     "kind": "office",
+     "x": 540,
+     "y": 950,
+     "s": 1.3,
+     "at": {
+      "line": "l06",
+      "word": "अधिकारी",
+      "offset": 0.0
+     }
+    },
+    {
+     "el": "caption",
+     "text": "LABOUR CODE KE TAHAT TAY ADHIKARI",
+     "at": {
+      "line": "l06",
+      "word": "अधिकारी",
+      "offset": 0.0
+     },
+     "y": 1250,
+     "size": 64,
+     "style": "navy"
+    },
+    {
+     "el": "caption",
+     "text": "DAAWE KA 10 GUNA TAK MUAWZA",
+     "at": {
+      "line": "l06",
+      "word": "दस गुना",
+      "offset": 0.0
+     },
+     "y": 1400,
+     "size": 70,
+     "style": "gold"
+    }
+   ]
+  },
+  {
+   "lines": [
+    "l07"
+   ],
+   "bg": "office",
+   "music": "bright",
+   "elements": [
+    {
+     "el": "char",
+     "who": "rahul",
+     "x": 540,
+     "y": 1650,
+     "s": 1.15,
+     "mood": "happy",
+     "pose": "thumbs"
+    },
+    {
+     "el": "caption",
+     "text": "PEHLE MERI BAAT!",
+     "at": 0.1,
+     "y": 330,
+     "size": 100,
+     "style": "gold"
+    },
+    {
+     "el": "fx",
+     "kind": "sparkles",
+     "x": 540,
+     "y": 1000,
+     "at": 0.2
+    }
+   ]
+  },
+  {
+   "lines": [
+    "l08",
+    "l09"
+   ],
+   "bg": "navy",
+   "elements": [
+    {
+     "el": "endcard",
+     "cues": [
+      {
+       "line": "l08"
+      },
+      {
+       "line": "l08",
+       "word": "AdalatIQ",
+       "offset": 0.0
+      },
+      {
+       "line": "l09"
+      }
+     ],
+     "ask": "Agla episode jald!",
+     "cta": "FOLLOW KARO!",
+     "share": "Naukri wale dost ko bhejo"
+    },
+    {
+     "el": "char",
+     "who": "rahul",
+     "x": 540,
+     "y": 1840,
+     "s": 0.5,
+     "mood": "happy",
+     "pose": "thumbs",
+     "space": "screen"
+    }
+   ]
+  }
+ ],
+ "series": {
+  "name": "AdalatIQ Awareness Series",
+  "ep": 9,
+  "after": "l01"
+ },
+ "cover": {
+  "bg": "office",
+  "tag": "NAUKRI WALON KE LIYE",
+  "title1": "MACHINE KHARAB,",
+  "title2": "SALARY KATI?",
+  "elements": [
+   {
+    "el": "char",
+    "who": "rahul",
+    "x": 330,
+    "y": 1600,
+    "s": 1.0,
+    "mood": "shock",
+    "space": "screen"
+   },
+   {
+    "el": "char",
+    "who": "sharma",
+    "x": 790,
+    "y": 1600,
+    "s": 0.85,
+    "mood": "smug",
+    "chai": false,
+    "space": "screen"
+   }
+  ]
+ },
+ "speed": 1.2,
+ "verification": {
+  "report": "story/episodes/116-salary-deductions/factcheck.md",
+  "checked": "2026-12-30",
+  "fixes": "Both required fixes applied verbatim, plus the optional on-screen wording."
+ }
+}

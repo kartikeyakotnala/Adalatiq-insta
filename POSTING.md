@@ -72,3 +72,9 @@ summons, etc.) are not made into reels; they stay as carousel-only posts for lat
 - End with one clear "ab kya karein" action (helpline number, app, portal, or who to complain to).
 - Target 40–50 seconds. Sources go in the reel caption (and small on-screen refs at most), never in the voice.
 - Accuracy rules don't change: everything still comes from post.json and passes the independent fact-check.
+
+## Reels only (from 2026-12-30, owner instruction)
+MPU now makes and posts **only the story reel**. No carousel is posted.
+- Still pick the topic from story/reel_priority.txt and still base the script only on that topic's verified post.json (it stays the fact source and goes through the same independent fact-check).
+- Publish with `-f inputs[mode]=reel -f inputs[folder]=<queue folder name>` (leave carousel_link empty). This posts the reel with reel_caption.txt + cover.jpg and moves the folder to published/.
+- Never dispatch mode=batch for MPU any more.

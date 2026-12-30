@@ -1,0 +1,624 @@
+{
+ "id": "126-accident-compensation",
+ "title": "Accident hua, muawza milega?",
+ "status": "verified",
+ "source_post": "queue/2026-12-30-1830-126-accident-compensation-en/post.json",
+ "lines": [
+  {
+   "id": "l01",
+   "speaker": "narrator",
+   "text": "[dramatic] राहुल की बाइक को एक कार ने टक्कर मार दी! इलाज तो हो गया... पर ख़र्चा और नुक़सान?"
+  },
+  {
+   "id": "l02",
+   "speaker": "rahul",
+   "text": "[worried] हॉस्पिटल, बाइक, छुट्टियाँ... इन सबका पैसा कौन देगा?"
+  },
+  {
+   "id": "l03",
+   "speaker": "narrator",
+   "text": "[clear, friendly] मुआवज़ा माँग सकते हो! इसके लिए है — मोटर एक्सीडेंट क्लेम्स ट्रिब्यूनल। जहाँ हादसा हुआ, जहाँ तुम रहते या काम करते हो, या जहाँ दूसरी पार्टी रहती है — वहाँ दावा कर सकते हो।"
+  },
+  {
+   "id": "l04",
+   "speaker": "narrator",
+   "text": "[helpful] और पुलिस की एक्सीडेंट रिपोर्ट ट्रिब्यूनल को जाती है — ट्रिब्यूनल उसे ही तुम्हारा दावा मान लेगा।"
+  },
+  {
+   "id": "l05",
+   "speaker": "narrator",
+   "text": "[urgent] पर देर मत करना! दावा हादसे से छह महीने के अंदर। उसके बाद ज़्यादा से ज़्यादा बारह महीने और — वो भी सिर्फ़ तब, जब ट्रिब्यूनल देरी की वजह सही माने।"
+  },
+  {
+   "id": "l06",
+   "speaker": "narrator",
+   "text": "[clear] और अगर गंभीर चोट हो, तो एक और रास्ता — किसी की ग़लती साबित किए बिना, ढाई लाख रुपये; और अगर हादसे में किसी की जान चली जाए, तो पाँच लाख। पर अगर बीमा कंपनी से ये रक़म ले ली, तो ट्रिब्यूनल वाला दावा ख़त्म।"
+  },
+  {
+   "id": "l07",
+   "speaker": "rahul",
+   "text": "[determined] छह महीने — कैलेंडर में मार्क!"
+  },
+  {
+   "id": "l08",
+   "speaker": "narrator",
+   "text": "[uplifting, punchy] ऐसे ही अपने हक़ जानने के लिए — AdalatIQ डॉट कॉम। फ्री, किसी भी भाषा में।"
+  },
+  {
+   "id": "l09",
+   "speaker": "narrator",
+   "text": "[warm] फ़ॉलो करो — अगला एपिसोड जल्द।"
+  }
+ ],
+ "beats": [
+  {
+   "lines": [
+    "l01"
+   ],
+   "bg": "day",
+   "music": "tense",
+   "cam": {
+    "from": [
+     540,
+     1000,
+     1.0
+    ],
+    "to": [
+     540,
+     980,
+     1.1
+    ]
+   },
+   "elements": [
+    {
+     "el": "flash",
+     "at": {
+      "line": "l01",
+      "word": "टक्कर",
+      "offset": 0.0
+     }
+    },
+    {
+     "el": "char",
+     "who": "rahul",
+     "x": 330,
+     "y": 1600,
+     "s": 1.0,
+     "mood": [
+      [
+       0,
+       "neutral"
+      ],
+      [
+       {
+        "line": "l01",
+        "word": "टक्कर",
+        "offset": 0.0
+       },
+       "shock"
+      ],
+      [
+       {
+        "line": "l01",
+        "word": "इलाज",
+        "offset": 0.0
+       },
+       "worried"
+      ]
+     ],
+     "shake": [
+      {
+       "line": "l01",
+       "word": "टक्कर",
+       "offset": 0.0
+      },
+      0.5
+     ]
+    },
+    {
+     "el": "icon",
+     "kind": "hospital",
+     "x": 790,
+     "y": 1050,
+     "s": 1.2,
+     "at": {
+      "line": "l01",
+      "word": "इलाज",
+      "offset": 0.0
+     }
+    },
+    {
+     "el": "caption",
+     "text": "TAKKAR!",
+     "at": {
+      "line": "l01",
+      "word": "टक्कर",
+      "offset": 0.0
+     },
+     "y": 330,
+     "size": 120,
+     "style": "red",
+     "rot": -0.04
+    },
+    {
+     "el": "caption",
+     "text": "KHARCHA AUR NUKSAAN?",
+     "at": {
+      "line": "l01",
+      "word": "ख़र्चा",
+      "offset": 0.0
+     },
+     "y": 480,
+     "size": 80,
+     "style": "gold"
+    }
+   ]
+  },
+  {
+   "lines": [
+    "l02"
+   ],
+   "bg": "room",
+   "cam": {
+    "from": [
+     540,
+     1000,
+     1.0
+    ],
+    "to": [
+     540,
+     1040,
+     1.08
+    ]
+   },
+   "elements": [
+    {
+     "el": "char",
+     "who": "rahul",
+     "x": 540,
+     "y": 1650,
+     "s": 1.1,
+     "mood": "worried"
+    },
+    {
+     "el": "caption",
+     "text": "HOSPITAL",
+     "at": {
+      "line": "l02",
+      "word": "हॉस्पिटल",
+      "offset": 0.0
+     },
+     "y": 330,
+     "size": 76,
+     "style": "navy"
+    },
+    {
+     "el": "caption",
+     "text": "BIKE",
+     "at": {
+      "line": "l02",
+      "word": "बाइक",
+      "offset": 0.0
+     },
+     "y": 450,
+     "size": 76,
+     "style": "navy"
+    },
+    {
+     "el": "caption",
+     "text": "CHHUTTIYAN",
+     "at": {
+      "line": "l02",
+      "word": "छुट्टियाँ",
+      "offset": 0.0
+     },
+     "y": 570,
+     "size": 76,
+     "style": "navy"
+    },
+    {
+     "el": "caption",
+     "text": "PAISA KAUN DEGA?",
+     "at": {
+      "line": "l02",
+      "word": "पैसा",
+      "offset": 0.0
+     },
+     "y": 720,
+     "size": 90,
+     "style": "red",
+     "rot": -0.02
+    }
+   ]
+  },
+  {
+   "lines": [
+    "l03"
+   ],
+   "bg": "mint",
+   "music": "bright",
+   "elements": [
+    {
+     "el": "rule",
+     "num": 1,
+     "line1": "MUAWZA MAANGO",
+     "line2": "MOTOR ACCIDENT CLAIMS TRIBUNAL",
+     "at": {
+      "line": "l03"
+     },
+     "at1": {
+      "line": "l03",
+      "word": "मुआवज़ा",
+      "offset": 0.0
+     },
+     "at2": {
+      "line": "l03",
+      "word": "ट्रिब्यूनल",
+      "offset": 0.0
+     }
+    },
+    {
+     "el": "icon",
+     "kind": "court",
+     "x": 540,
+     "y": 880,
+     "s": 1.3,
+     "at": {
+      "line": "l03",
+      "word": "ट्रिब्यूनल",
+      "offset": 0.0
+     }
+    },
+    {
+     "el": "caption",
+     "text": "JAHAN HAADSA HUA",
+     "at": {
+      "line": "l03",
+      "word": "हादसा",
+      "offset": 0.0
+     },
+     "y": 1200,
+     "size": 66,
+     "style": "navy"
+    },
+    {
+     "el": "caption",
+     "text": "YA JAHAN AAP RAHTE / KAAM KARTE",
+     "at": {
+      "line": "l03",
+      "word": "रहते",
+      "offset": 0.0
+     },
+     "y": 1320,
+     "size": 62,
+     "style": "navy"
+    },
+    {
+     "el": "caption",
+     "text": "YA JAHAN DOOSRI PARTY RAHTI HAI",
+     "at": {
+      "line": "l03",
+      "word": "दूसरी",
+      "offset": 0.0
+     },
+     "y": 1440,
+     "size": 62,
+     "style": "navy"
+    }
+   ]
+  },
+  {
+   "lines": [
+    "l04"
+   ],
+   "bg": "sky",
+   "elements": [
+    {
+     "el": "icon",
+     "kind": "police",
+     "x": 290,
+     "y": 1000,
+     "s": 1.1,
+     "at": 0.0
+    },
+    {
+     "el": "icon",
+     "kind": "document",
+     "x": 540,
+     "y": 1000,
+     "s": 0.7,
+     "at": {
+      "line": "l04",
+      "word": "रिपोर्ट",
+      "offset": 0.0
+     }
+    },
+    {
+     "el": "icon",
+     "kind": "court",
+     "x": 790,
+     "y": 1000,
+     "s": 1.1,
+     "at": {
+      "line": "l04",
+      "word": "ट्रिब्यूनल",
+      "offset": 0.0
+     }
+    },
+    {
+     "el": "caption",
+     "text": "POLICE REPORT",
+     "at": {
+      "line": "l04",
+      "word": "रिपोर्ट",
+      "offset": 0.0
+     },
+     "y": 330,
+     "size": 90,
+     "style": "gold"
+    },
+    {
+     "el": "caption",
+     "text": "= AAPKA DAAWA",
+     "at": {
+      "line": "l04",
+      "word": "मान",
+      "offset": 0.0
+     },
+     "y": 1350,
+     "size": 96,
+     "style": "navy"
+    }
+   ]
+  },
+  {
+   "lines": [
+    "l05"
+   ],
+   "bg": "alert",
+   "elements": [
+    {
+     "el": "caption",
+     "text": "DER MAT KARNA!",
+     "at": 0.1,
+     "y": 330,
+     "size": 96,
+     "style": "plain"
+    },
+    {
+     "el": "bignum",
+     "text": "6 MAHINE",
+     "x": 540,
+     "y": 740,
+     "size": 180,
+     "at": {
+      "line": "l05",
+      "word": "छह महीने",
+      "offset": 0.0
+     }
+    },
+    {
+     "el": "caption",
+     "text": "HAADSE KI TAAREEKH SE",
+     "at": {
+      "line": "l05",
+      "word": "छह महीने",
+      "offset": 0.0
+     },
+     "y": 960,
+     "size": 66,
+     "style": "navy"
+    },
+    {
+     "el": "caption",
+     "text": "+ MAX 12 MAHINE",
+     "at": {
+      "line": "l05",
+      "word": "बारह",
+      "offset": 0.0
+     },
+     "y": 1150,
+     "size": 84,
+     "style": "gold"
+    },
+    {
+     "el": "caption",
+     "text": "SIRF SAHI VAJAH PAR",
+     "at": {
+      "line": "l05",
+      "word": "वजह",
+      "offset": 0.0
+     },
+     "y": 1290,
+     "size": 76,
+     "style": "red"
+    }
+   ]
+  },
+  {
+   "lines": [
+    "l06"
+   ],
+   "bg": "lemon",
+   "music": "calm",
+   "elements": [
+    {
+     "el": "rule",
+     "num": 2,
+     "line1": "EK AUR RAASTA: NO-FAULT",
+     "line2": "GALTI SAABIT KARNE KI ZAROORAT NAHI",
+     "at": {
+      "line": "l06"
+     },
+     "at1": {
+      "line": "l06",
+      "word": "रास्ता",
+      "offset": 0.0
+     },
+     "at2": {
+      "line": "l06",
+      "word": "ग़लती",
+      "offset": 0.0
+     }
+    },
+    {
+     "el": "caption",
+     "text": "GAMBHEER CHOT: ₹2.5 LAKH",
+     "at": {
+      "line": "l06",
+      "word": "ढाई",
+      "offset": 0.0
+     },
+     "y": 700,
+     "size": 72,
+     "style": "navy"
+    },
+    {
+     "el": "caption",
+     "text": "MAUT PAR: ₹5 LAKH",
+     "at": {
+      "line": "l06",
+      "word": "पाँच लाख",
+      "offset": 0.0
+     },
+     "y": 830,
+     "size": 72,
+     "style": "navy"
+    },
+    {
+     "el": "caption",
+     "text": "BEEMA SE LE LIYA?",
+     "at": {
+      "line": "l06",
+      "word": "बीमा",
+      "offset": 0.0
+     },
+     "y": 1150,
+     "size": 76,
+     "style": "navy"
+    },
+    {
+     "el": "caption",
+     "text": "TRIBUNAL DAAWA KHATAM",
+     "at": {
+      "line": "l06",
+      "word": "ख़त्म",
+      "offset": 0.0
+     },
+     "y": 1290,
+     "size": 84,
+     "style": "red",
+     "rot": -0.02
+    }
+   ]
+  },
+  {
+   "lines": [
+    "l07"
+   ],
+   "bg": "room",
+   "music": "bright",
+   "elements": [
+    {
+     "el": "char",
+     "who": "rahul",
+     "x": 540,
+     "y": 1650,
+     "s": 1.15,
+     "mood": "confident",
+     "pose": "thumbs"
+    },
+    {
+     "el": "caption",
+     "text": "6 MAHINE YAAD RAKHO!",
+     "at": 0.1,
+     "y": 330,
+     "size": 90,
+     "style": "gold"
+    },
+    {
+     "el": "fx",
+     "kind": "sparkles",
+     "x": 540,
+     "y": 1000,
+     "at": 0.2
+    }
+   ]
+  },
+  {
+   "lines": [
+    "l08",
+    "l09"
+   ],
+   "bg": "navy",
+   "elements": [
+    {
+     "el": "endcard",
+     "cues": [
+      {
+       "line": "l08"
+      },
+      {
+       "line": "l08",
+       "word": "AdalatIQ",
+       "offset": 0.0
+      },
+      {
+       "line": "l09"
+      }
+     ],
+     "ask": "Agla episode jald!",
+     "cta": "FOLLOW KARO!",
+     "share": "Gaadi chalane wale dost ko bhejo"
+    },
+    {
+     "el": "char",
+     "who": "rahul",
+     "x": 540,
+     "y": 1840,
+     "s": 0.5,
+     "mood": "happy",
+     "pose": "thumbs",
+     "space": "screen"
+    }
+   ]
+  }
+ ],
+ "series": {
+  "name": "AdalatIQ Awareness Series",
+  "ep": 10,
+  "after": "l01"
+ },
+ "cover": {
+  "bg": "day",
+  "tag": "ROAD ACCIDENT",
+  "title1": "ACCIDENT HUA,",
+  "title2": "MUAWZA MILEGA?",
+  "elements": [
+   {
+    "el": "char",
+    "who": "rahul",
+    "x": 330,
+    "y": 1600,
+    "s": 1.0,
+    "mood": "worried",
+    "space": "screen"
+   },
+   {
+    "el": "icon",
+    "kind": "court",
+    "x": 780,
+    "y": 1250,
+    "s": 1.3,
+    "at": 0,
+    "space": "screen"
+   }
+  ]
+ },
+ "speed": 1.2,
+ "verification": {
+  "report": "story/episodes/126-accident-compensation/factcheck.md",
+  "checked": "2026-12-30",
+  "fixes": "Required l06 fix applied verbatim, plus optional on-screen and caption wording."
+ }
+}

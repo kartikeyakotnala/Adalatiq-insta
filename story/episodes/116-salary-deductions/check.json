@@ -1,0 +1,12 @@
+{
+  "ok": true,
+  "problems": [],
+  "warnings": [
+    "beat 0: caption \"SALARY SE ₹5,000 KATE!\" shrunk to fit",
+    "beat 1: caption \"PEHLE SE KHARAB THA!\" shrunk to fit",
+    "beat 4: caption \"SAARI KATAUTIYAN MILAKAR\" shrunk to fit",
+    "beat 5: caption \"DAAWE KA 10 GUNA TAK MUAWZA\" shrunk to fit",
+    "voice/bed check skipped: name 'M' is not defined"
+  ],
+  "duration": 40.31
+}

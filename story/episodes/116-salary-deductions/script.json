@@ -282,18 +282,6 @@
     },
     {
      "el": "caption",
-     "text": "JITNA NUKSAAN AAPKI LAAPARWAHI SE",
-     "at": {
-      "line": "l04",
-      "word": "जितना",
-      "offset": 0.0
-     },
-     "y": 470,
-     "size": 62,
-     "style": "navy"
-    },
-    {
-     "el": "caption",
      "text": "GALTI AAPKI NAHI?",
      "at": {
       "line": "l04",
@@ -337,6 +325,30 @@
        "happy"
       ]
      ]
+    },
+    {
+     "el": "caption",
+     "text": "JITNA NUKSAAN HUA",
+     "at": {
+      "line": "l04",
+      "word": "जितना",
+      "offset": 0
+     },
+     "y": 470,
+     "size": 76,
+     "style": "navy"
+    },
+    {
+     "el": "caption",
+     "text": "AAPKI LAAPARWAHI SE",
+     "at": {
+      "line": "l04",
+      "word": "लापरवाही",
+      "offset": 0
+     },
+     "y": 600,
+     "size": 76,
+     "style": "navy"
     }
    ]
   },
@@ -372,14 +384,26 @@
     },
     {
      "el": "caption",
-     "text": "SE ZYADA NAHI (EK WAGE PERIOD MEIN)",
+     "text": "SE ZYADA NAHI",
      "at": {
       "line": "l05",
       "word": "ज़्यादा",
-      "offset": 0.0
+      "offset": 0
      },
      "y": 1200,
-     "size": 60,
+     "size": 96,
+     "style": "red"
+    },
+    {
+     "el": "caption",
+     "text": "EK WAGE PERIOD MEIN",
+     "at": {
+      "line": "l05",
+      "word": "वेतन-अवधि",
+      "offset": 0
+     },
+     "y": 470,
+     "size": 70,
      "style": "navy"
     }
    ]
@@ -424,14 +448,26 @@
     },
     {
      "el": "caption",
-     "text": "LABOUR CODE KE TAHAT TAY ADHIKARI",
+     "text": "LABOUR CODE KE TAHAT",
+     "at": {
+      "line": "l06",
+      "word": "लेबर",
+      "offset": 0
+     },
+     "y": 1220,
+     "size": 70,
+     "style": "navy"
+    },
+    {
+     "el": "caption",
+     "text": "TAY ADHIKARI KE PAAS",
      "at": {
       "line": "l06",
       "word": "अधिकारी",
-      "offset": 0.0
+      "offset": 0
      },
-     "y": 1250,
-     "size": 64,
+     "y": 1340,
+     "size": 70,
      "style": "navy"
     },
     {
@@ -440,9 +476,9 @@
      "at": {
       "line": "l06",
       "word": "दस गुना",
-      "offset": 0.0
+      "offset": 0
      },
-     "y": 1400,
+     "y": 1480,
      "size": 70,
      "style": "gold"
     }

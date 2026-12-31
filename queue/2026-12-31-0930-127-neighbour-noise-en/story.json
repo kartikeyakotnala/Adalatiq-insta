@@ -1,0 +1,574 @@
+{
+ "id": "127-neighbour-noise",
+ "title": "Raat 1 baje DJ!",
+ "status": "verified",
+ "source_post": "queue/2026-12-31-0930-127-neighbour-noise-en/post.json",
+ "lines": [
+  {
+   "id": "l01",
+   "speaker": "narrator",
+   "text": "[playful, dramatic] रात का एक बजा है... राहुल का कल एग्ज़ाम है — और पड़ोस में डीजे बज रहा है!"
+  },
+  {
+   "id": "l02",
+   "speaker": "rahul",
+   "text": "[frustrated, sleepy] शर्मा जी! एक बज गया है! आवाज़ कम कीजिए!"
+  },
+  {
+   "id": "l03",
+   "speaker": "sharma",
+   "text": "[cheerful, loud] अरे बेटा, पार्टी है! थोड़ा तो चलता है!"
+  },
+  {
+   "id": "l04",
+   "speaker": "narrator",
+   "text": "[clear, firm] नहीं चलता! रात दस से सुबह छह बजे तक — लाउडस्पीकर और म्यूज़िक सिस्टम बजाना मना है। छूट बस ऑडिटोरियम या बैंक्वेट हॉल जैसी बंद जगह के अंदर, या इमरजेंसी में है।"
+  },
+  {
+   "id": "l05",
+   "speaker": "narrator",
+   "text": "[clear] और घर का म्यूज़िक सिस्टम भी — घर की बाउंड्री पर, इलाक़े की तय सीमा से पाँच डेसिबल से ज़्यादा शोर नहीं कर सकता।"
+  },
+  {
+   "id": "l06",
+   "speaker": "narrator",
+   "text": "[helpful] फिर भी न मानें? तो शिकायत करो — ज़िला मजिस्ट्रेट, पुलिस कमिश्नर, या डीएसपी या उससे ऊपर के तय अधिकारी से। उन्हें कार्रवाई करनी होगी। कौन अधिकारी — ये आपके राज्य पर निर्भर है।"
+  },
+  {
+   "id": "l07",
+   "speaker": "narrator",
+   "text": "[light] हाँ, त्योहारों पर राज्य सरकार, साल में पंद्रह दिन तक, रात बारह बजे तक की छूट दे सकती है।"
+  },
+  {
+   "id": "l08",
+   "speaker": "rahul",
+   "text": "[happy, relieved] अब मैं भी सोऊँगा, और शर्मा जी भी!"
+  },
+  {
+   "id": "l09",
+   "speaker": "narrator",
+   "text": "[uplifting, punchy] ऐसे ही अपने हक़ जानने के लिए — AdalatIQ डॉट कॉम। फ्री, किसी भी भाषा में।"
+  },
+  {
+   "id": "l10",
+   "speaker": "narrator",
+   "text": "[warm] फ़ॉलो करो — अगला एपिसोड जल्द।"
+  }
+ ],
+ "beats": [
+  {
+   "lines": [
+    "l01"
+   ],
+   "bg": "night",
+   "music": "playful",
+   "cam": {
+    "from": [
+     540,
+     1000,
+     1.0
+    ],
+    "to": [
+     540,
+     980,
+     1.1
+    ]
+   },
+   "elements": [
+    {
+     "el": "clock",
+     "style": "wall",
+     "x": 540,
+     "y": 760,
+     "r": 150,
+     "time": "1:00"
+    },
+    {
+     "el": "char",
+     "who": "rahul",
+     "x": 290,
+     "y": 1600,
+     "s": 0.95,
+     "mood": "worried"
+    },
+    {
+     "el": "char",
+     "who": "sharma",
+     "x": 800,
+     "y": 1600,
+     "s": 0.95,
+     "mood": "happy",
+     "chai": false
+    },
+    {
+     "el": "caption",
+     "text": "RAAT KA 1 BAJA...",
+     "at": 0.1,
+     "y": 330,
+     "size": 90,
+     "style": "plain_gold"
+    },
+    {
+     "el": "caption",
+     "text": "KAL EXAM, PADOS MEIN DJ!",
+     "at": {
+      "line": "l01",
+      "word": "डीजे",
+      "offset": 0.0
+     },
+     "y": 470,
+     "size": 76,
+     "style": "red",
+     "rot": -0.03
+    }
+   ]
+  },
+  {
+   "lines": [
+    "l02"
+   ],
+   "bg": "night",
+   "cam": {
+    "from": [
+     540,
+     1000,
+     1.0
+    ],
+    "to": [
+     540,
+     1040,
+     1.08
+    ]
+   },
+   "elements": [
+    {
+     "el": "char",
+     "who": "rahul",
+     "x": 540,
+     "y": 1650,
+     "s": 1.1,
+     "mood": "shock"
+    },
+    {
+     "el": "caption",
+     "text": "AAWAZ KAM KIJIYE!",
+     "at": {
+      "line": "l02",
+      "word": "आवाज़",
+      "offset": 0.0
+     },
+     "y": 330,
+     "size": 100,
+     "style": "red",
+     "rot": -0.02
+    }
+   ]
+  },
+  {
+   "lines": [
+    "l03"
+   ],
+   "bg": "night",
+   "cam": {
+    "from": [
+     540,
+     1000,
+     1.0
+    ],
+    "to": [
+     540,
+     1040,
+     1.08
+    ]
+   },
+   "elements": [
+    {
+     "el": "char",
+     "who": "sharma",
+     "x": 540,
+     "y": 1650,
+     "s": 1.1,
+     "mood": "happy",
+     "chai": false
+    },
+    {
+     "el": "caption",
+     "text": "\"THODA TO CHALTA HAI!\"",
+     "at": {
+      "line": "l03",
+      "word": "थोड़ा",
+      "offset": 0.0
+     },
+     "y": 330,
+     "size": 84,
+     "style": "gold"
+    },
+    {
+     "el": "fx",
+     "kind": "sparkles",
+     "x": 540,
+     "y": 1000,
+     "at": 0.1
+    }
+   ]
+  },
+  {
+   "lines": [
+    "l04"
+   ],
+   "bg": "mint",
+   "music": "bright",
+   "elements": [
+    {
+     "el": "rule",
+     "num": 1,
+     "line1": "RAAT 10 SE SUBAH 6",
+     "line2": "LOUDSPEAKER / MUSIC SYSTEM MANA",
+     "at": {
+      "line": "l04"
+     },
+     "at1": {
+      "line": "l04",
+      "word": "दस",
+      "offset": 0.0
+     },
+     "at2": {
+      "line": "l04",
+      "word": "मना",
+      "offset": 0.0
+     }
+    },
+    {
+     "el": "clock",
+     "style": "wall",
+     "x": 540,
+     "y": 950,
+     "r": 200,
+     "time": "10:00"
+    },
+    {
+     "el": "caption",
+     "text": "CHHOOT SIRF",
+     "at": {
+      "line": "l04",
+      "word": "छूट",
+      "offset": 0
+     },
+     "y": 1360,
+     "size": 72,
+     "style": "gold"
+    },
+    {
+     "el": "caption",
+     "text": "AUDITORIUM YA EMERGENCY",
+     "at": {
+      "line": "l04",
+      "word": "ऑडिटोरियम",
+      "offset": 0
+     },
+     "y": 1490,
+     "size": 72,
+     "style": "navy"
+    }
+   ]
+  },
+  {
+   "lines": [
+    "l05"
+   ],
+   "bg": "lemon",
+   "elements": [
+    {
+     "el": "caption",
+     "text": "GHAR KA MUSIC SYSTEM BHI",
+     "at": {
+      "line": "l05",
+      "word": "घर का",
+      "offset": 0.0
+     },
+     "y": 330,
+     "size": 80,
+     "style": "gold"
+    },
+    {
+     "el": "bignum",
+     "text": "+5 dB",
+     "x": 540,
+     "y": 850,
+     "size": 220,
+     "at": {
+      "line": "l05",
+      "word": "पाँच डेसिबल",
+      "offset": 0.0
+     }
+    },
+    {
+     "el": "caption",
+     "text": "ILAAKE KI SEEMA SE",
+     "at": {
+      "line": "l05",
+      "word": "तय सीमा",
+      "offset": 0.0
+     },
+     "y": 1120,
+     "size": 72,
+     "style": "navy"
+    },
+    {
+     "el": "caption",
+     "text": "ZYADA NAHI!",
+     "at": {
+      "line": "l05",
+      "word": "ज़्यादा",
+      "offset": 0.0
+     },
+     "y": 1250,
+     "size": 90,
+     "style": "red"
+    }
+   ]
+  },
+  {
+   "lines": [
+    "l06"
+   ],
+   "bg": "sky",
+   "music": "calm",
+   "elements": [
+    {
+     "el": "rule",
+     "num": 2,
+     "line1": "SHIKAYAT KARO",
+     "line2": "ADHIKARI KO ACTION LENA HOGA",
+     "at": {
+      "line": "l06"
+     },
+     "at1": {
+      "line": "l06",
+      "word": "शिकायत",
+      "offset": 0.0
+     },
+     "at2": {
+      "line": "l06",
+      "word": "कार्रवाई",
+      "offset": 0.0
+     }
+    },
+    {
+     "el": "icon",
+     "kind": "police",
+     "x": 540,
+     "y": 930,
+     "s": 1.3,
+     "at": 0.1
+    },
+    {
+     "el": "caption",
+     "text": "DM / POLICE COMMISSIONER",
+     "at": {
+      "line": "l06",
+      "word": "ज़िला",
+      "offset": 0.0
+     },
+     "y": 1230,
+     "size": 68,
+     "style": "navy"
+    },
+    {
+     "el": "caption",
+     "text": "YA DSP YA UPAR KE ADHIKARI",
+     "at": {
+      "line": "l06",
+      "word": "डीएसपी",
+      "offset": 0.0
+     },
+     "y": 1350,
+     "size": 68,
+     "style": "navy"
+    },
+    {
+     "el": "caption",
+     "text": "RAJYA KE HISAAB SE",
+     "at": {
+      "line": "l06",
+      "word": "राज्य",
+      "offset": 0.0
+     },
+     "y": 1480,
+     "size": 72,
+     "style": "gold"
+    }
+   ]
+  },
+  {
+   "lines": [
+    "l07"
+   ],
+   "bg": "peach",
+   "elements": [
+    {
+     "el": "caption",
+     "text": "TYOHAR PAR?",
+     "at": 0.1,
+     "y": 330,
+     "size": 96,
+     "style": "gold"
+    },
+    {
+     "el": "bignum",
+     "text": "12 BAJE TAK",
+     "x": 540,
+     "y": 800,
+     "size": 150,
+     "at": {
+      "line": "l07",
+      "word": "बारह",
+      "offset": 0.0
+     }
+    },
+    {
+     "el": "caption",
+     "text": "SAAL MEIN MAX 15 DIN",
+     "at": {
+      "line": "l07",
+      "word": "पंद्रह",
+      "offset": 0.0
+     },
+     "y": 1050,
+     "size": 72,
+     "style": "navy"
+    },
+    {
+     "el": "caption",
+     "text": "AGAR RAJYA SARKAR CHHOOT DE",
+     "at": {
+      "line": "l07",
+      "word": "छूट",
+      "offset": 0.0
+     },
+     "y": 1180,
+     "size": 66,
+     "style": "navy"
+    }
+   ]
+  },
+  {
+   "lines": [
+    "l08"
+   ],
+   "bg": "night",
+   "music": "bright",
+   "elements": [
+    {
+     "el": "char",
+     "who": "rahul",
+     "x": 300,
+     "y": 1620,
+     "s": 1.0,
+     "mood": "happy",
+     "pose": "thumbs"
+    },
+    {
+     "el": "char",
+     "who": "sharma",
+     "x": 790,
+     "y": 1620,
+     "s": 0.95,
+     "mood": "happy",
+     "chai": false
+    },
+    {
+     "el": "caption",
+     "text": "GOOD NIGHT!",
+     "at": 0.1,
+     "y": 330,
+     "size": 110,
+     "style": "gold"
+    },
+    {
+     "el": "fx",
+     "kind": "sparkles",
+     "x": 540,
+     "y": 900,
+     "at": 0.2
+    }
+   ]
+  },
+  {
+   "lines": [
+    "l09",
+    "l10"
+   ],
+   "bg": "navy",
+   "elements": [
+    {
+     "el": "endcard",
+     "cues": [
+      {
+       "line": "l09"
+      },
+      {
+       "line": "l09",
+       "word": "AdalatIQ",
+       "offset": 0.0
+      },
+      {
+       "line": "l10"
+      }
+     ],
+     "ask": "Agla episode jald!",
+     "cta": "FOLLOW KARO!",
+     "share": "Society group mein bhejo"
+    },
+    {
+     "el": "char",
+     "who": "rahul",
+     "x": 540,
+     "y": 1840,
+     "s": 0.5,
+     "mood": "happy",
+     "pose": "thumbs",
+     "space": "screen"
+    }
+   ]
+  }
+ ],
+ "series": {
+  "name": "AdalatIQ Awareness Series",
+  "ep": 11,
+  "after": "l01"
+ },
+ "cover": {
+  "bg": "night",
+  "tag": "PADOSI KA SHOR",
+  "title1": "RAAT 1 BAJE",
+  "title2": "DJ?!",
+  "elements": [
+   {
+    "el": "char",
+    "who": "rahul",
+    "x": 330,
+    "y": 1600,
+    "s": 1.0,
+    "mood": "shock",
+    "space": "screen"
+   },
+   {
+    "el": "char",
+    "who": "sharma",
+    "x": 790,
+    "y": 1600,
+    "s": 0.85,
+    "mood": "happy",
+    "chai": false,
+    "space": "screen"
+   }
+  ]
+ },
+ "speed": 1.2,
+ "verification": {
+  "report": "story/episodes/127-neighbour-noise/factcheck.md",
+  "checked": "2026-12-31",
+  "fixes": "All 8 required fixes applied verbatim, plus the optional l02 wording."
+ }
+}

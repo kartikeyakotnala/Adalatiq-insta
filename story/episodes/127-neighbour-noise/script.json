@@ -248,14 +248,26 @@
     },
     {
      "el": "caption",
-     "text": "CHHOOT: AUDITORIUM YA EMERGENCY",
+     "text": "CHHOOT SIRF",
+     "at": {
+      "line": "l04",
+      "word": "छूट",
+      "offset": 0
+     },
+     "y": 1360,
+     "size": 72,
+     "style": "gold"
+    },
+    {
+     "el": "caption",
+     "text": "AUDITORIUM YA EMERGENCY",
      "at": {
       "line": "l04",
       "word": "ऑडिटोरियम",
-      "offset": 0.0
+      "offset": 0
      },
-     "y": 1400,
-     "size": 64,
+     "y": 1490,
+     "size": 72,
      "style": "navy"
     }
    ]

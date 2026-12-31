@@ -78,3 +78,16 @@ MPU now makes and posts **only the story reel**. No carousel is posted.
 - Still pick the topic from story/reel_priority.txt and still base the script only on that topic's verified post.json (it stays the fact source and goes through the same independent fact-check).
 - Publish with `-f inputs[mode]=reel -f inputs[folder]=<queue folder name>` (leave carousel_link empty). This posts the reel with reel_caption.txt + cover.jpg and moves the folder to published/.
 - Never dispatch mode=batch for MPU any more.
+
+## Hook rule (from 2026-12-31, owner feedback)
+Line l01 must create urgency AND relatability in under 3 seconds (≈12 words max). It is not scene-setting narration.
+- Speak to the viewer ("aap/tum"), or drop them into the painful moment as it happens. Use present tense.
+- Put the stake or loss in the line: money gone, job at risk, exam tomorrow, police at the door, a family member hurt.
+- One sharp question or a shocking statement. No "ek din…", no character introduction, no law in the hook.
+- Pattern examples:
+  - "Aapki salary se paise kat gaye, aur aapse poocha tak nahi?"
+  - "Boss roz 12 ghante kaam karwata hai, overtime zero?"
+  - "Kal exam hai, aur raat ke 1 baje padosi ka DJ?"
+  - "Bike bechi thi… aur challan aapke ghar aa gaya?"
+- The on-screen caption of beat 1 repeats the hook's punch in 2–4 words (big, red).
+- The story then continues with Rahul/Priya/Sharma ji from line l02.

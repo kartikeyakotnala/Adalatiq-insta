@@ -1,0 +1,532 @@
+{
+ "id": "083-working-hours-leave",
+ "title": "12 ghante kaam, overtime zero?",
+ "status": "verified",
+ "source_post": "queue/2026-12-13-0930-083-working-hours-leave-en/post.json",
+ "lines": [
+  {
+   "id": "l01",
+   "speaker": "narrator",
+   "text": "[urgent, punchy] रोज़ बारह घंटे काम... न छुट्टी, न ओवरटाइम?"
+  },
+  {
+   "id": "l02",
+   "speaker": "rahul",
+   "text": "[tired, frustrated] हमारे गोदाम में यही हाल है! सेठ जी कहते हैं — छुट्टी भूल जाओ!"
+  },
+  {
+   "id": "l03",
+   "speaker": "narrator",
+   "text": "[firm, clear] रुको! किसी वर्कर से दिन में आठ घंटे से ज़्यादा काम नहीं कराया जा सकता। ज़्यादा काम सिर्फ़ तुम्हारी मर्ज़ी से, और सरकार की तय सीमा तक — उसका पैसा आम रेट से दोगुना!"
+  },
+  {
+   "id": "l04",
+   "speaker": "narrator",
+   "text": "[clear] हफ़्ते में छह दिन से ज़्यादा काम नहीं — यानी कम से कम एक दिन की छुट्टी।"
+  },
+  {
+   "id": "l05",
+   "speaker": "narrator",
+   "text": "[helpful] और साल में एक सौ अस्सी दिन काम किया? तो हर बीस दिन के काम पर एक दिन की पेड लीव। बची छुट्टी तीस दिन तक आगे जुड़ती है, या साल के अंत में माँगकर पैसे ले सकते हो।"
+  },
+  {
+   "id": "l06",
+   "speaker": "narrator",
+   "text": "[clear] ध्यान दो: ये नियम दस या ज़्यादा वर्कर वाली जगहों पर लागू हैं, मैनेजरों पर नहीं। दुकानों और दफ़्तरों के लिए — अपने राज्य का क़ानून भी देखो।"
+  },
+  {
+   "id": "l07",
+   "speaker": "rahul",
+   "text": "[happy, relieved] हमारे गोदाम में तो पचास लोग हैं! मतलब ओवरटाइम डबल — और हफ़्ते की छुट्टी पक्की!"
+  },
+  {
+   "id": "l08",
+   "speaker": "narrator",
+   "text": "[uplifting, punchy] ऐसे ही अपने हक़ जानने के लिए — AdalatIQ डॉट कॉम। फ्री, किसी भी भाषा में।"
+  },
+  {
+   "id": "l09",
+   "speaker": "narrator",
+   "text": "[warm] फ़ॉलो करो — अगला एपिसोड जल्द।"
+  }
+ ],
+ "beats": [
+  {
+   "lines": [
+    "l01"
+   ],
+   "bg": "shop",
+   "music": "urgent",
+   "cam": {
+    "from": [
+     540,
+     1000,
+     1.0
+    ],
+    "to": [
+     540,
+     980,
+     1.12
+    ]
+   },
+   "elements": [
+    {
+     "el": "clock",
+     "style": "sweep",
+     "x": 780,
+     "y": 930,
+     "r": 170,
+     "at": 0.1
+    },
+    {
+     "el": "char",
+     "who": "rahul",
+     "x": 320,
+     "y": 1600,
+     "s": 1.0,
+     "mood": "worried"
+    },
+    {
+     "el": "caption",
+     "text": "12 GHANTE ROZ?",
+     "at": {
+      "line": "l01",
+      "word": "बारह",
+      "offset": 0.0
+     },
+     "y": 330,
+     "size": 110,
+     "style": "red",
+     "rot": -0.03
+    },
+    {
+     "el": "caption",
+     "text": "NA CHHUTTI, NA OVERTIME!",
+     "at": {
+      "line": "l01",
+      "word": "न छुट्टी",
+      "offset": 0.0
+     },
+     "y": 480,
+     "size": 76,
+     "style": "gold"
+    }
+   ]
+  },
+  {
+   "lines": [
+    "l02"
+   ],
+   "bg": "shop",
+   "cam": {
+    "from": [
+     540,
+     1000,
+     1.0
+    ],
+    "to": [
+     540,
+     1040,
+     1.06
+    ]
+   },
+   "elements": [
+    {
+     "el": "char",
+     "who": "rahul",
+     "x": 300,
+     "y": 1620,
+     "s": 1.0,
+     "mood": "worried"
+    },
+    {
+     "el": "char",
+     "who": "sharma",
+     "x": 790,
+     "y": 1620,
+     "s": 0.95,
+     "mood": "smug",
+     "chai": true
+    },
+    {
+     "el": "caption",
+     "text": "\"CHHUTTI BHOOL JAO!\"",
+     "at": {
+      "line": "l02",
+      "word": "छुट्टी",
+      "offset": 0.0
+     },
+     "y": 330,
+     "size": 90,
+     "style": "red"
+    }
+   ]
+  },
+  {
+   "lines": [
+    "l03"
+   ],
+   "bg": "mint",
+   "music": "bright",
+   "elements": [
+    {
+     "el": "rule",
+     "num": 1,
+     "line1": "DIN MEIN MAX 8 GHANTE",
+     "line2": "ZYADA? SIRF AAPKI MARZI SE",
+     "at": {
+      "line": "l03"
+     },
+     "at1": {
+      "line": "l03",
+      "word": "आठ",
+      "offset": 0.0
+     },
+     "at2": {
+      "line": "l03",
+      "word": "मर्ज़ी",
+      "offset": 0.0
+     }
+    },
+    {
+     "el": "bignum",
+     "text": "2X",
+     "x": 540,
+     "y": 950,
+     "size": 280,
+     "at": {
+      "line": "l03",
+      "word": "उसका पैसा",
+      "offset": 0
+     }
+    },
+    {
+     "el": "caption",
+     "text": "OVERTIME PAY = DOGUNA",
+     "at": {
+      "line": "l03",
+      "word": "उसका पैसा",
+      "offset": 0
+     },
+     "y": 1250,
+     "size": 90,
+     "style": "gold"
+    },
+    {
+     "el": "caption",
+     "text": "SARKAR KI TAY SEEMA TAK",
+     "at": {
+      "line": "l03",
+      "word": "सरकार",
+      "offset": 0
+     },
+     "y": 580,
+     "size": 64,
+     "style": "navy"
+    }
+   ]
+  },
+  {
+   "lines": [
+    "l04"
+   ],
+   "bg": "lemon",
+   "elements": [
+    {
+     "el": "caption",
+     "text": "HAFTE MEIN MAX",
+     "at": 0.1,
+     "y": 330,
+     "size": 90,
+     "style": "gold"
+    },
+    {
+     "el": "bignum",
+     "text": "6 DIN",
+     "x": 540,
+     "y": 800,
+     "size": 220,
+     "at": {
+      "line": "l04",
+      "word": "छह दिन",
+      "offset": 0.0
+     }
+    },
+    {
+     "el": "caption",
+     "text": "KAM SE KAM 1 DIN CHHUTTI",
+     "at": {
+      "line": "l04",
+      "word": "एक दिन",
+      "offset": 0.0
+     },
+     "y": 1100,
+     "size": 76,
+     "style": "navy"
+    }
+   ]
+  },
+  {
+   "lines": [
+    "l05"
+   ],
+   "bg": "sky",
+   "elements": [
+    {
+     "el": "rule",
+     "num": 2,
+     "line1": "SAAL MEIN 180 DIN KAAM?",
+     "line2": "20 DIN KAAM = 1 PAID LEAVE",
+     "at": {
+      "line": "l05"
+     },
+     "at1": {
+      "line": "l05",
+      "word": "एक सौ अस्सी",
+      "offset": 0.0
+     },
+     "at2": {
+      "line": "l05",
+      "word": "बीस",
+      "offset": 0.0
+     }
+    },
+    {
+     "el": "caption",
+     "text": "30 DIN TAK AAGE JUDTI",
+     "at": {
+      "line": "l05",
+      "word": "बची",
+      "offset": 0.0
+     },
+     "y": 800,
+     "size": 76,
+     "style": "navy"
+    },
+    {
+     "el": "caption",
+     "text": "YA SAAL KE ANT MEIN PAISE",
+     "at": {
+      "line": "l05",
+      "word": "पैसे",
+      "offset": 0.0
+     },
+     "y": 930,
+     "size": 76,
+     "style": "gold"
+    },
+    {
+     "el": "char",
+     "who": "rahul",
+     "x": 540,
+     "y": 1700,
+     "s": 0.75,
+     "mood": [
+      [
+       0,
+       "neutral"
+      ],
+      [
+       {
+        "line": "l05",
+        "word": "पेड",
+        "offset": 0.0
+       },
+       "happy"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "lines": [
+    "l06"
+   ],
+   "bg": "peach",
+   "music": "calm",
+   "elements": [
+    {
+     "el": "caption",
+     "text": "10+ WORKER WALI JAGAH",
+     "at": {
+      "line": "l06",
+      "word": "दस",
+      "offset": 0.0
+     },
+     "y": 330,
+     "size": 80,
+     "style": "navy"
+    },
+    {
+     "el": "icon",
+     "kind": "shop",
+     "x": 330,
+     "y": 980,
+     "s": 1.2,
+     "at": {
+      "line": "l06",
+      "word": "दुकानों",
+      "offset": 0.0
+     }
+    },
+    {
+     "el": "icon",
+     "kind": "office",
+     "x": 760,
+     "y": 980,
+     "s": 1.2,
+     "at": {
+      "line": "l06",
+      "word": "दफ़्तरों",
+      "offset": 0.0
+     }
+    },
+    {
+     "el": "caption",
+     "text": "DUKAAN / OFFICE?",
+     "at": {
+      "line": "l06",
+      "word": "दुकानों",
+      "offset": 0.0
+     },
+     "y": 1300,
+     "size": 84,
+     "style": "gold"
+    },
+    {
+     "el": "caption",
+     "text": "STATE KA KAANOON BHI DEKHO",
+     "at": {
+      "line": "l06",
+      "word": "राज्य",
+      "offset": 0.0
+     },
+     "y": 1430,
+     "size": 72,
+     "style": "navy"
+    },
+    {
+     "el": "caption",
+     "text": "MANAGERS PAR NAHI",
+     "at": {
+      "line": "l06",
+      "word": "मैनेजरों",
+      "offset": 0
+     },
+     "y": 460,
+     "size": 72,
+     "style": "red"
+    }
+   ]
+  },
+  {
+   "lines": [
+    "l07"
+   ],
+   "bg": "day",
+   "music": "bright",
+   "elements": [
+    {
+     "el": "char",
+     "who": "rahul",
+     "x": 540,
+     "y": 1650,
+     "s": 1.15,
+     "mood": "happy",
+     "pose": "thumbs"
+    },
+    {
+     "el": "caption",
+     "text": "OVERTIME DOUBLE!",
+     "at": 0.1,
+     "y": 330,
+     "size": 100,
+     "style": "gold"
+    },
+    {
+     "el": "fx",
+     "kind": "sparkles",
+     "x": 540,
+     "y": 1000,
+     "at": 0.2
+    }
+   ]
+  },
+  {
+   "lines": [
+    "l08",
+    "l09"
+   ],
+   "bg": "navy",
+   "elements": [
+    {
+     "el": "endcard",
+     "cues": [
+      {
+       "line": "l08"
+      },
+      {
+       "line": "l08",
+       "word": "AdalatIQ",
+       "offset": 0.0
+      },
+      {
+       "line": "l09"
+      }
+     ],
+     "ask": "Agla episode jald!",
+     "cta": "FOLLOW KARO!",
+     "share": "Kaam karne wale dost ko bhejo"
+    },
+    {
+     "el": "char",
+     "who": "rahul",
+     "x": 540,
+     "y": 1840,
+     "s": 0.5,
+     "mood": "happy",
+     "pose": "thumbs",
+     "space": "screen"
+    }
+   ]
+  }
+ ],
+ "series": {
+  "name": "AdalatIQ Awareness Series",
+  "ep": 12,
+  "after": "l01"
+ },
+ "cover": {
+  "bg": "shop",
+  "tag": "WORKERS KE HAQ",
+  "title1": "12 GHANTE KAAM,",
+  "title2": "OVERTIME ZERO?",
+  "elements": [
+   {
+    "el": "char",
+    "who": "rahul",
+    "x": 330,
+    "y": 1600,
+    "s": 1.0,
+    "mood": "worried",
+    "space": "screen"
+   },
+   {
+    "el": "char",
+    "who": "sharma",
+    "x": 790,
+    "y": 1600,
+    "s": 0.85,
+    "mood": "smug",
+    "chai": true,
+    "space": "screen"
+   }
+  ]
+ },
+ "speed": 1.2,
+ "verification": {
+  "report": "story/episodes/083-working-hours-leave/factcheck.md",
+  "checked": "2026-12-31",
+  "fixes": "All 7 required fixes applied verbatim; on-screen 'OVERTIME PAY = DOGUNA' to match l03."
+ }
+}

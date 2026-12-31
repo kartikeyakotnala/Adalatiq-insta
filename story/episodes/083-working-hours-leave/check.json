@@ -1,0 +1,16 @@
+{
+  "ok": true,
+  "problems": [],
+  "warnings": [
+    "beat 0: caption \"NA CHHUTTI, NA OVERTIME!\" shrunk to fit",
+    "beat 1: caption \"\"CHHUTTI BHOOL JAO!\"\" shrunk to fit",
+    "beat 2: caption \"OVERTIME PAY = DOGUNA\" shrunk to fit",
+    "beat 3: caption \"KAM SE KAM 1 DIN CHHUTTI\" shrunk to fit",
+    "beat 4: caption \"YA SAAL KE ANT MEIN PAISE\" shrunk to fit",
+    "beat 5: caption \"10+ WORKER WALI JAGAH\" shrunk to fit",
+    "beat 5: caption \"STATE KA KAANOON BHI DEKHO\" shrunk to fit",
+    "beat 6: caption \"OVERTIME DOUBLE!\" shrunk to fit",
+    "voice/bed check skipped: name 'M' is not defined"
+  ],
+  "duration": 43.65
+}

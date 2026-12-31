@@ -192,12 +192,12 @@
      "el": "bignum",
      "text": "2X",
      "x": 540,
-     "y": 900,
+     "y": 950,
      "size": 280,
      "at": {
       "line": "l03",
-      "word": "दोगुना",
-      "offset": 0.0
+      "word": "उसका पैसा",
+      "offset": 0
      }
     },
     {
@@ -205,12 +205,24 @@
      "text": "OVERTIME PAY = DOGUNA",
      "at": {
       "line": "l03",
-      "word": "दोगुना",
-      "offset": 0.0
+      "word": "उसका पैसा",
+      "offset": 0
      },
      "y": 1250,
      "size": 90,
      "style": "gold"
+    },
+    {
+     "el": "caption",
+     "text": "SARKAR KI TAY SEEMA TAK",
+     "at": {
+      "line": "l03",
+      "word": "सरकार",
+      "offset": 0
+     },
+     "y": 580,
+     "size": 64,
+     "style": "navy"
     }
    ]
   },
@@ -264,7 +276,7 @@
      "el": "rule",
      "num": 2,
      "line1": "SAAL MEIN 180 DIN KAAM?",
-     "line2": "HAR 20 DIN PAR 1 PAID LEAVE",
+     "line2": "20 DIN KAAM = 1 PAID LEAVE",
      "at": {
       "line": "l05"
      },
@@ -392,6 +404,18 @@
      "y": 1430,
      "size": 72,
      "style": "navy"
+    },
+    {
+     "el": "caption",
+     "text": "MANAGERS PAR NAHI",
+     "at": {
+      "line": "l06",
+      "word": "मैनेजरों",
+      "offset": 0
+     },
+     "y": 460,
+     "size": 72,
+     "style": "red"
     }
    ]
   },

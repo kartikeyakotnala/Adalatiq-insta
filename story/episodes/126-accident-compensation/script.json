@@ -502,8 +502,8 @@
      "text": "TRIBUNAL DAAWA KHATAM",
      "at": {
       "line": "l06",
-      "word": "ख़त्म",
-      "offset": 0.0
+      "word": "ट्रिब्यूनल वाला",
+      "offset": 0
      },
      "y": 1290,
      "size": 84,
@@ -525,7 +525,7 @@
      "x": 540,
      "y": 1650,
      "s": 1.15,
-     "mood": "confident",
+     "mood": "happy",
      "pose": "thumbs"
     },
     {

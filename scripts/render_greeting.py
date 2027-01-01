@@ -144,7 +144,40 @@ def xmas_svg():
             f'{xmas_tree(210, 1225, 330)}{gifts}</svg>')
 
 
-SCENES = {"chhath": lambda: chhath_svg(), "christmas": lambda: xmas_svg()}
+def burst(cx, cy, r, cols, n=18, seed=1):
+    """A firework: rays with dotted tips and a soft glow."""
+    rnd = random.Random(seed); out = [f'<circle cx="{cx}" cy="{cy}" r="{r*1.15:.0f}" fill="url(#glow)" opacity=".55"/>']
+    for i in range(n):
+        a = 2 * math.pi * i / n + rnd.uniform(-.06, .06); rr = r * rnd.uniform(.75, 1.0); col = cols[i % len(cols)]
+        x0, y0 = cx + r * .22 * math.cos(a), cy + r * .22 * math.sin(a)
+        x1, y1 = cx + rr * math.cos(a), cy + rr * math.sin(a)
+        out.append(f'<path d="M{x0:.0f} {y0:.0f} L{x1:.0f} {y1:.0f}" stroke="{col}" stroke-width="{max(3, r/28):.1f}" stroke-linecap="round" opacity=".9"/>')
+        out.append(f'<circle cx="{cx + (rr + r*.1) * math.cos(a):.0f}" cy="{cy + (rr + r*.1) * math.sin(a):.0f}" r="{max(3, r/22):.1f}" fill="{col}"/>')
+    return "".join(out)
+
+
+def newyear_svg():
+    rnd = random.Random(27)
+    conf = []
+    for _ in range(140):
+        x, y = rnd.randint(0, 1080), rnd.randint(0, 1300)
+        if x < 930 and 180 < y < 840: continue          # keep confetti off the words
+        col = rnd.choice(["#F2B544", "#E8523A", "#FBF2E4", "#7FC8A9", "#FFD98A"])
+        w, h, a = rnd.randint(8, 16), rnd.randint(4, 7), rnd.randint(0, 180)
+        conf.append(f'<rect x="{x}" y="{y}" width="{w}" height="{h}" rx="2" fill="{col}" opacity="{rnd.uniform(.5,.95):.2f}" transform="rotate({a} {x} {y})"/>')
+    bursts = (burst(200, 1010, 150, ["#F2B544", "#FFE29A"], 20, 1) + burst(470, 1140, 95, ["#E8523A", "#FBF2E4"], 16, 2)
+              + burst(1005, 600, 60, ["#FFE29A", "#E8523A"], 14, 3) + burst(1000, 900, 70, ["#7FC8A9", "#FBF2E4"], 14, 4))
+    skyline = "".join(f'<rect x="{x}" y="{1350 - h}" width="{w}" height="{h}" fill="#0B0F22"/>'
+                      + "".join(f'<rect x="{x + 10 + 22 * (i % max(1, (w - 20) // 22))}" y="{1350 - h + 18 + 30 * (i // max(1, (w - 20) // 22))}" width="9" height="12" fill="#F2B544" opacity=".55"/>'
+                                for i in range(0, (w // 22) * (h // 40), 2))
+                      for x, w, h in [(0, 120, 150), (120, 90, 210), (210, 140, 130), (350, 100, 240), (450, 130, 160), (580, 90, 120)])
+    return (f'<svg class="art" viewBox="0 0 1080 1350" xmlns="http://www.w3.org/2000/svg">'
+            f'<defs><radialGradient id="glow"><stop offset="0" stop-color="#FFC861" stop-opacity=".7"/>'
+            f'<stop offset="1" stop-color="#FFC861" stop-opacity="0"/></radialGradient></defs>'
+            f'{"".join(conf)}{bursts}{skyline}</svg>')
+
+
+SCENES = {"chhath": lambda: chhath_svg(), "christmas": lambda: xmas_svg(), "newyear": lambda: newyear_svg()}
 
 
 def scene_svg():
@@ -189,13 +222,45 @@ h1 .hl{{color:#F2B544;font-style:italic}}
 XMAS_CSS = """body{background:radial-gradient(ellipse at 50% 25%,#173A2C 0%,#0E2219 55%,#08140F 100%)}
 .msg{max-width:660px}"""
 
+NY_CSS = """body{background:radial-gradient(ellipse at 50% 20%,#1E2A5C 0%,#111838 55%,#090D20 100%)}
+h1{font-size:140px} .msg{max-width:680px}"""
+
+CARD_CSS = """
+.ct{position:absolute;left:90px;right:90px;top:180px}
+.ct h2{font-family:Fraunces;font-weight:900;font-size:76px;line-height:1.02;letter-spacing:-1px}
+.ct h2 .hl{color:#F2B544;font-style:italic}
+.rows{margin-top:46px;display:flex;flex-direction:column;gap:22px}
+.row{display:flex;align-items:center;gap:30px;background:rgba(251,242,228,.06);border:2px solid rgba(242,181,68,.28);border-radius:22px;padding:20px 28px}
+.num{font-family:Fraunces;font-weight:900;font-size:84px;color:#F2B544;min-width:230px;line-height:1}
+.chk{min-width:64px;height:64px;border-radius:50%;background:#F2B544;color:#1d1210;font-weight:900;font-size:40px;display:flex;align-items:center;justify-content:center}
+.lab{font-weight:800;font-size:36px;line-height:1.15;color:#FBF2E4}
+.sub{font-weight:500;font-size:26px;line-height:1.25;color:#d9c7b0;margin-top:6px}
+.note{position:absolute;left:90px;right:90px;bottom:118px;font-size:22px;color:#b9a892}
+"""
+
 CHHATH_CSS = """body{background:linear-gradient(180deg,#1A0F24 0%,#3B1830 38%,#8A3330 62%,#D9623A 74%,#2A1420 74.2%)}
 h1{font-size:132px} .msg{max-width:640px}"""
 
 
+def card(g, c, idx, n):
+    title = re.sub(r"\*\*(.+?)\*\*", r"<span class='hl'>\1</span>", E(c["title"]))
+    rows = ""
+    for r in c["rows"]:
+        lead = f"<div class='num'>{E(r['big'])}</div>" if r.get("big") else "<div class='chk'>✓</div>"
+        rows += f"<div class='row'>{lead}<div><div class='lab'>{E(r['label'])}</div>" + (f"<div class='sub'>{E(r['sub'])}</div>" if r.get("sub") else "") + "</div></div>"
+    bg = NY_CSS if g.get("kind") == "newyear" else ""
+    return (f"<!doctype html><html><head><meta charset='utf-8'><style>{CSS}{bg}{CARD_CSS}</style></head><body>"
+            f"<div class='tex'></div><div class='frame'></div>"
+            f"<div class='top'><div class='brand'>{render.LOGO}<span>Adalat<b>IQ</b></span></div>"
+            f"<div class='kick'>{E(c.get('kicker', ''))} · {idx}/{n}</div></div>"
+            f"<div class='ct'><h2>{title}</h2><div class='rows'>{rows}</div></div>"
+            + (f"<div class='note'>{E(c['note'])}</div>" if c.get("note") else "") +
+            f"<div class='foot'><b>Adalat<i>IQ</i></b> · Legal Made Simple · <em>adalatiq.com</em></div></body></html>")
+
+
 def build(g):
     title = re.sub(r"\*\*(.+?)\*\*", r"<span class='hl'>\1</span>", E(g["title"]))
-    return (f"<!doctype html><html><head><meta charset='utf-8'><style>{CSS}{ {'chhath': CHHATH_CSS, 'christmas': XMAS_CSS}.get(g.get('kind'), '')}</style></head><body>"
+    return (f"<!doctype html><html><head><meta charset='utf-8'><style>{CSS}{ {'chhath': CHHATH_CSS, 'christmas': XMAS_CSS, 'newyear': NY_CSS}.get(g.get('kind'), '')}</style></head><body>"
             f"<div class='tex'></div>{SCENES.get(g.get('kind'), scene_svg)()}<div class='frame'></div>"
             f"<div class='top'><div class='brand'>{render.LOGO}<span>Adalat<b>IQ</b></span></div>"
             f"<div class='kick'>{E(g.get('kicker', ''))}</div></div>"
@@ -213,6 +278,12 @@ if __name__ == "__main__":
         b = p.chromium.launch(executable_path=render.chrome_path(), args=["--allow-file-access-from-files"])
         pg = b.new_page(viewport={"width": 1080, "height": 1350})
         pg.goto(tmp.as_uri()); pg.evaluate("document.fonts.ready")
-        pg.screenshot(path=str(folder / "slide-01.jpg"), type="jpeg", quality=93); b.close()
+        pg.screenshot(path=str(folder / "slide-01.jpg"), type="jpeg", quality=93)
+        cards = g.get("cards", [])
+        for i, c in enumerate(cards, start=2):   # optional info slides turn the greeting into a carousel
+            t2 = tmp.with_name(f"c{i}.html"); t2.write_text(card(g, c, i, len(cards) + 1), encoding="utf-8")
+            pg.goto(t2.as_uri()); pg.evaluate("document.fonts.ready")
+            pg.screenshot(path=str(folder / f"slide-{i:02d}.jpg"), type="jpeg", quality=93)
+        b.close()
     (folder / "caption.txt").write_text(g["caption"], encoding="utf-8")
     print("rendered greeting", folder)

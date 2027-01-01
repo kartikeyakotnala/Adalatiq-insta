@@ -1,0 +1,575 @@
+{
+ "id": "140-newyear-numbers",
+ "title": "Naye saal mein ye 5 numbers save karo",
+ "status": "verified",
+ "source_post": "queue/2027-01-01-1100-140-newyear-greeting-en/greeting.json",
+ "lines": [
+  {
+   "id": "l01",
+   "speaker": "narrator",
+   "text": "[excited, urgent] नया साल शुरू! पर क्या आपके फ़ोन में ये पाँच नंबर सेव हैं?"
+  },
+  {
+   "id": "l02",
+   "speaker": "rahul",
+   "text": "[happy, curious] कौन से नंबर? बताओ, अभी सेव करता हूँ!"
+  },
+  {
+   "id": "l03",
+   "speaker": "narrator",
+   "text": "[clear, punchy] पहला — एक-एक-दो। पुलिस, फ़ायर, एम्बुलेंस — किसी भी इमरजेंसी में।"
+  },
+  {
+   "id": "l04",
+   "speaker": "narrator",
+   "text": "[clear, punchy] दूसरा — उन्नीस सौ तीस। साइबर फ़्रॉड में पैसे गए? तुरंत कॉल करो।"
+  },
+  {
+   "id": "l05",
+   "speaker": "narrator",
+   "text": "[clear, punchy] तीसरा — उन्नीस सौ पंद्रह। नेशनल कंज़्यूमर हेल्पलाइन — ख़रीदारी या सर्विस की शिकायत के लिए।"
+  },
+  {
+   "id": "l06",
+   "speaker": "narrator",
+   "text": "[clear, punchy] चौथा — उन्नीस सौ नौ। प्रमोशनल कॉल्स और SMS ब्लॉक करने के लिए।"
+  },
+  {
+   "id": "l07",
+   "speaker": "narrator",
+   "text": "[clear, warm] और पाँचवाँ — एक-आठ-एक। महिला हेल्पलाइन — बस पश्चिम बंगाल में ये हेल्पलाइन नहीं चलती।"
+  },
+  {
+   "id": "l08",
+   "speaker": "priya",
+   "text": "[warm, friendly] ये रील अपने घरवालों को भेजो — उनके फ़ोन में भी ये नंबर होने चाहिए!"
+  },
+  {
+   "id": "l09",
+   "speaker": "sharma",
+   "text": "[cheerful] सबको नए साल की बहुत-बहुत शुभकामनाएँ!"
+  },
+  {
+   "id": "l10",
+   "speaker": "narrator",
+   "text": "[uplifting, warm] AdalatIQ की तरफ़ से — हैप्पी न्यू ईयर! अपने हक़ जानिए — AdalatIQ डॉट कॉम।"
+  }
+ ],
+ "beats": [
+  {
+   "lines": [
+    "l01"
+   ],
+   "bg": "night",
+   "music": "happy",
+   "cam": {
+    "from": [
+     540,
+     1000,
+     1.0
+    ],
+    "to": [
+     540,
+     980,
+     1.1
+    ]
+   },
+   "elements": [
+    {
+     "el": "fx",
+     "kind": "sparkles",
+     "x": 540,
+     "y": 700,
+     "at": 0.0
+    },
+    {
+     "el": "char",
+     "who": "priya",
+     "x": 230,
+     "y": 1620,
+     "s": 0.85,
+     "mood": "happy"
+    },
+    {
+     "el": "char",
+     "who": "rahul",
+     "x": 540,
+     "y": 1640,
+     "s": 0.9,
+     "mood": "happy",
+     "pose": "thumbs"
+    },
+    {
+     "el": "char",
+     "who": "sharma",
+     "x": 860,
+     "y": 1620,
+     "s": 0.85,
+     "mood": "happy",
+     "chai": false
+    },
+    {
+     "el": "caption",
+     "text": "NAYA SAAL 2027!",
+     "at": 0.1,
+     "y": 330,
+     "size": 104,
+     "style": "plain_gold"
+    },
+    {
+     "el": "caption",
+     "text": "YE 5 NUMBERS SAVE HAIN?",
+     "at": {
+      "line": "l01",
+      "word": "पाँच",
+      "offset": 0.0
+     },
+     "y": 480,
+     "size": 78,
+     "style": "red",
+     "rot": -0.03
+    }
+   ]
+  },
+  {
+   "lines": [
+    "l02"
+   ],
+   "bg": "night",
+   "elements": [
+    {
+     "el": "char",
+     "who": "rahul",
+     "x": 540,
+     "y": 1650,
+     "s": 1.1,
+     "mood": "happy",
+     "pose": "phone"
+    },
+    {
+     "el": "caption",
+     "text": "ABHI SAVE KARTA HOON!",
+     "at": {
+      "line": "l02",
+      "word": "अभी",
+      "offset": 0.0
+     },
+     "y": 330,
+     "size": 84,
+     "style": "gold"
+    }
+   ]
+  },
+  {
+   "lines": [
+    "l03"
+   ],
+   "bg": "mint",
+   "elements": [
+    {
+     "el": "bignum",
+     "text": "112",
+     "x": 540,
+     "y": 820,
+     "size": 300,
+     "at": {
+      "line": "l03",
+      "word": "एक-एक-दो",
+      "offset": 0.0
+     }
+    },
+    {
+     "el": "caption",
+     "text": "EMERGENCY",
+     "at": {
+      "line": "l03",
+      "word": "एक-एक-दो",
+      "offset": 0.0
+     },
+     "y": 1150,
+     "size": 84,
+     "style": "navy"
+    },
+    {
+     "el": "caption",
+     "text": "POLICE · FIRE · AMBULANCE",
+     "at": {
+      "line": "l03",
+      "word": "पुलिस",
+      "offset": 0.0
+     },
+     "y": 1290,
+     "size": 64,
+     "style": "gold"
+    },
+    {
+     "el": "char",
+     "who": "rahul",
+     "x": 540,
+     "y": 1780,
+     "s": 0.55,
+     "mood": "happy",
+     "pose": "phone"
+    }
+   ]
+  },
+  {
+   "lines": [
+    "l04"
+   ],
+   "bg": "lemon",
+   "elements": [
+    {
+     "el": "bignum",
+     "text": "1930",
+     "x": 540,
+     "y": 820,
+     "size": 300,
+     "at": {
+      "line": "l04",
+      "word": "उन्नीस सौ तीस",
+      "offset": 0.0
+     }
+    },
+    {
+     "el": "caption",
+     "text": "CYBER FRAUD",
+     "at": {
+      "line": "l04",
+      "word": "उन्नीस सौ तीस",
+      "offset": 0.0
+     },
+     "y": 1150,
+     "size": 84,
+     "style": "navy"
+    },
+    {
+     "el": "caption",
+     "text": "PAISE GAYE? TURANT CALL",
+     "at": {
+      "line": "l04",
+      "word": "पैसे",
+      "offset": 0.0
+     },
+     "y": 1290,
+     "size": 64,
+     "style": "gold"
+    },
+    {
+     "el": "char",
+     "who": "rahul",
+     "x": 540,
+     "y": 1780,
+     "s": 0.55,
+     "mood": "happy",
+     "pose": "phone"
+    }
+   ]
+  },
+  {
+   "lines": [
+    "l05"
+   ],
+   "bg": "sky",
+   "elements": [
+    {
+     "el": "bignum",
+     "text": "1915",
+     "x": 540,
+     "y": 820,
+     "size": 300,
+     "at": {
+      "line": "l05",
+      "word": "उन्नीस सौ पंद्रह",
+      "offset": 0.0
+     }
+    },
+    {
+     "el": "caption",
+     "text": "CONSUMER HELPLINE",
+     "at": {
+      "line": "l05",
+      "word": "उन्नीस सौ पंद्रह",
+      "offset": 0.0
+     },
+     "y": 1150,
+     "size": 84,
+     "style": "navy"
+    },
+    {
+     "el": "caption",
+     "text": "KHAREEDARI / SERVICE SHIKAYAT",
+     "at": {
+      "line": "l05",
+      "word": "ख़रीदारी",
+      "offset": 0.0
+     },
+     "y": 1290,
+     "size": 64,
+     "style": "gold"
+    },
+    {
+     "el": "char",
+     "who": "rahul",
+     "x": 540,
+     "y": 1780,
+     "s": 0.55,
+     "mood": "happy",
+     "pose": "phone"
+    }
+   ]
+  },
+  {
+   "lines": [
+    "l06"
+   ],
+   "bg": "peach",
+   "elements": [
+    {
+     "el": "bignum",
+     "text": "1909",
+     "x": 540,
+     "y": 820,
+     "size": 300,
+     "at": {
+      "line": "l06",
+      "word": "उन्नीस सौ नौ",
+      "offset": 0.0
+     }
+    },
+    {
+     "el": "caption",
+     "text": "PROMO CALLS + SMS BLOCK",
+     "at": {
+      "line": "l06",
+      "word": "उन्नीस सौ नौ",
+      "offset": 0.0
+     },
+     "y": 1150,
+     "size": 84,
+     "style": "navy"
+    },
+    {
+     "el": "caption",
+     "text": "DND SERVICE",
+     "at": {
+      "line": "l06",
+      "word": "प्रमोशनल",
+      "offset": 0.0
+     },
+     "y": 1290,
+     "size": 64,
+     "style": "gold"
+    },
+    {
+     "el": "char",
+     "who": "rahul",
+     "x": 540,
+     "y": 1780,
+     "s": 0.55,
+     "mood": "happy",
+     "pose": "phone"
+    }
+   ]
+  },
+  {
+   "lines": [
+    "l07"
+   ],
+   "bg": "pink",
+   "elements": [
+    {
+     "el": "bignum",
+     "text": "181",
+     "x": 540,
+     "y": 820,
+     "size": 300,
+     "at": {
+      "line": "l07",
+      "word": "एक-आठ-एक",
+      "offset": 0.0
+     }
+    },
+    {
+     "el": "caption",
+     "text": "WOMEN HELPLINE",
+     "at": {
+      "line": "l07",
+      "word": "एक-आठ-एक",
+      "offset": 0.0
+     },
+     "y": 1150,
+     "size": 84,
+     "style": "navy"
+    },
+    {
+     "el": "caption",
+     "text": "WEST BENGAL MEIN NAHI",
+     "at": {
+      "line": "l07",
+      "word": "पश्चिम",
+      "offset": 0.0
+     },
+     "y": 1290,
+     "size": 64,
+     "style": "gold"
+    },
+    {
+     "el": "char",
+     "who": "rahul",
+     "x": 540,
+     "y": 1780,
+     "s": 0.55,
+     "mood": "happy",
+     "pose": "phone"
+    }
+   ]
+  },
+  {
+   "lines": [
+    "l08"
+   ],
+   "bg": "day",
+   "elements": [
+    {
+     "el": "char",
+     "who": "priya",
+     "x": 540,
+     "y": 1650,
+     "s": 1.1,
+     "mood": "happy",
+     "pose": "thumbs"
+    },
+    {
+     "el": "caption",
+     "text": "GHARWALON KO BHEJO!",
+     "at": {
+      "line": "l08",
+      "word": "घरवालों",
+      "offset": 0.0
+     },
+     "y": 330,
+     "size": 90,
+     "style": "gold"
+    }
+   ]
+  },
+  {
+   "lines": [
+    "l09"
+   ],
+   "bg": "night",
+   "elements": [
+    {
+     "el": "char",
+     "who": "sharma",
+     "x": 540,
+     "y": 1650,
+     "s": 1.1,
+     "mood": "happy",
+     "chai": true
+    },
+    {
+     "el": "caption",
+     "text": "SHUBHKAAMNAYEIN!",
+     "at": {
+      "line": "l09",
+      "word": "शुभकामनाएँ",
+      "offset": 0.0
+     },
+     "y": 330,
+     "size": 100,
+     "style": "plain_gold"
+    },
+    {
+     "el": "fx",
+     "kind": "hearts",
+     "x": 540,
+     "y": 1000,
+     "at": 0.2
+    }
+   ]
+  },
+  {
+   "lines": [
+    "l10"
+   ],
+   "bg": "navy",
+   "elements": [
+    {
+     "el": "endcard",
+     "cues": [
+      {
+       "line": "l10"
+      },
+      {
+       "line": "l10",
+       "word": "AdalatIQ डॉट",
+       "offset": 0.0
+      },
+      {
+       "line": "l10",
+       "end": true
+      }
+     ],
+     "ask": "Happy New Year 2027!",
+     "cta": "SHARE KARO!",
+     "share": "Family group mein bhejo"
+    },
+    {
+     "el": "char",
+     "who": "rahul",
+     "x": 540,
+     "y": 1840,
+     "s": 0.5,
+     "mood": "happy",
+     "pose": "thumbs",
+     "space": "screen"
+    }
+   ]
+  }
+ ],
+ "cover": {
+  "bg": "night",
+  "tag": "NEW YEAR SPECIAL",
+  "title1": "2027 MEIN YE",
+  "title2": "5 NUMBERS SAVE KARO",
+  "elements": [
+   {
+    "el": "char",
+    "who": "priya",
+    "x": 260,
+    "y": 1600,
+    "s": 0.85,
+    "mood": "happy",
+    "space": "screen"
+   },
+   {
+    "el": "char",
+    "who": "rahul",
+    "x": 540,
+    "y": 1620,
+    "s": 0.9,
+    "mood": "happy",
+    "pose": "thumbs",
+    "space": "screen"
+   },
+   {
+    "el": "char",
+    "who": "sharma",
+    "x": 830,
+    "y": 1600,
+    "s": 0.8,
+    "mood": "happy",
+    "chai": false,
+    "space": "screen"
+   }
+  ]
+ },
+ "speed": 1.2,
+ "verification": {
+  "report": "story/episodes/140-newyear-numbers/factcheck.md",
+  "checked": "2027-01-01",
+  "fixes": "All 3 required fixes applied, plus optional l07 wording, 1915 hours and 1930 portal wording in caption."
+ }
+}
